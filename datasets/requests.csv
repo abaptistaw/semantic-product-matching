@@ -1,0 +1,1001 @@
+id,text,expected_sku,expected_status,scenario,category,split
+REQ-CAB-095,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  2 ; 5 MM² ;  ROJO ;  COBRE XLPE gracias.,CAB-0482,match,noise,cable,test
+REQ-ROD-161,rodamiento marca Norteksa,,review,ambiguous,bearing,calibration
+REQ-INT-062,"térmico marca Ampelon de cuatro polos, 25 amperios, curva D",INT-0978,match,paraphrase,switch,test
+REQ-ROD-163,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-TOR-008,TOR-0700,TOR-0700,match,code,bolt,test
+REQ-LAP-157,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-CAB-174,"conductor marca ZetaNoCatalogo, 0,5 mm², verde, aluminio PVC",,no_match,unavailable,cable,test
+REQ-LAP-083,"portátil marca Novalap con 4 GB de RAM, disco 128 GB, display 14 pulgadas",LAP-0802,match,paraphrase,laptop,test
+REQ-CAB-157,cable marca Cobrevia,,review,ambiguous,cable,test
+REQ-TOR-161,tornillo marca Anclora,,review,ambiguous,bolt,calibration
+REQ-ROD-132,"ruliman marca Rotavia, ref 6209, sellado goma, holgura C5",ROD-0190,match,typo,bearing,test
+REQ-ROD-030,ROD-0883,ROD-0883,match,code,bearing,test
+REQ-INT-033,INT-0792,INT-0792,match,code,switch,test
+REQ-LAP-082,"portátil marca Bytevia con 4 GB de RAM, disco 512 GB, display 14 pulgadas",LAP-0018,match,paraphrase,laptop,test
+REQ-LAP-175,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 512 GB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-TOR-159,tornillo marca Fixora,,review,ambiguous,bolt,test
+REQ-ROD-105,Favor cotizar urgente: RULIMÁN MARCA MEKORA ;  REF 6204 ;  BLINDADO METAL ;  HOLGURA C5 gracias.,ROD-0295,match,noise,bearing,test
+REQ-LAP-032,LAP-0870,LAP-0870,match,code,laptop,test
+REQ-CAB-036,"conductor marca Cobrevia, 1,5 mm², blanco, cobre PVC",CAB-0277,match,paraphrase,cable,calibration
+REQ-CAB-063,"conductor marca Wirevia, 10 mm², blanco, cobre PVC",CAB-0957,match,paraphrase,cable,test
+REQ-INT-136,"termco marca Voltara de dos polos, 50 amperios, curva Z",INT-0095,match,typo,switch,calibration
+REQ-CAB-020,CAB-0863,CAB-0863,match,code,cable,test
+REQ-INT-175,"térmico marca ZetaNoCatalogo de tres polos, 40 amperios, curva D",,no_match,unavailable,switch,test
+REQ-TOR-064,"perno marca Fixora, diámetro 5 mm, largo 25 mm, acero",TOR-0027,match,paraphrase,bolt,test
+REQ-CAB-189,"conductor marca ZetaNoCatalogo, 25 mm², rojo, cobre XLPE",,no_match,unavailable,cable,test
+REQ-ROD-197,"rulimán marca ZetaNoCatalogo, ref 6202, blindado metal, holgura C5",,no_match,unavailable,bearing,test
+REQ-INT-078,"térmico marca Voltara de dos polos, 63 amperios, curva Z",INT-0100,match,paraphrase,switch,test
+REQ-CAB-050,"conductor marca Cobrevia, 2,5 mm², azul, aluminio XLPE",CAB-0288,match,paraphrase,cable,test
+REQ-INT-165,interruptor marca Ampelon,,review,ambiguous,switch,test
+REQ-ROD-104,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6206 ;  SELLADO HIBRIDO ;  HOLGURA C3 gracias.,ROD-0138,match,noise,bearing,test
+REQ-INT-187,"térmico marca ZetaNoCatalogo de tres polos, 10 amperios, curva D",,no_match,unavailable,switch,test
+REQ-CAB-130,"condutor marca Alumek, 10 mm², blanco, aluminio PVC",CAB-0759,match,typo,cable,test
+REQ-INT-034,INT-0216,INT-0216,match,code,switch,test
+REQ-TOR-114,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 18 MM ;  LARGO 100 MM ;  INOXIDABLE gracias.,TOR-0980,match,noise,bolt,test
+REQ-ROD-019,ROD-0045,ROD-0045,match,code,bearing,test
+REQ-ROD-128,"ruliman marca Rotavia, ref 6205, sellado goma, holgura CN",ROD-0107,match,typo,bearing,test
+REQ-INT-161,interruptor marca Kivora,,review,ambiguous,switch,calibration
+REQ-LAP-004,LAP-0104,LAP-0104,match,code,laptop,test
+REQ-LAP-098,Favor cotizar urgente: PORTÁTIL MARCA NEXORA CON 12 GB DE RAM ;  DISCO 256 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0286,match,noise,laptop,test
+REQ-ROD-191,"rulimán marca ZetaNoCatalogo, ref 6207, sellado goma, holgura C3",,no_match,unavailable,bearing,calibration
+REQ-CAB-065,"conductor marca Cobrevia, 10 mm², blanco, cobre XLPE",CAB-0358,match,paraphrase,cable,test
+REQ-ROD-080,"rulimán marca Beralux, ref 6206, sellado goma, holgura CN",ROD-0927,match,paraphrase,bearing,test
+REQ-ROD-067,"rulimán marca Norteksa, ref 6202, sellado goma, holgura C3",ROD-0648,match,paraphrase,bearing,test
+REQ-LAP-190,"portátil marca ZetaNoCatalogo con 12 GB de RAM, disco 512 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-LAP-165,notebook marca Bytevia,,review,ambiguous,laptop,test
+REQ-LAP-042,"portátil marca Novalap con 16 GB de RAM, disco 1 TB, display 14 pulgadas",LAP-0950,match,paraphrase,laptop,test
+REQ-TOR-172,"perno marca ZetaNoCatalogo, diámetro 12 mm, largo 15 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-LAP-050,"portátil marca Nexora con 16 GB de RAM, disco 1024 GB, display 15,6 pulgadas",LAP-0355,match,paraphrase,laptop,test
+REQ-ROD-141,rodamiento marca Mekora,,review,ambiguous,bearing,calibration
+REQ-INT-042,"térmico marca Voltara de dos polos, 16 amperios, curva Z",INT-0070,match,paraphrase,switch,test
+REQ-LAP-151,notebook marca Lumitek,,review,ambiguous,laptop,calibration
+REQ-ROD-195,"rulimán marca ZetaNoCatalogo, ref 6207, abierto, holgura CN",,no_match,unavailable,bearing,test
+REQ-INT-141,interruptor marca Voltara,,review,ambiguous,switch,calibration
+REQ-CAB-001,CAB-0106,CAB-0106,match,code,cable,calibration
+REQ-TOR-107,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 8 MM ;  LARGO 20 MM ;  INOXIDABLE gracias.,TOR-0866,match,noise,bolt,test
+REQ-CAB-007,CAB-0380,CAB-0380,match,code,cable,test
+REQ-INT-139,"termco marca Voltara de dos polos, 32 amperios, curva B",INT-0081,match,typo,switch,test
+REQ-LAP-179,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 256 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-TOR-077,"perno marca Metalix, diámetro 16 mm, largo 60 mm, inoxidable",TOR-0556,match,paraphrase,bolt,test
+REQ-INT-167,interruptor marca Kivora,,review,ambiguous,switch,test
+REQ-TOR-182,"perno marca ZetaNoCatalogo, diámetro 4 mm, largo 25 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-TOR-039,"perno marca Ferrolux, diámetro 8 mm, largo 25 mm, inoxidable",TOR-0668,match,paraphrase,bolt,test
+REQ-TOR-096,Favor cotizar urgente: PERNO MARCA TORNAVIA ;  DIÁMETRO 6 MM ;  LARGO 60 MM ;  ACERO gracias.,TOR-0255,match,noise,bolt,calibration
+REQ-LAP-116,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 16 GB DE RAM ;  DISCO 320 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0529,match,noise,laptop,calibration
+REQ-ROD-180,"rulimán marca ZetaNoCatalogo, ref 6204, blindado metal, holgura C4",,no_match,unavailable,bearing,test
+REQ-TOR-196,"perno marca ZetaNoCatalogo, diámetro 20 mm, largo 30 mm, inoxidable",,no_match,unavailable,bolt,calibration
+REQ-INT-169,interruptor marca Electrixa,,review,ambiguous,switch,test
+REQ-LAP-038,"portátil marca Computeksa con 8 GB de RAM, disco 512 GB, display 14 pulgadas",LAP-0458,match,paraphrase,laptop,test
+REQ-ROD-078,"rulimán marca Rotavia, ref 6204, blindado metal, holgura C4",ROD-0094,match,paraphrase,bearing,test
+REQ-TOR-160,tornillo marca Ferrolux,,review,ambiguous,bolt,test
+REQ-TOR-095,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 10 MM ;  LARGO 50 MM ;  INOXIDABLE gracias.,TOR-0894,match,noise,bolt,test
+REQ-TOR-011,TOR-0364,TOR-0364,match,code,bolt,calibration
+REQ-TOR-186,"perno marca ZetaNoCatalogo, diámetro 12 mm, largo 30 mm, acero",,no_match,unavailable,bolt,calibration
+REQ-ROD-017,ROD-0988,ROD-0988,match,code,bearing,test
+REQ-ROD-172,"rulimán marca ZetaNoCatalogo, ref 6200, sellado goma, holgura C3",,no_match,unavailable,bearing,test
+REQ-CAB-069,"conductor marca Wirevia, 25 mm², verde, cobre PVC",CAB-0993,match,paraphrase,cable,test
+REQ-LAP-105,Favor cotizar urgente: PORTÁTIL MARCA LUMITEK CON 16 GB DE RAM ;  DISCO 320 GB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0731,match,noise,laptop,test
+REQ-TOR-053,"perno marca Ferrolux, diámetro 16 mm, largo 10 mm, inoxidable",TOR-0742,match,paraphrase,bolt,test
+REQ-LAP-099,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 4 GB DE RAM ;  DISCO 2 TB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0439,match,noise,laptop,test
+REQ-TOR-140,"preno marca Fixora, diámetro 18 mm, largo 20 mm, inoxidable",TOR-0166,match,typo,bolt,test
+REQ-ROD-124,"ruliman marca Beralux, ref 6205, sellado goma, holgura C3",ROD-0908,match,typo,bearing,test
+REQ-LAP-115,Favor cotizar urgente: PORTÁTIL MARCA LUMITEK CON 12 GB DE RAM ;  DISCO 1024 GB ;  DISPLAY 17 ; 3 PULGADAS gracias.,LAP-0716,match,noise,laptop,test
+REQ-LAP-013,LAP-0192,LAP-0192,match,code,laptop,test
+REQ-LAP-040,"portátil marca Nexora con 32 GB de RAM, disco 750 GB, display 14 pulgadas",LAP-0386,match,paraphrase,laptop,test
+REQ-TOR-013,TOR-0531,TOR-0531,match,code,bolt,test
+REQ-CAB-126,"condutor marca Alumek, 4 mm², blanco, cobre XLPE",CAB-0718,match,typo,cable,calibration
+REQ-CAB-182,"conductor marca ZetaNoCatalogo, 25 mm², negro, cobre PVC",,no_match,unavailable,cable,test
+REQ-CAB-147,cable marca Wirevia,,review,ambiguous,cable,test
+REQ-LAP-020,LAP-0842,LAP-0842,match,code,laptop,test
+REQ-LAP-067,"portátil marca Bytevia con 8 GB de RAM, disco 128 GB, display 15,6 pulgadas",LAP-0043,match,paraphrase,laptop,test
+REQ-ROD-015,ROD-0510,ROD-0510,match,code,bearing,test
+REQ-INT-087,"térmico marca Kivora de cuatro polos, 6 amperios, curva C",INT-0752,match,paraphrase,switch,test
+REQ-LAP-027,LAP-0269,LAP-0269,match,code,laptop,test
+REQ-ROD-114,Favor cotizar urgente: RULIMÁN MARCA MEKORA ;  REF 6202 ;  SELLADO HIBRIDO ;  HOLGURA C3 gracias.,ROD-0258,match,noise,bearing,test
+REQ-TOR-067,"perno marca Tornavia, diámetro 5 mm, largo 10 mm, acero",TOR-0221,match,paraphrase,bolt,test
+REQ-ROD-002,ROD-0350,ROD-0350,match,code,bearing,test
+REQ-ROD-150,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-CAB-183,"conductor marca ZetaNoCatalogo, 6 mm², verde, cobre PVC",,no_match,unavailable,cable,test
+REQ-TOR-151,tornillo marca Ferrolux,,review,ambiguous,bolt,calibration
+REQ-INT-044,térmico marca Voltara de un polo 13 amperios curva C,INT-0012,match,paraphrase,switch,test
+REQ-TOR-006,TOR-0947,TOR-0947,match,code,bolt,calibration
+REQ-ROD-001,ROD-0124,ROD-0124,match,code,bearing,calibration
+REQ-INT-137,"termco marca Voltara de dos polos, 32 amperios, curva C",INT-0082,match,typo,switch,test
+REQ-INT-058,"térmico marca Voltara de cuatro polos, 63 amperios, curva B",INT-0196,match,paraphrase,switch,test
+REQ-ROD-146,rodamiento marca Axilon,,review,ambiguous,bearing,calibration
+REQ-ROD-012,ROD-0158,ROD-0158,match,code,bearing,test
+REQ-TOR-144,tornillo marca Tornavia,,review,ambiguous,bolt,test
+REQ-LAP-150,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-LAP-164,notebook marca Computeksa,,review,ambiguous,laptop,test
+REQ-INT-091,Favor cotizar urgente: TÉRMICO MARCA AMPELON DE UN POLO 10 AMPERIOS CURVA K gracias.,INT-0809,match,noise,switch,calibration
+REQ-LAP-167,notebook marca Bytevia,,review,ambiguous,laptop,test
+REQ-INT-039,"térmico marca Electrixa de dos polos, 25 amperios, curva K",INT-0279,match,paraphrase,switch,test
+REQ-INT-086,"térmico marca Ampelon de tres polos, 6 amperios, curva Z",INT-0905,match,paraphrase,switch,calibration
+REQ-TOR-131,"preno marca Fixora, diámetro 5 mm, largo 100 mm, acero",TOR-0039,match,typo,bolt,calibration
+REQ-INT-040,"térmico marca Kivora de cuatro polos, 50 amperios, curva D",INT-0793,match,paraphrase,switch,test
+REQ-CAB-194,"conductor marca ZetaNoCatalogo, 6 mm², verde, aluminio PVC",,no_match,unavailable,cable,test
+REQ-TOR-147,tornillo marca Tornavia,,review,ambiguous,bolt,test
+REQ-ROD-083,"rulimán marca Mekora, ref 6201, abierto, holgura C2",ROD-0221,match,paraphrase,bearing,test
+REQ-CAB-172,"conductor marca ZetaNoCatalogo, 4 mm², rojo, cobre PVC",,no_match,unavailable,cable,test
+REQ-CAB-125,"condutor marca Cobrevia, 1,5 mm², rojo, cobre XLPE",CAB-0262,match,typo,cable,test
+REQ-CAB-038,"conductor marca Wirevia, 4 mm², negro, aluminio XLPE",CAB-0912,match,paraphrase,cable,test
+REQ-INT-074,"térmico marca Nordvolt de cuatro polos, 20 amperios, curva C",INT-0572,match,paraphrase,switch,test
+REQ-INT-085,térmico marca Nordvolt de un polo 10 amperios curva K,INT-0409,match,paraphrase,switch,test
+REQ-CAB-005,CAB-0445,CAB-0445,match,code,cable,test
+REQ-ROD-173,"rulimán marca ZetaNoCatalogo, ref 6208, sellado hibrido, holgura CN",,no_match,unavailable,bearing,test
+REQ-LAP-076,"portátil marca Nexora con 16 GB de RAM, disco 1024 GB, display 17,3 pulgadas",LAP-0356,match,paraphrase,laptop,calibration
+REQ-CAB-171,"conductor marca ZetaNoCatalogo, 16 mm², blanco, aluminio PVC",,no_match,unavailable,cable,calibration
+REQ-LAP-053,"portátil marca Novalap con 12 GB de RAM, disco 750 GB, display 17,3 pulgadas",LAP-0908,match,paraphrase,laptop,test
+REQ-CAB-015,CAB-0851,CAB-0851,match,code,cable,test
+REQ-INT-107,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE UN POLO 20 AMPERIOS CURVA C gracias.,INT-0422,match,noise,switch,test
+REQ-LAP-039,"portátil marca Bytevia con 4 GB de RAM, disco 512 GB, display 13,3 pulgadas",LAP-0017,match,paraphrase,laptop,test
+REQ-ROD-004,ROD-0880,ROD-0880,match,code,bearing,test
+REQ-INT-019,INT-0215,INT-0215,match,code,switch,test
+REQ-CAB-124,"condutor marca Flexora, 0,5 mm², blanco, cobre PVC",CAB-0417,match,typo,cable,test
+REQ-TOR-181,"perno marca ZetaNoCatalogo, diámetro 10 mm, largo 50 mm, inoxidable",,no_match,unavailable,bolt,calibration
+REQ-INT-127,"termco marca Voltara de tres polos, 10 amperios, curva Z",INT-0110,match,typo,switch,test
+REQ-INT-022,INT-0993,INT-0993,match,code,switch,test
+REQ-ROD-167,rodamiento marca Mekora,,review,ambiguous,bearing,test
+REQ-ROD-089,"rulimán marca Beralux, ref 6209, sellado goma, holgura C4",ROD-0989,match,paraphrase,bearing,test
+REQ-INT-002,INT-0364,INT-0364,match,code,switch,test
+REQ-TOR-020,TOR-0296,TOR-0296,match,code,bolt,test
+REQ-INT-195,"térmico marca ZetaNoCatalogo de cuatro polos, 13 amperios, curva Z",,no_match,unavailable,switch,test
+REQ-CAB-110,Favor cotizar urgente: CONDUCTOR MARCA COBREVIA ;  1 ; 5 MM² ;  VERDE ;  ALUMINIO XLPE gracias.,CAB-0276,match,noise,cable,test
+REQ-LAP-200,"portátil marca ZetaNoCatalogo con 12 GB de RAM, disco 1024 GB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-ROD-106,Favor cotizar urgente: RULIMÁN MARCA AXILON ;  REF 6206 ;  SELLADO GOMA ;  HOLGURA C2 gracias.,ROD-0526,match,noise,bearing,calibration
+REQ-TOR-102,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 10 MM ;  LARGO 100 MM ;  ACERO gracias.,TOR-0899,match,noise,bolt,test
+REQ-ROD-032,ROD-0208,ROD-0208,match,code,bearing,test
+REQ-ROD-156,rodamiento marca Mekora,,review,ambiguous,bearing,calibration
+REQ-ROD-154,rodamiento marca Norteksa,,review,ambiguous,bearing,test
+REQ-CAB-129,"condutor marca Cablera, 1 mm², negro, cobre XLPE",CAB-0050,match,typo,cable,test
+REQ-INT-162,interruptor marca Ampelon,,review,ambiguous,switch,test
+REQ-TOR-029,TOR-0134,TOR-0134,match,code,bolt,test
+REQ-INT-131,"termco marca Voltara de cuatro polos, 40 amperios, curva Z",INT-0190,match,typo,switch,calibration
+REQ-INT-101,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE UN POLO 20 AMPERIOS CURVA B gracias.,INT-0421,match,noise,switch,calibration
+REQ-TOR-119,Favor cotizar urgente: PERNO MARCA TORNAVIA ;  DIÁMETRO 14 MM ;  LARGO 10 MM ;  INOXIDABLE gracias.,TOR-0322,match,noise,bolt,test
+REQ-ROD-042,"rulimán marca Mekora, ref 6200, sellado goma, holgura CN",ROD-0207,match,paraphrase,bearing,test
+REQ-LAP-017,LAP-0113,LAP-0113,match,code,laptop,test
+REQ-LAP-103,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 16 GB DE RAM ;  DISCO 1024 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0553,match,noise,laptop,test
+REQ-TOR-052,"perno marca Metalix, diámetro 20 mm, largo 60 mm, acero",TOR-0595,match,paraphrase,bolt,test
+REQ-TOR-185,"perno marca ZetaNoCatalogo, diámetro 8 mm, largo 15 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-TOR-192,"perno marca ZetaNoCatalogo, diámetro 14 mm, largo 100 mm, acero",,no_match,unavailable,bolt,test
+REQ-INT-138,"termco marca Electrixa de dos polos, 50 amperios, curva Z",INT-0295,match,typo,switch,test
+REQ-CAB-107,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  10 MM² ;  BLANCO ;  COBRE XLPE gracias.,CAB-0758,match,noise,cable,test
+REQ-LAP-011,LAP-0405,LAP-0405,match,code,laptop,calibration
+REQ-INT-140,"termco marca Voltara de tres polos, 63 amperios, curva Z",INT-0150,match,typo,switch,test
+REQ-ROD-118,Favor cotizar urgente: RULIMÁN MARCA AXILON ;  REF 6203 ;  SELLADO HIBRIDO ;  HOLGURA C3 gracias.,ROD-0478,match,noise,bearing,test
+REQ-LAP-132,"portatil marca Computeksa con 4 GB de RAM, disco 512 GB, display 15,6 pulgadas",LAP-0419,match,typo,laptop,test
+REQ-LAP-156,notebook marca Computeksa,,review,ambiguous,laptop,calibration
+REQ-INT-047,"térmico marca Nordvolt de cuatro polos, 63 amperios, curva K",INT-0599,match,paraphrase,switch,test
+REQ-LAP-107,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 4 GB DE RAM ;  DISCO 2 TB ;  DISPLAY 17 ; 3 PULGADAS gracias.,LAP-0440,match,noise,laptop,test
+REQ-LAP-112,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 16 GB DE RAM ;  DISCO 320 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0930,match,noise,laptop,test
+REQ-ROD-129,"ruliman marca Mekora, ref 6201, sellado goma, holgura C3",ROD-0228,match,typo,bearing,test
+REQ-CAB-128,"condutor marca Cobrevia, 16 mm², rojo, aluminio XLPE",CAB-0364,match,typo,cable,test
+REQ-CAB-197,"conductor marca ZetaNoCatalogo, 10 mm², rojo, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-CAB-084,"conductor marca Cablera, 4 mm², verde, cobre XLPE",CAB-0114,match,paraphrase,cable,test
+REQ-INT-068,térmico marca Nordvolt de un polo 6 amperios curva B,INT-0401,match,paraphrase,switch,test
+REQ-ROD-193,"rulimán marca ZetaNoCatalogo, ref 6202, abierto, holgura CN",,no_match,unavailable,bearing,test
+REQ-INT-041,térmico marca Kivora de un polo 32 amperios curva K,INT-0634,match,paraphrase,switch,calibration
+REQ-INT-125,"termco marca Voltara de dos polos, 25 amperios, curva C",INT-0077,match,typo,switch,test
+REQ-CAB-008,CAB-0937,CAB-0937,match,code,cable,test
+REQ-LAP-139,"portatil marca Novalap con 12 GB de RAM, disco 256 GB, display 15,6 pulgadas",LAP-0887,match,typo,laptop,test
+REQ-INT-130,"termco marca Ampelon de dos polos, 6 amperios, curva D",INT-0853,match,typo,switch,test
+REQ-LAP-077,"portátil marca Novalap con 32 GB de RAM, disco 256 GB, display 13,3 pulgadas",LAP-0965,match,paraphrase,laptop,test
+REQ-TOR-122,"preno marca Ferrolux, diámetro 16 mm, largo 100 mm, acero",TOR-0759,match,typo,bolt,test
+REQ-CAB-135,"condutor marca Alumek, 25 mm², azul, aluminio XLPE",CAB-0788,match,typo,cable,test
+REQ-LAP-016,LAP-0389,LAP-0389,match,code,laptop,calibration
+REQ-TOR-027,TOR-0404,TOR-0404,match,code,bolt,test
+REQ-INT-099,Favor cotizar urgente: TÉRMICO MARCA ELECTRIXA DE DOS POLOS ;  10 AMPERIOS ;  CURVA D gracias.,INT-0258,match,noise,switch,test
+REQ-INT-148,interruptor marca Kivora,,review,ambiguous,switch,test
+REQ-TOR-193,"perno marca ZetaNoCatalogo, diámetro 6 mm, largo 100 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-INT-092,Favor cotizar urgente: TÉRMICO MARCA ELECTRIXA DE UN POLO 6 AMPERIOS CURVA C gracias.,INT-0202,match,noise,switch,test
+REQ-CAB-177,"conductor marca ZetaNoCatalogo, 4 mm², rojo, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-INT-183,"térmico marca ZetaNoCatalogo de dos polos, 10 amperios, curva K",,no_match,unavailable,switch,test
+REQ-CAB-023,CAB-0809,CAB-0809,match,code,cable,test
+REQ-INT-186,"térmico marca ZetaNoCatalogo de tres polos, 63 amperios, curva Z",,no_match,unavailable,switch,calibration
+REQ-INT-060,"térmico marca Ampelon de cuatro polos, 32 amperios, curva C",INT-0982,match,paraphrase,switch,test
+REQ-ROD-179,"rulimán marca ZetaNoCatalogo, ref 6207, abierto, holgura C5",,no_match,unavailable,bearing,test
+REQ-CAB-076,"conductor marca Wirevia, 1 mm², rojo, aluminio XLPE",CAB-0844,match,paraphrase,cable,calibration
+REQ-TOR-045,"perno marca Metalix, diámetro 10 mm, largo 50 mm, inoxidable",TOR-0494,match,paraphrase,bolt,test
+REQ-CAB-187,"conductor marca ZetaNoCatalogo, 0,75 mm², negro, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-ROD-137,"ruliman marca Beralux, ref 6201, abierto, holgura C5",ROD-0825,match,typo,bearing,test
+REQ-ROD-028,ROD-0383,ROD-0383,match,code,bearing,test
+REQ-ROD-108,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6203 ;  SELLADO HIBRIDO ;  HOLGURA CN gracias.,ROD-0077,match,noise,bearing,test
+REQ-INT-007,INT-0482,INT-0482,match,code,switch,test
+REQ-CAB-075,"conductor marca Wirevia, 16 mm², negro, aluminio XLPE",CAB-0972,match,paraphrase,cable,test
+REQ-CAB-009,CAB-0108,CAB-0108,match,code,cable,test
+REQ-TOR-103,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 20 MM ;  LARGO 10 MM ;  INOXIDABLE gracias.,TOR-0982,match,noise,bolt,test
+REQ-CAB-199,"conductor marca ZetaNoCatalogo, 1,5 mm², rojo, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-ROD-144,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-CAB-059,"conductor marca Flexora, 0,75 mm², rojo, cobre XLPE",CAB-0422,match,paraphrase,cable,test
+REQ-TOR-158,tornillo marca Ferrolux,,review,ambiguous,bolt,test
+REQ-INT-111,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE CUATRO POLOS ;  25 AMPERIOS ;  CURVA K gracias.,INT-0579,match,noise,switch,calibration
+REQ-LAP-058,"portátil marca Bytevia con 16 GB de RAM, disco 2 TB, display 17,3 pulgadas",LAP-0160,match,paraphrase,laptop,test
+REQ-ROD-097,Favor cotizar urgente: RULIMÁN MARCA NORTEKSA ;  REF 6202 ;  BLINDADO METAL ;  HOLGURA C2 gracias.,ROD-0651,match,noise,bearing,test
+REQ-TOR-167,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-TOR-118,Favor cotizar urgente: PERNO MARCA FERROLUX ;  DIÁMETRO 18 MM ;  LARGO 15 MM ;  INOXIDABLE gracias.,TOR-0764,match,noise,bolt,test
+REQ-CAB-073,"conductor marca Cobrevia, 0,75 mm², negro, aluminio XLPE",CAB-0232,match,paraphrase,cable,test
+REQ-INT-075,"térmico marca Ampelon de cuatro polos, 25 amperios, curva K",INT-0979,match,paraphrase,switch,test
+REQ-TOR-111,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 14 MM ;  LARGO 100 MM ;  ACERO gracias.,TOR-0539,match,noise,bolt,calibration
+REQ-TOR-073,"perno marca Anclora, diámetro 20 mm, largo 50 mm, inoxidable",TOR-0994,match,paraphrase,bolt,test
+REQ-ROD-092,Favor cotizar urgente: RULIMÁN MARCA AXILON ;  REF 6200 ;  SELLADO GOMA ;  HOLGURA C2 gracias.,ROD-0406,match,noise,bearing,test
+REQ-TOR-093,Favor cotizar urgente: PERNO MARCA FERROLUX ;  DIÁMETRO 20 MM ;  LARGO 80 MM ;  INOXIDABLE gracias.,TOR-0798,match,noise,bolt,test
+REQ-ROD-084,"rulimán marca Axilon, ref 6204, blindado metal, holgura CN",ROD-0492,match,paraphrase,bearing,test
+REQ-INT-027,INT-0997,INT-0997,match,code,switch,test
+REQ-INT-084,"térmico marca Voltara de dos polos, 40 amperios, curva K",INT-0089,match,paraphrase,switch,test
+REQ-INT-104,Favor cotizar urgente: TÉRMICO MARCA AMPELON DE UN POLO 40 AMPERIOS CURVA C gracias.,INT-0837,match,noise,switch,test
+REQ-TOR-128,"preno marca Tornavia, diámetro 20 mm, largo 50 mm, acero",TOR-0393,match,typo,bolt,test
+REQ-ROD-199,"rulimán marca ZetaNoCatalogo, ref 6205, abierto, holgura C3",,no_match,unavailable,bearing,test
+REQ-CAB-109,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  16 MM² ;  AZUL ;  ALUMINIO PVC gracias.,CAB-0767,match,noise,cable,test
+REQ-ROD-079,"rulimán marca Mekora, ref 6204, abierto, holgura CN",ROD-0282,match,paraphrase,bearing,test
+REQ-CAB-170,cable marca Flexora,,review,ambiguous,cable,test
+REQ-INT-109,Favor cotizar urgente: TÉRMICO MARCA ELECTRIXA DE CUATRO POLOS ;  63 AMPERIOS ;  CURVA B gracias.,INT-0396,match,noise,switch,test
+REQ-INT-015,INT-0123,INT-0123,match,code,switch,test
+REQ-ROD-011,ROD-0632,ROD-0632,match,code,bearing,calibration
+REQ-CAB-094,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  4 MM² ;  NEGRO ;  ALUMINIO PVC gracias.,CAB-0911,match,noise,cable,test
+REQ-ROD-121,"ruliman marca Mekora, ref 6208, sellado hibrido, holgura CN",ROD-0377,match,typo,bearing,calibration
+REQ-LAP-002,LAP-0685,LAP-0685,match,code,laptop,test
+REQ-LAP-021,LAP-0806,LAP-0806,match,code,laptop,calibration
+REQ-TOR-176,"perno marca ZetaNoCatalogo, diámetro 10 mm, largo 80 mm, inoxidable",,no_match,unavailable,bolt,calibration
+REQ-ROD-064,"rulimán marca Rotavia, ref 6204, sellado hibrido, holgura CN",ROD-0097,match,paraphrase,bearing,test
+REQ-ROD-093,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6200 ;  SELLADO GOMA ;  HOLGURA C5 gracias.,ROD-0010,match,noise,bearing,test
+REQ-LAP-121,"portatil marca Nexora con 32 GB de RAM, disco 500 GB, display 15,6 pulgadas",LAP-0375,match,typo,laptop,calibration
+REQ-TOR-157,tornillo marca Ferrolux,,review,ambiguous,bolt,test
+REQ-LAP-168,notebook marca Lumitek,,review,ambiguous,laptop,test
+REQ-LAP-136,"portatil marca Computeksa con 32 GB de RAM, disco 2 TB, display 17,3 pulgadas",LAP-0600,match,typo,laptop,calibration
+REQ-CAB-127,"condutor marca Flexora, 1,5 mm², rojo, cobre XLPE",CAB-0462,match,typo,cable,test
+REQ-CAB-032,CAB-0071,CAB-0071,match,code,cable,test
+REQ-ROD-189,"rulimán marca ZetaNoCatalogo, ref 6209, sellado goma, holgura CN",,no_match,unavailable,bearing,test
+REQ-LAP-075,"portátil marca Nexora con 4 GB de RAM, disco 128 GB, display 15,6 pulgadas",LAP-0203,match,paraphrase,laptop,test
+REQ-INT-005,INT-0538,INT-0538,match,code,switch,test
+REQ-LAP-180,"portátil marca ZetaNoCatalogo con 4 GB de RAM, disco 2 TB, display 14 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-100,Favor cotizar urgente: CONDUCTOR MARCA COBREVIA ;  0 ; 5 MM² ;  ROJO ;  ALUMINIO PVC gracias.,CAB-0203,match,noise,cable,test
+REQ-ROD-090,"rulimán marca Axilon, ref 6204, sellado hibrido, holgura C4",ROD-0499,match,paraphrase,bearing,test
+REQ-INT-036,"térmico marca Ampelon de tres polos, 32 amperios, curva Z",INT-0935,match,paraphrase,switch,calibration
+REQ-TOR-080,"perno marca Ferrolux, diámetro 8 mm, largo 15 mm, inoxidable",TOR-0664,match,paraphrase,bolt,test
+REQ-TOR-085,"perno marca Fixora, diámetro 16 mm, largo 25 mm, acero",TOR-0147,match,paraphrase,bolt,test
+REQ-TOR-018,TOR-0132,TOR-0132,match,code,bolt,test
+REQ-INT-081,"térmico marca Nordvolt de tres polos, 10 amperios, curva C",INT-0507,match,paraphrase,switch,calibration
+REQ-ROD-126,"ruliman marca Axilon, ref 6209, abierto, holgura CN",ROD-0582,match,typo,bearing,calibration
+REQ-ROD-029,ROD-0934,ROD-0934,match,code,bearing,test
+REQ-ROD-071,"rulimán marca Beralux, ref 6203, sellado hibrido, holgura C2",ROD-0876,match,paraphrase,bearing,calibration
+REQ-CAB-154,cable marca Alumek,,review,ambiguous,cable,test
+REQ-LAP-106,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 32 GB DE RAM ;  DISCO 1 TB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0991,match,noise,laptop,calibration
+REQ-INT-112,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE UN POLO 40 AMPERIOS CURVA C gracias.,INT-0637,match,noise,switch,test
+REQ-CAB-061,"conductor marca Flexora, 0,5 mm², azul, cobre XLPE",CAB-0406,match,paraphrase,cable,calibration
+REQ-ROD-048,"rulimán marca Mekora, ref 6209, blindado metal, holgura C4",ROD-0394,match,paraphrase,bearing,test
+REQ-ROD-044,"rulimán marca Beralux, ref 6207, blindado metal, holgura CN",ROD-0952,match,paraphrase,bearing,test
+REQ-LAP-120,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 16 GB DE RAM ;  DISCO 128 GB ;  DISPLAY 17 ; 3 PULGADAS gracias.,LAP-0524,match,noise,laptop,test
+REQ-CAB-028,CAB-0098,CAB-0098,match,code,cable,test
+REQ-ROD-153,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-TOR-130,"preno marca Metalix, diámetro 4 mm, largo 60 mm, inoxidable",TOR-0416,match,typo,bolt,test
+REQ-TOR-200,"perno marca ZetaNoCatalogo, diámetro 5 mm, largo 60 mm, acero",,no_match,unavailable,bolt,test
+REQ-TOR-197,"perno marca ZetaNoCatalogo, diámetro 16 mm, largo 20 mm, acero",,no_match,unavailable,bolt,test
+REQ-INT-006,INT-0904,INT-0904,match,code,switch,calibration
+REQ-CAB-011,CAB-0054,CAB-0054,match,code,cable,calibration
+REQ-TOR-199,"perno marca ZetaNoCatalogo, diámetro 16 mm, largo 20 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-CAB-070,"conductor marca Alumek, 1 mm², azul, aluminio XLPE",CAB-0648,match,paraphrase,cable,test
+REQ-INT-071,"térmico marca Electrixa de tres polos, 63 amperios, curva D",INT-0348,match,paraphrase,switch,calibration
+REQ-TOR-198,"perno marca ZetaNoCatalogo, diámetro 5 mm, largo 25 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-TOR-070,"perno marca Anclora, diámetro 20 mm, largo 60 mm, acero",TOR-0995,match,paraphrase,bolt,test
+REQ-TOR-170,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-ROD-059,"rulimán marca Mekora, ref 6201, sellado hibrido, holgura C4",ROD-0239,match,paraphrase,bearing,test
+REQ-ROD-136,"ruliman marca Norteksa, ref 6204, sellado goma, holgura CN",ROD-0687,match,typo,bearing,calibration
+REQ-TOR-162,tornillo marca Anclora,,review,ambiguous,bolt,test
+REQ-LAP-007,LAP-0267,LAP-0267,match,code,laptop,test
+REQ-LAP-198,"portátil marca ZetaNoCatalogo con 4 GB de RAM, disco 750 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-INT-114,Favor cotizar urgente: TÉRMICO MARCA ELECTRIXA DE CUATRO POLOS ;  20 AMPERIOS ;  CURVA D gracias.,INT-0373,match,noise,switch,test
+REQ-CAB-196,"conductor marca ZetaNoCatalogo, 1,5 mm², azul, aluminio XLPE",,no_match,unavailable,cable,calibration
+REQ-INT-124,"termco marca Electrixa de cuatro polos, 13 amperios, curva D",INT-0363,match,typo,switch,test
+REQ-CAB-099,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  1 MM² ;  BLANCO ;  COBRE XLPE gracias.,CAB-0858,match,noise,cable,test
+REQ-ROD-081,"rulimán marca Axilon, ref 6200, sellado hibrido, holgura CN",ROD-0417,match,paraphrase,bearing,calibration
+REQ-INT-025,INT-0010,INT-0010,match,code,switch,test
+REQ-ROD-178,"rulimán marca ZetaNoCatalogo, ref 6202, sellado goma, holgura C5",,no_match,unavailable,bearing,test
+REQ-LAP-176,"portátil marca ZetaNoCatalogo con 16 GB de RAM, disco 1 TB, display 15,6 pulgadas",,no_match,unavailable,laptop,calibration
+REQ-LAP-177,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 750 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-040,"conductor marca Alumek, 1 mm², negro, cobre PVC",CAB-0649,match,paraphrase,cable,test
+REQ-CAB-021,CAB-0280,CAB-0280,match,code,cable,calibration
+REQ-TOR-120,Favor cotizar urgente: PERNO MARCA FERROLUX ;  DIÁMETRO 20 MM ;  LARGO 40 MM ;  ACERO gracias.,TOR-0791,match,noise,bolt,test
+REQ-ROD-162,rodamiento marca Mekora,,review,ambiguous,bearing,test
+REQ-INT-174,térmico marca ZetaNoCatalogo de un polo 25 amperios curva D,,no_match,unavailable,switch,test
+REQ-INT-182,"térmico marca ZetaNoCatalogo de cuatro polos, 10 amperios, curva B",,no_match,unavailable,switch,test
+REQ-CAB-193,"conductor marca ZetaNoCatalogo, 0,5 mm², rojo, cobre PVC",,no_match,unavailable,cable,test
+REQ-TOR-121,"preno marca Tornavia, diámetro 20 mm, largo 25 mm, inoxidable",TOR-0388,match,typo,bolt,calibration
+REQ-ROD-131,"ruliman marca Rotavia, ref 6207, blindado metal, holgura C3",ROD-0153,match,typo,bearing,calibration
+REQ-TOR-148,tornillo marca Ferrolux,,review,ambiguous,bolt,test
+REQ-TOR-152,tornillo marca Anclora,,review,ambiguous,bolt,test
+REQ-INT-157,interruptor marca Voltara,,review,ambiguous,switch,test
+REQ-LAP-025,LAP-0101,LAP-0101,match,code,laptop,test
+REQ-CAB-006,CAB-0896,CAB-0896,match,code,cable,calibration
+REQ-CAB-029,CAB-0368,CAB-0368,match,code,cable,test
+REQ-LAP-092,Favor cotizar urgente: PORTÁTIL MARCA NEXORA CON 32 GB DE RAM ;  DISCO 256 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0365,match,noise,laptop,test
+REQ-TOR-055,"perno marca Tornavia, diámetro 8 mm, largo 50 mm, acero",TOR-0273,match,paraphrase,bolt,test
+REQ-TOR-136,"preno marca Ferrolux, diámetro 8 mm, largo 40 mm, inoxidable",TOR-0672,match,typo,bolt,calibration
+REQ-TOR-092,Favor cotizar urgente: PERNO MARCA TORNAVIA ;  DIÁMETRO 16 MM ;  LARGO 25 MM ;  INOXIDABLE gracias.,TOR-0348,match,noise,bolt,test
+REQ-LAP-102,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 4 GB DE RAM ;  DISCO 500 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0414,match,noise,laptop,test
+REQ-LAP-178,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 256 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-004,CAB-0325,CAB-0325,match,code,cable,test
+REQ-ROD-125,"ruliman marca Beralux, ref 6206, sellado goma, holgura C5",ROD-0930,match,typo,bearing,test
+REQ-ROD-115,Favor cotizar urgente: RULIMÁN MARCA BERALUX ;  REF 6201 ;  SELLADO HIBRIDO ;  HOLGURA C4 gracias.,ROD-0839,match,noise,bearing,test
+REQ-TOR-033,TOR-0648,TOR-0648,match,code,bolt,test
+REQ-CAB-037,"conductor marca Alumek, 25 mm², rojo, cobre PVC",CAB-0781,match,paraphrase,cable,test
+REQ-LAP-049,"portátil marca Lumitek con 8 GB de RAM, disco 750 GB, display 14 pulgadas",LAP-0666,match,paraphrase,laptop,test
+REQ-LAP-072,"portátil marca Novalap con 32 GB de RAM, disco 320 GB, display 17,3 pulgadas",LAP-0972,match,paraphrase,laptop,test
+REQ-TOR-054,"perno marca Anclora, diámetro 4 mm, largo 80 mm, inoxidable",TOR-0818,match,paraphrase,bolt,test
+REQ-TOR-058,"perno marca Anclora, diámetro 6 mm, largo 25 mm, acero",TOR-0847,match,paraphrase,bolt,test
+REQ-ROD-098,Favor cotizar urgente: RULIMÁN MARCA BERALUX ;  REF 6202 ;  ABIERTO ;  HOLGURA C2 gracias.,ROD-0841,match,noise,bearing,test
+REQ-LAP-030,LAP-0504,LAP-0504,match,code,laptop,test
+REQ-ROD-112,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6205 ;  SELLADO GOMA ;  HOLGURA C3 gracias.,ROD-0108,match,noise,bearing,test
+REQ-INT-146,interruptor marca Ampelon,,review,ambiguous,switch,calibration
+REQ-LAP-052,"portátil marca Lumitek con 12 GB de RAM, disco 750 GB, display 17,3 pulgadas",LAP-0708,match,paraphrase,laptop,test
+REQ-INT-191,"térmico marca ZetaNoCatalogo de tres polos, 50 amperios, curva C",,no_match,unavailable,switch,calibration
+REQ-INT-065,térmico marca Voltara de un polo 16 amperios curva K,INT-0019,match,paraphrase,switch,test
+REQ-TOR-041,"perno marca Fixora, diámetro 10 mm, largo 25 mm, acero",TOR-0087,match,paraphrase,bolt,calibration
+REQ-LAP-194,"portátil marca ZetaNoCatalogo con 12 GB de RAM, disco 750 GB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-ROD-036,"rulimán marca Mekora, ref 6208, blindado metal, holgura C5",ROD-0375,match,paraphrase,bearing,calibration
+REQ-TOR-034,TOR-0465,TOR-0465,match,code,bolt,test
+REQ-ROD-076,"rulimán marca Rotavia, ref 6205, abierto, holgura C4",ROD-0104,match,paraphrase,bearing,calibration
+REQ-INT-028,INT-0106,INT-0106,match,code,switch,test
+REQ-LAP-113,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 4 GB DE RAM ;  DISCO 750 GB ;  DISPLAY 17 ; 3 PULGADAS gracias.,LAP-0828,match,noise,laptop,test
+REQ-LAP-079,"portátil marca Lumitek con 8 GB de RAM, disco 640 GB, display 14 pulgadas",LAP-0662,match,paraphrase,laptop,test
+REQ-CAB-120,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  0 ; 75 MM² ;  BLANCO ;  ALUMINIO PVC gracias.,CAB-0639,match,noise,cable,test
+REQ-ROD-062,"rulimán marca Axilon, ref 6202, abierto, holgura C5",ROD-0445,match,paraphrase,bearing,test
+REQ-INT-096,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE UN POLO 63 AMPERIOS CURVA B gracias.,INT-0446,match,noise,switch,calibration
+REQ-CAB-092,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  0 ; 75 MM² ;  BLANCO ;  COBRE XLPE gracias.,CAB-0838,match,noise,cable,test
+REQ-LAP-031,LAP-0569,LAP-0569,match,code,laptop,calibration
+REQ-TOR-076,"perno marca Metalix, diámetro 8 mm, largo 40 mm, acero",TOR-0471,match,paraphrase,bolt,calibration
+REQ-CAB-143,cable marca Flexora,,review,ambiguous,cable,test
+REQ-ROD-188,"rulimán marca ZetaNoCatalogo, ref 6205, blindado metal, holgura C5",,no_match,unavailable,bearing,test
+REQ-INT-150,interruptor marca Voltara,,review,ambiguous,switch,test
+REQ-ROD-155,rodamiento marca Norteksa,,review,ambiguous,bearing,test
+REQ-TOR-017,TOR-0252,TOR-0252,match,code,bolt,test
+REQ-ROD-140,"ruliman marca Mekora, ref 6200, abierto, holgura C5",ROD-0205,match,typo,bearing,test
+REQ-TOR-115,Favor cotizar urgente: PERNO MARCA TORNAVIA ;  DIÁMETRO 20 MM ;  LARGO 40 MM ;  INOXIDABLE gracias.,TOR-0392,match,noise,bolt,test
+REQ-INT-057,"térmico marca Kivora de tres polos, 40 amperios, curva D",INT-0738,match,paraphrase,switch,test
+REQ-LAP-056,"portátil marca Lumitek con 12 GB de RAM, disco 640 GB, display 14 pulgadas",LAP-0702,match,paraphrase,laptop,calibration
+REQ-TOR-062,"perno marca Metalix, diámetro 5 mm, largo 80 mm, acero",TOR-0437,match,paraphrase,bolt,test
+REQ-ROD-051,"rulimán marca Rotavia, ref 6208, blindado metal, holgura C4",ROD-0174,match,paraphrase,bearing,calibration
+REQ-CAB-114,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  0 ; 5 MM² ;  VERDE ;  ALUMINIO XLPE gracias.,CAB-0016,match,noise,cable,test
+REQ-ROD-024,ROD-0443,ROD-0443,match,code,bearing,test
+REQ-INT-172,"térmico marca ZetaNoCatalogo de cuatro polos, 32 amperios, curva D",,no_match,unavailable,switch,test
+REQ-ROD-008,ROD-0569,ROD-0569,match,code,bearing,test
+REQ-LAP-047,"portátil marca Bytevia con 4 GB de RAM, disco 750 GB, display 15,6 pulgadas",LAP-0027,match,paraphrase,laptop,test
+REQ-TOR-025,TOR-0138,TOR-0138,match,code,bolt,test
+REQ-TOR-124,"preno marca Fixora, diámetro 20 mm, largo 20 mm, inoxidable",TOR-0186,match,typo,bolt,test
+REQ-INT-029,INT-0763,INT-0763,match,code,switch,test
+REQ-CAB-058,"conductor marca Wirevia, 0,75 mm², negro, cobre PVC",CAB-0829,match,paraphrase,cable,test
+REQ-TOR-021,TOR-0257,TOR-0257,match,code,bolt,calibration
+REQ-INT-102,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE DOS POLOS ;  40 AMPERIOS ;  CURVA K gracias.,INT-0689,match,noise,switch,test
+REQ-CAB-039,"conductor marca Flexora, 6 mm², rojo, cobre XLPE",CAB-0522,match,paraphrase,cable,test
+REQ-INT-067,"térmico marca Voltara de dos polos, 13 amperios, curva K",INT-0064,match,paraphrase,switch,test
+REQ-CAB-141,cable marca Cobrevia,,review,ambiguous,cable,calibration
+REQ-TOR-087,"perno marca Ferrolux, diámetro 16 mm, largo 20 mm, inoxidable",TOR-0746,match,paraphrase,bolt,test
+REQ-ROD-094,Favor cotizar urgente: RULIMÁN MARCA AXILON ;  REF 6202 ;  BLINDADO METAL ;  HOLGURA C3 gracias.,ROD-0453,match,noise,bearing,test
+REQ-INT-142,interruptor marca Electrixa,,review,ambiguous,switch,test
+REQ-CAB-184,"conductor marca ZetaNoCatalogo, 1 mm², verde, cobre XLPE",,no_match,unavailable,cable,test
+REQ-INT-089,térmico marca Nordvolt de un polo 40 amperios curva B,INT-0436,match,paraphrase,switch,test
+REQ-CAB-079,"conductor marca Alumek, 4 mm², blanco, cobre PVC",CAB-0717,match,paraphrase,cable,test
+REQ-CAB-186,"conductor marca ZetaNoCatalogo, 1 mm², azul, cobre XLPE",,no_match,unavailable,cable,calibration
+REQ-INT-126,"termco marca Voltara de dos polos, 50 amperios, curva B",INT-0091,match,typo,switch,calibration
+REQ-INT-122,"termco marca Ampelon de tres polos, 16 amperios, curva Z",INT-0920,match,typo,switch,test
+REQ-LAP-196,"portátil marca ZetaNoCatalogo con 16 GB de RAM, disco 2 TB, display 13,3 pulgadas",,no_match,unavailable,laptop,calibration
+REQ-CAB-190,"conductor marca ZetaNoCatalogo, 1,5 mm², azul, cobre XLPE",,no_match,unavailable,cable,test
+REQ-TOR-123,"preno marca Metalix, diámetro 8 mm, largo 25 mm, inoxidable",TOR-0468,match,typo,bolt,test
+REQ-LAP-111,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 32 GB DE RAM ;  DISCO 500 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0973,match,noise,laptop,calibration
+REQ-TOR-014,TOR-0467,TOR-0467,match,code,bolt,test
+REQ-ROD-052,"rulimán marca Mekora, ref 6208, sellado hibrido, holgura C5",ROD-0380,match,paraphrase,bearing,test
+REQ-TOR-141,tornillo marca Tornavia,,review,ambiguous,bolt,calibration
+REQ-TOR-091,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 12 MM ;  LARGO 30 MM ;  ACERO gracias.,TOR-0509,match,noise,bolt,calibration
+REQ-TOR-036,"perno marca Anclora, diámetro 4 mm, largo 25 mm, acero",TOR-0807,match,paraphrase,bolt,calibration
+REQ-ROD-055,"rulimán marca Beralux, ref 6200, sellado goma, holgura C4",ROD-0809,match,paraphrase,bearing,test
+REQ-ROD-031,ROD-0745,ROD-0745,match,code,bearing,calibration
+REQ-ROD-164,rodamiento marca Axilon,,review,ambiguous,bearing,test
+REQ-TOR-183,"perno marca ZetaNoCatalogo, diámetro 10 mm, largo 10 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-LAP-172,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 1024 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-071,"conductor marca Wirevia, 0,75 mm², azul, aluminio PVC",CAB-0827,match,paraphrase,cable,calibration
+REQ-INT-179,térmico marca ZetaNoCatalogo de un polo 16 amperios curva D,,no_match,unavailable,switch,test
+REQ-ROD-053,"rulimán marca Mekora, ref 6203, sellado goma, holgura C5",ROD-0270,match,paraphrase,bearing,test
+REQ-LAP-104,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 12 GB DE RAM ;  DISCO 750 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0906,match,noise,laptop,test
+REQ-TOR-194,"perno marca ZetaNoCatalogo, diámetro 18 mm, largo 60 mm, acero",,no_match,unavailable,bolt,test
+REQ-INT-038,térmico marca Voltara de un polo 40 amperios curva C,INT-0037,match,paraphrase,switch,test
+REQ-ROD-075,"rulimán marca Rotavia, ref 6209, blindado metal, holgura C5",ROD-0195,match,paraphrase,bearing,test
+REQ-INT-090,térmico marca Ampelon de un polo 20 amperios curva K,INT-0824,match,paraphrase,switch,test
+REQ-ROD-160,rodamiento marca Norteksa,,review,ambiguous,bearing,test
+REQ-LAP-185,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 256 GB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-TOR-071,"perno marca Metalix, diámetro 8 mm, largo 100 mm, inoxidable",TOR-0480,match,paraphrase,bolt,calibration
+REQ-CAB-055,"conductor marca Cobrevia, 2,5 mm², azul, aluminio PVC",CAB-0287,match,paraphrase,cable,test
+REQ-INT-168,interruptor marca Nordvolt,,review,ambiguous,switch,test
+REQ-LAP-034,LAP-0895,LAP-0895,match,code,laptop,test
+REQ-ROD-122,"ruliman marca Norteksa, ref 6206, sellado goma, holgura CN",ROD-0727,match,typo,bearing,test
+REQ-ROD-088,"rulimán marca Rotavia, ref 6200, sellado goma, holgura C2",ROD-0006,match,paraphrase,bearing,test
+REQ-TOR-154,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-INT-014,INT-0880,INT-0880,match,code,switch,test
+REQ-ROD-046,"rulimán marca Axilon, ref 6205, sellado goma, holgura C3",ROD-0508,match,paraphrase,bearing,calibration
+REQ-INT-108,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE TRES POLOS ;  16 AMPERIOS ;  CURVA D gracias.,INT-0718,match,noise,switch,test
+REQ-ROD-185,"rulimán marca ZetaNoCatalogo, ref 6204, sellado hibrido, holgura C4",,no_match,unavailable,bearing,test
+REQ-CAB-188,"conductor marca ZetaNoCatalogo, 2,5 mm², blanco, aluminio PVC",,no_match,unavailable,cable,test
+REQ-INT-017,INT-0353,INT-0353,match,code,switch,test
+REQ-ROD-138,"ruliman marca Rotavia, ref 6203, sellado goma, holgura C5",ROD-0070,match,typo,bearing,test
+REQ-INT-030,INT-0712,INT-0712,match,code,switch,test
+REQ-TOR-156,tornillo marca Metalix,,review,ambiguous,bolt,calibration
+REQ-CAB-113,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  0 ; 5 MM² ;  NEGRO ;  ALUMINIO XLPE gracias.,CAB-0412,match,noise,cable,test
+REQ-LAP-124,"portatil marca Lumitek con 32 GB de RAM, disco 256 GB, display 14 pulgadas",LAP-0766,match,typo,laptop,test
+REQ-INT-132,"termco marca Kivora de tres polos, 50 amperios, curva Z",INT-0745,match,typo,switch,test
+REQ-CAB-106,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  1 ; 5 MM² ;  NEGRO ;  ALUMINIO PVC gracias.,CAB-0671,match,noise,cable,calibration
+REQ-INT-199,térmico marca ZetaNoCatalogo de un polo 32 amperios curva C,,no_match,unavailable,switch,test
+REQ-INT-153,interruptor marca Nordvolt,,review,ambiguous,switch,test
+REQ-INT-155,interruptor marca Voltara,,review,ambiguous,switch,test
+REQ-ROD-182,"rulimán marca ZetaNoCatalogo, ref 6205, blindado metal, holgura CN",,no_match,unavailable,bearing,test
+REQ-TOR-178,"perno marca ZetaNoCatalogo, diámetro 10 mm, largo 20 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-TOR-030,TOR-0450,TOR-0450,match,code,bolt,test
+REQ-ROD-152,rodamiento marca Mekora,,review,ambiguous,bearing,test
+REQ-ROD-057,"rulimán marca Beralux, ref 6209, blindado metal, holgura C2",ROD-0991,match,paraphrase,bearing,test
+REQ-LAP-066,"portátil marca Bytevia con 8 GB de RAM, disco 1024 GB, display 14 pulgadas",LAP-0074,match,paraphrase,laptop,calibration
+REQ-INT-128,"termco marca Nordvolt de tres polos, 63 amperios, curva Z",INT-0550,match,typo,switch,test
+REQ-TOR-023,TOR-0213,TOR-0213,match,code,bolt,test
+REQ-TOR-043,"perno marca Fixora, diámetro 12 mm, largo 80 mm, acero",TOR-0117,match,paraphrase,bolt,test
+REQ-LAP-064,"portátil marca Computeksa con 32 GB de RAM, disco 2 TB, display 15,6 pulgadas",LAP-0599,match,paraphrase,laptop,test
+REQ-CAB-175,"conductor marca ZetaNoCatalogo, 6 mm², blanco, aluminio PVC",,no_match,unavailable,cable,test
+REQ-INT-129,"termco marca Nordvolt de dos polos, 13 amperios, curva Z",INT-0465,match,typo,switch,test
+REQ-CAB-089,"conductor marca Cobrevia, 1,5 mm², verde, cobre XLPE",CAB-0274,match,paraphrase,cable,test
+REQ-ROD-047,"rulimán marca Norteksa, ref 6200, sellado hibrido, holgura CN",ROD-0617,match,paraphrase,bearing,test
+REQ-LAP-054,"portátil marca Novalap con 12 GB de RAM, disco 512 GB, display 15,6 pulgadas",LAP-0899,match,paraphrase,laptop,test
+REQ-LAP-097,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 8 GB DE RAM ;  DISCO 512 GB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0459,match,noise,laptop,test
+REQ-LAP-183,"portátil marca ZetaNoCatalogo con 16 GB de RAM, disco 1 TB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-033,CAB-0786,CAB-0786,match,code,cable,test
+REQ-LAP-074,"portátil marca Bytevia con 4 GB de RAM, disco 1 TB, display 14 pulgadas",LAP-0030,match,paraphrase,laptop,test
+REQ-ROD-074,"rulimán marca Beralux, ref 6200, sellado hibrido, holgura C3",ROD-0818,match,paraphrase,bearing,test
+REQ-INT-192,"térmico marca ZetaNoCatalogo de dos polos, 63 amperios, curva C",,no_match,unavailable,switch,test
+REQ-TOR-059,"perno marca Fixora, diámetro 10 mm, largo 20 mm, inoxidable",TOR-0086,match,paraphrase,bolt,test
+REQ-ROD-119,Favor cotizar urgente: RULIMÁN MARCA BERALUX ;  REF 6208 ;  BLINDADO METAL ;  HOLGURA CN gracias.,ROD-0972,match,noise,bearing,test
+REQ-CAB-191,"conductor marca ZetaNoCatalogo, 2,5 mm², rojo, aluminio PVC",,no_match,unavailable,cable,calibration
+REQ-INT-066,térmico marca Ampelon de un polo 6 amperios curva K,INT-0804,match,paraphrase,switch,calibration
+REQ-ROD-166,rodamiento marca Rotavia,,review,ambiguous,bearing,calibration
+REQ-ROD-100,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6209 ;  ABIERTO ;  HOLGURA C2 gracias.,ROD-0181,match,noise,bearing,test
+REQ-LAP-127,"portatil marca Computeksa con 16 GB de RAM, disco 500 GB, display 15,6 pulgadas",LAP-0535,match,typo,laptop,test
+REQ-LAP-135,"portatil marca Novalap con 12 GB de RAM, disco 500 GB, display 17,3 pulgadas",LAP-0896,match,typo,laptop,test
+REQ-INT-064,"térmico marca Nordvolt de tres polos, 20 amperios, curva B",INT-0521,match,paraphrase,switch,test
+REQ-CAB-169,cable marca Alumek,,review,ambiguous,cable,test
+REQ-LAP-061,"portátil marca Novalap con 4 GB de RAM, disco 500 GB, display 15,6 pulgadas",LAP-0815,match,paraphrase,laptop,calibration
+REQ-LAP-012,LAP-0431,LAP-0431,match,code,laptop,test
+REQ-CAB-025,CAB-0183,CAB-0183,match,code,cable,test
+REQ-ROD-025,ROD-0634,ROD-0634,match,code,bearing,test
+REQ-ROD-082,"rulimán marca Mekora, ref 6208, sellado goma, holgura CN",ROD-0367,match,paraphrase,bearing,test
+REQ-INT-133,"termco marca Nordvolt de dos polos, 20 amperios, curva D",INT-0473,match,typo,switch,test
+REQ-TOR-146,tornillo marca Ferrolux,,review,ambiguous,bolt,calibration
+REQ-LAP-071,"portátil marca Nexora con 4 GB de RAM, disco 500 GB, display 17,3 pulgadas",LAP-0216,match,paraphrase,laptop,calibration
+REQ-CAB-119,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  2 ; 5 MM² ;  BLANCO ;  COBRE PVC gracias.,CAB-0897,match,noise,cable,test
+REQ-LAP-044,"portátil marca Nexora con 4 GB de RAM, disco 750 GB, display 17,3 pulgadas",LAP-0228,match,paraphrase,laptop,test
+REQ-ROD-009,ROD-0058,ROD-0058,match,code,bearing,test
+REQ-INT-154,interruptor marca Nordvolt,,review,ambiguous,switch,test
+REQ-INT-194,"térmico marca ZetaNoCatalogo de tres polos, 6 amperios, curva C",,no_match,unavailable,switch,test
+REQ-INT-079,"térmico marca Ampelon de cuatro polos, 25 amperios, curva B",INT-0976,match,paraphrase,switch,test
+REQ-TOR-116,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 8 MM ;  LARGO 15 MM ;  INOXIDABLE gracias.,TOR-0864,match,noise,bolt,calibration
+REQ-TOR-072,"perno marca Fixora, diámetro 14 mm, largo 100 mm, inoxidable",TOR-0140,match,paraphrase,bolt,test
+REQ-LAP-126,"portatil marca Bytevia con 32 GB de RAM, disco 1024 GB, display 15,6 pulgadas",LAP-0195,match,typo,laptop,calibration
+REQ-CAB-017,CAB-0785,CAB-0785,match,code,cable,test
+REQ-CAB-035,CAB-0282,CAB-0282,match,code,cable,test
+REQ-TOR-046,"perno marca Tornavia, diámetro 4 mm, largo 10 mm, acero",TOR-0201,match,paraphrase,bolt,calibration
+REQ-TOR-112,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 18 MM ;  LARGO 100 MM ;  ACERO gracias.,TOR-0579,match,noise,bolt,test
+REQ-LAP-085,"portátil marca Bytevia con 16 GB de RAM, disco 1024 GB, display 15,6 pulgadas",LAP-0155,match,paraphrase,laptop,test
+REQ-TOR-165,tornillo marca Anclora,,review,ambiguous,bolt,test
+REQ-CAB-153,cable marca Flexora,,review,ambiguous,cable,test
+REQ-ROD-039,"rulimán marca Axilon, ref 6209, sellado hibrido, holgura C3",ROD-0598,match,paraphrase,bearing,test
+REQ-CAB-064,"conductor marca Cobrevia, 2,5 mm², negro, aluminio XLPE",CAB-0292,match,paraphrase,cable,test
+REQ-TOR-126,"preno marca Fixora, diámetro 12 mm, largo 30 mm, acero",TOR-0109,match,typo,bolt,calibration
+REQ-CAB-010,CAB-0030,CAB-0030,match,code,cable,test
+REQ-ROD-133,"ruliman marca Norteksa, ref 6200, abierto, holgura C5",ROD-0605,match,typo,bearing,test
+REQ-TOR-069,"perno marca Anclora, diámetro 10 mm, largo 30 mm, inoxidable",TOR-0890,match,paraphrase,bolt,test
+REQ-ROD-107,Favor cotizar urgente: RULIMÁN MARCA NORTEKSA ;  REF 6209 ;  SELLADO GOMA ;  HOLGURA C5 gracias.,ROD-0790,match,noise,bearing,test
+REQ-CAB-146,cable marca Wirevia,,review,ambiguous,cable,calibration
+REQ-LAP-014,LAP-0618,LAP-0618,match,code,laptop,test
+REQ-LAP-171,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 2 TB, display 14 pulgadas",,no_match,unavailable,laptop,calibration
+REQ-CAB-102,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  16 MM² ;  NEGRO ;  ALUMINIO PVC gracias.,CAB-0971,match,noise,cable,test
+REQ-TOR-187,"perno marca ZetaNoCatalogo, diámetro 5 mm, largo 60 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-LAP-128,"portatil marca Lumitek con 4 GB de RAM, disco 640 GB, display 17,3 pulgadas",LAP-0624,match,typo,laptop,test
+REQ-INT-110,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE TRES POLOS ;  32 AMPERIOS ;  CURVA Z gracias.,INT-0535,match,noise,switch,test
+REQ-LAP-141,notebook marca Computeksa,,review,ambiguous,laptop,calibration
+REQ-LAP-045,"portátil marca Nexora con 4 GB de RAM, disco 1 TB, display 15,6 pulgadas",LAP-0231,match,paraphrase,laptop,test
+REQ-ROD-013,ROD-0209,ROD-0209,match,code,bearing,test
+REQ-CAB-096,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  1 ; 5 MM² ;  VERDE ;  COBRE PVC gracias.,CAB-0073,match,noise,cable,calibration
+REQ-TOR-024,TOR-0624,TOR-0624,match,code,bolt,test
+REQ-LAP-024,LAP-0284,LAP-0284,match,code,laptop,test
+REQ-CAB-173,"conductor marca ZetaNoCatalogo, 0,75 mm², azul, cobre PVC",,no_match,unavailable,cable,test
+REQ-TOR-065,"perno marca Ferrolux, diámetro 16 mm, largo 80 mm, acero",TOR-0757,match,paraphrase,bolt,test
+REQ-ROD-072,"rulimán marca Axilon, ref 6204, abierto, holgura C2",ROD-0481,match,paraphrase,bearing,test
+REQ-INT-185,"térmico marca ZetaNoCatalogo de tres polos, 20 amperios, curva C",,no_match,unavailable,switch,test
+REQ-LAP-086,"portátil marca Computeksa con 32 GB de RAM, disco 1 TB, display 14 pulgadas",LAP-0590,match,paraphrase,laptop,calibration
+REQ-INT-164,interruptor marca Voltara,,review,ambiguous,switch,test
+REQ-TOR-068,"perno marca Fixora, diámetro 18 mm, largo 60 mm, inoxidable",TOR-0176,match,paraphrase,bolt,test
+REQ-CAB-200,"conductor marca ZetaNoCatalogo, 0,75 mm², verde, cobre XLPE",,no_match,unavailable,cable,test
+REQ-TOR-164,tornillo marca Tornavia,,review,ambiguous,bolt,test
+REQ-CAB-048,"conductor marca Flexora, 0,5 mm², rojo, cobre PVC",CAB-0401,match,paraphrase,cable,test
+REQ-INT-021,INT-0802,INT-0802,match,code,switch,calibration
+REQ-ROD-148,rodamiento marca Beralux,,review,ambiguous,bearing,test
+REQ-CAB-158,cable marca Alumek,,review,ambiguous,cable,test
+REQ-ROD-058,"rulimán marca Rotavia, ref 6206, sellado goma, holgura C4",ROD-0129,match,paraphrase,bearing,test
+REQ-ROD-200,"rulimán marca ZetaNoCatalogo, ref 6208, sellado hibrido, holgura C5",,no_match,unavailable,bearing,test
+REQ-CAB-030,CAB-0060,CAB-0060,match,code,cable,test
+REQ-ROD-023,ROD-0520,ROD-0520,match,code,bearing,test
+REQ-TOR-195,"perno marca ZetaNoCatalogo, diámetro 5 mm, largo 100 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-LAP-084,"portátil marca Bytevia con 4 GB de RAM, disco 1 TB, display 13,3 pulgadas",LAP-0029,match,paraphrase,laptop,test
+REQ-INT-053,"térmico marca Voltara de tres polos, 16 amperios, curva B",INT-0116,match,paraphrase,switch,test
+REQ-ROD-027,ROD-0940,ROD-0940,match,code,bearing,test
+REQ-TOR-177,"perno marca ZetaNoCatalogo, diámetro 20 mm, largo 50 mm, acero",,no_match,unavailable,bolt,test
+REQ-TOR-101,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 6 MM ;  LARGO 30 MM ;  INOXIDABLE gracias.,TOR-0850,match,noise,bolt,calibration
+REQ-LAP-134,"portatil marca Novalap con 8 GB de RAM, disco 320 GB, display 15,6 pulgadas",LAP-0851,match,typo,laptop,test
+REQ-CAB-101,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  6 MM² ;  AZUL ;  ALUMINIO XLPE gracias.,CAB-0128,match,noise,cable,calibration
+REQ-CAB-080,"conductor marca Cobrevia, 6 mm², verde, aluminio XLPE",CAB-0336,match,paraphrase,cable,test
+REQ-LAP-142,notebook marca Novalap,,review,ambiguous,laptop,test
+REQ-TOR-135,"preno marca Anclora, diámetro 14 mm, largo 10 mm, acero",TOR-0921,match,typo,bolt,test
+REQ-LAP-109,Favor cotizar urgente: PORTÁTIL MARCA BYTEVIA CON 32 GB DE RAM ;  DISCO 500 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0173,match,noise,laptop,test
+REQ-TOR-117,Favor cotizar urgente: PERNO MARCA FIXORA ;  DIÁMETRO 18 MM ;  LARGO 25 MM ;  ACERO gracias.,TOR-0167,match,noise,bolt,test
+REQ-ROD-157,rodamiento marca Norteksa,,review,ambiguous,bearing,test
+REQ-INT-173,"térmico marca ZetaNoCatalogo de cuatro polos, 6 amperios, curva C",,no_match,unavailable,switch,test
+REQ-INT-200,"térmico marca ZetaNoCatalogo de tres polos, 63 amperios, curva B",,no_match,unavailable,switch,test
+REQ-ROD-050,"rulimán marca Rotavia, ref 6205, blindado metal, holgura C3",ROD-0113,match,paraphrase,bearing,test
+REQ-TOR-133,"preno marca Fixora, diámetro 20 mm, largo 40 mm, acero",TOR-0191,match,typo,bolt,test
+REQ-TOR-153,tornillo marca Anclora,,review,ambiguous,bolt,test
+REQ-LAP-123,"portatil marca Novalap con 12 GB de RAM, disco 640 GB, display 17,3 pulgadas",LAP-0904,match,typo,laptop,test
+REQ-LAP-122,"portatil marca Bytevia con 4 GB de RAM, disco 256 GB, display 17,3 pulgadas",LAP-0008,match,typo,laptop,test
+REQ-TOR-074,"perno marca Tornavia, diámetro 18 mm, largo 20 mm, acero",TOR-0365,match,paraphrase,bolt,test
+REQ-TOR-189,"perno marca ZetaNoCatalogo, diámetro 18 mm, largo 60 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-ROD-041,"rulimán marca Beralux, ref 6200, abierto, holgura C5",ROD-0805,match,paraphrase,bearing,calibration
+REQ-CAB-056,"conductor marca Alumek, 0,75 mm², negro, aluminio XLPE",CAB-0632,match,paraphrase,cable,calibration
+REQ-LAP-144,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-ROD-065,"rulimán marca Rotavia, ref 6208, abierto, holgura C4",ROD-0164,match,paraphrase,bearing,test
+REQ-LAP-162,notebook marca Lumitek,,review,ambiguous,laptop,test
+REQ-ROD-168,rodamiento marca Beralux,,review,ambiguous,bearing,test
+REQ-CAB-013,CAB-0374,CAB-0374,match,code,cable,test
+REQ-LAP-018,LAP-0881,LAP-0881,match,code,laptop,test
+REQ-TOR-012,TOR-0513,TOR-0513,match,code,bolt,test
+REQ-TOR-100,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 16 MM ;  LARGO 50 MM ;  INOXIDABLE gracias.,TOR-0554,match,noise,bolt,test
+REQ-LAP-195,"portátil marca ZetaNoCatalogo con 12 GB de RAM, disco 750 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-LAP-090,"portátil marca Bytevia con 16 GB de RAM, disco 128 GB, display 15,6 pulgadas",LAP-0123,match,paraphrase,laptop,test
+REQ-CAB-156,cable marca Cobrevia,,review,ambiguous,cable,calibration
+REQ-TOR-163,tornillo marca Tornavia,,review,ambiguous,bolt,test
+REQ-CAB-041,"conductor marca Flexora, 25 mm², verde, aluminio XLPE",CAB-0596,match,paraphrase,cable,calibration
+REQ-ROD-045,"rulimán marca Rotavia, ref 6203, sellado hibrido, holgura C2",ROD-0076,match,paraphrase,bearing,test
+REQ-ROD-020,ROD-0321,ROD-0321,match,code,bearing,test
+REQ-ROD-170,rodamiento marca Norteksa,,review,ambiguous,bearing,test
+REQ-ROD-159,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-INT-100,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE DOS POLOS ;  20 AMPERIOS ;  CURVA C gracias.,INT-0472,match,noise,switch,test
+REQ-ROD-151,rodamiento marca Beralux,,review,ambiguous,bearing,calibration
+REQ-TOR-094,Favor cotizar urgente: PERNO MARCA TORNAVIA ;  DIÁMETRO 10 MM ;  LARGO 50 MM ;  ACERO gracias.,TOR-0293,match,noise,bolt,test
+REQ-CAB-091,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  2 ; 5 MM² ;  ROJO ;  COBRE PVC gracias.,CAB-0681,match,noise,cable,calibration
+REQ-CAB-087,"conductor marca Flexora, 6 mm², negro, aluminio XLPE",CAB-0532,match,paraphrase,cable,test
+REQ-CAB-049,"conductor marca Cobrevia, 1 mm², blanco, aluminio PVC",CAB-0259,match,paraphrase,cable,test
+REQ-INT-069,"térmico marca Ampelon de cuatro polos, 63 amperios, curva Z",INT-1000,match,paraphrase,switch,test
+REQ-LAP-186,"portátil marca ZetaNoCatalogo con 32 GB de RAM, disco 512 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,calibration
+REQ-LAP-062,"portátil marca Computeksa con 8 GB de RAM, disco 256 GB, display 13,3 pulgadas",LAP-0445,match,paraphrase,laptop,test
+REQ-ROD-186,"rulimán marca ZetaNoCatalogo, ref 6206, sellado goma, holgura C2",,no_match,unavailable,bearing,calibration
+REQ-LAP-147,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-CAB-082,"conductor marca Alumek, 1 mm², azul, cobre XLPE",CAB-0646,match,paraphrase,cable,test
+REQ-INT-049,"térmico marca Kivora de tres polos, 40 amperios, curva Z",INT-0740,match,paraphrase,switch,test
+REQ-INT-134,termco marca Electrixa de un polo 40 amperios curva C,INT-0237,match,typo,switch,test
+REQ-CAB-098,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  0 ; 5 MM² ;  ROJO ;  COBRE XLPE gracias.,CAB-0402,match,noise,cable,test
+REQ-TOR-028,TOR-0957,TOR-0957,match,code,bolt,test
+REQ-INT-156,interruptor marca Nordvolt,,review,ambiguous,switch,calibration
+REQ-CAB-016,CAB-0349,CAB-0349,match,code,cable,calibration
+REQ-TOR-019,TOR-0012,TOR-0012,match,code,bolt,test
+REQ-ROD-005,ROD-0017,ROD-0017,match,code,bearing,test
+REQ-LAP-068,"portátil marca Computeksa con 32 GB de RAM, disco 1024 GB, display 17,3 pulgadas",LAP-0596,match,paraphrase,laptop,test
+REQ-ROD-142,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-INT-171,"térmico marca ZetaNoCatalogo de dos polos, 40 amperios, curva Z",,no_match,unavailable,switch,calibration
+REQ-CAB-116,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  4 MM² ;  NEGRO ;  COBRE XLPE gracias.,CAB-0510,match,noise,cable,calibration
+REQ-CAB-138,"condutor marca Flexora, 2,5 mm², blanco, aluminio PVC",CAB-0499,match,typo,cable,test
+REQ-CAB-145,cable marca Cobrevia,,review,ambiguous,cable,test
+REQ-TOR-056,"perno marca Anclora, diámetro 16 mm, largo 15 mm, acero",TOR-0943,match,paraphrase,bolt,calibration
+REQ-LAP-100,Favor cotizar urgente: PORTÁTIL MARCA NEXORA CON 32 GB DE RAM ;  DISCO 1 TB ;  DISPLAY 14 PULGADAS gracias.,LAP-0390,match,noise,laptop,test
+REQ-ROD-043,"rulimán marca Rotavia, ref 6204, sellado goma, holgura CN",ROD-0087,match,paraphrase,bearing,test
+REQ-INT-070,"térmico marca Kivora de cuatro polos, 32 amperios, curva C",INT-0782,match,paraphrase,switch,test
+REQ-TOR-106,Favor cotizar urgente: PERNO MARCA FIXORA ;  DIÁMETRO 12 MM ;  LARGO 15 MM ;  INOXIDABLE gracias.,TOR-0104,match,noise,bolt,calibration
+REQ-LAP-137,"portatil marca Lumitek con 12 GB de RAM, disco 128 GB, display 14 pulgadas",LAP-0682,match,typo,laptop,test
+REQ-LAP-174,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 320 GB, display 14 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-192,"conductor marca ZetaNoCatalogo, 10 mm², azul, cobre PVC",,no_match,unavailable,cable,test
+REQ-INT-035,INT-0360,INT-0360,match,code,switch,test
+REQ-INT-026,INT-0059,INT-0059,match,code,switch,calibration
+REQ-CAB-062,"conductor marca Wirevia, 10 mm², blanco, aluminio XLPE",CAB-0960,match,paraphrase,cable,test
+REQ-LAP-119,Favor cotizar urgente: PORTÁTIL MARCA BYTEVIA CON 8 GB DE RAM ;  DISCO 640 GB ;  DISPLAY 17 ; 3 PULGADAS gracias.,LAP-0064,match,noise,laptop,test
+REQ-INT-046,térmico marca Ampelon de un polo 50 amperios curva K,INT-0844,match,paraphrase,switch,calibration
+REQ-TOR-040,"perno marca Fixora, diámetro 8 mm, largo 20 mm, acero",TOR-0065,match,paraphrase,bolt,test
+REQ-ROD-194,"rulimán marca ZetaNoCatalogo, ref 6208, blindado metal, holgura C3",,no_match,unavailable,bearing,test
+REQ-INT-170,interruptor marca Nordvolt,,review,ambiguous,switch,test
+REQ-LAP-108,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 32 GB DE RAM ;  DISCO 500 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0573,match,noise,laptop,test
+REQ-TOR-004,TOR-0970,TOR-0970,match,code,bolt,test
+REQ-INT-117,Favor cotizar urgente: TÉRMICO MARCA ELECTRIXA DE DOS POLOS ;  20 AMPERIOS ;  CURVA B gracias.,INT-0271,match,noise,switch,test
+REQ-INT-032,INT-0897,INT-0897,match,code,switch,test
+REQ-INT-118,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE UN POLO 32 AMPERIOS CURVA Z gracias.,INT-0635,match,noise,switch,test
+REQ-INT-095,Favor cotizar urgente: TÉRMICO MARCA AMPELON DE UN POLO 20 AMPERIOS CURVA C gracias.,INT-0822,match,noise,switch,test
+REQ-ROD-096,Favor cotizar urgente: RULIMÁN MARCA MEKORA ;  REF 6207 ;  SELLADO HIBRIDO ;  HOLGURA CN gracias.,ROD-0357,match,noise,bearing,calibration
+REQ-TOR-099,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 5 MM ;  LARGO 15 MM ;  INOXIDABLE gracias.,TOR-0824,match,noise,bolt,test
+REQ-CAB-198,"conductor marca ZetaNoCatalogo, 6 mm², negro, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-TOR-150,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-LAP-153,notebook marca Computeksa,,review,ambiguous,laptop,test
+REQ-LAP-055,"portátil marca Nexora con 32 GB de RAM, disco 750 GB, display 13,3 pulgadas",LAP-0385,match,paraphrase,laptop,test
+REQ-TOR-082,"perno marca Fixora, diámetro 4 mm, largo 60 mm, inoxidable",TOR-0016,match,paraphrase,bolt,test
+REQ-TOR-084,"perno marca Fixora, diámetro 8 mm, largo 100 mm, inoxidable",TOR-0080,match,paraphrase,bolt,test
+REQ-INT-098,Favor cotizar urgente: TÉRMICO MARCA VOLTARA DE UN POLO 50 AMPERIOS CURVA Z gracias.,INT-0045,match,noise,switch,test
+REQ-LAP-057,"portátil marca Bytevia con 8 GB de RAM, disco 128 GB, display 13,3 pulgadas",LAP-0041,match,paraphrase,laptop,test
+REQ-CAB-003,CAB-0850,CAB-0850,match,code,cable,test
+REQ-LAP-070,"portátil marca Lumitek con 8 GB de RAM, disco 128 GB, display 14 pulgadas",LAP-0642,match,paraphrase,laptop,test
+REQ-ROD-054,"rulimán marca Axilon, ref 6208, sellado hibrido, holgura C2",ROD-0576,match,paraphrase,bearing,test
+REQ-TOR-048,"perno marca Tornavia, diámetro 16 mm, largo 10 mm, acero",TOR-0341,match,paraphrase,bolt,test
+REQ-ROD-177,"rulimán marca ZetaNoCatalogo, ref 6202, sellado goma, holgura C3",,no_match,unavailable,bearing,test
+REQ-CAB-105,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  10 MM² ;  VERDE ;  COBRE XLPE gracias.,CAB-0954,match,noise,cable,test
+REQ-ROD-066,"rulimán marca Beralux, ref 6200, sellado hibrido, holgura C4",ROD-0819,match,paraphrase,bearing,calibration
+REQ-LAP-188,"portátil marca ZetaNoCatalogo con 16 GB de RAM, disco 128 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-INT-051,"térmico marca Voltara de dos polos, 20 amperios, curva D",INT-0073,match,paraphrase,switch,calibration
+REQ-CAB-026,CAB-0545,CAB-0545,match,code,cable,calibration
+REQ-CAB-022,CAB-0604,CAB-0604,match,code,cable,test
+REQ-INT-181,térmico marca ZetaNoCatalogo de un polo 63 amperios curva C,,no_match,unavailable,switch,calibration
+REQ-CAB-054,"conductor marca Cobrevia, 4 mm², rojo, aluminio PVC",CAB-0303,match,paraphrase,cable,test
+REQ-INT-197,térmico marca ZetaNoCatalogo de un polo 16 amperios curva K,,no_match,unavailable,switch,test
+REQ-LAP-063,"portátil marca Bytevia con 32 GB de RAM, disco 256 GB, display 13,3 pulgadas",LAP-0165,match,paraphrase,laptop,test
+REQ-ROD-149,rodamiento marca Axilon,,review,ambiguous,bearing,test
+REQ-INT-188,térmico marca ZetaNoCatalogo de un polo 40 amperios curva Z,,no_match,unavailable,switch,test
+REQ-CAB-034,CAB-0382,CAB-0382,match,code,cable,test
+REQ-TOR-125,"preno marca Tornavia, diámetro 5 mm, largo 80 mm, acero",TOR-0237,match,typo,bolt,test
+REQ-CAB-123,"condutor marca Cablera, 1,5 mm², blanco, cobre PVC",CAB-0077,match,typo,cable,test
+REQ-CAB-185,"conductor marca ZetaNoCatalogo, 4 mm², azul, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-INT-024,INT-0052,INT-0052,match,code,switch,test
+REQ-TOR-026,TOR-0443,TOR-0443,match,code,bolt,calibration
+REQ-CAB-090,"conductor marca Cablera, 0,75 mm², blanco, aluminio PVC",CAB-0039,match,paraphrase,cable,test
+REQ-LAP-073,"portátil marca Lumitek con 32 GB de RAM, disco 128 GB, display 14 pulgadas",LAP-0762,match,paraphrase,laptop,test
+REQ-LAP-145,notebook marca Computeksa,,review,ambiguous,laptop,test
+REQ-CAB-042,"conductor marca Cobrevia, 25 mm², rojo, aluminio XLPE",CAB-0384,match,paraphrase,cable,test
+REQ-LAP-117,Favor cotizar urgente: PORTÁTIL MARCA LUMITEK CON 4 GB DE RAM ;  DISCO 256 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0606,match,noise,laptop,test
+REQ-LAP-033,LAP-0319,LAP-0319,match,code,laptop,test
+REQ-TOR-166,tornillo marca Metalix,,review,ambiguous,bolt,calibration
+REQ-TOR-032,TOR-0606,TOR-0606,match,code,bolt,test
+REQ-CAB-134,"condutor marca Flexora, 25 mm², verde, cobre PVC",CAB-0593,match,typo,cable,test
+REQ-ROD-073,"rulimán marca Axilon, ref 6207, blindado metal, holgura C3",ROD-0553,match,paraphrase,bearing,test
+REQ-CAB-137,"condutor marca Wirevia, 0,5 mm², rojo, aluminio PVC",CAB-0803,match,typo,cable,test
+REQ-ROD-034,ROD-0721,ROD-0721,match,code,bearing,test
+REQ-LAP-110,Favor cotizar urgente: PORTÁTIL MARCA BYTEVIA CON 16 GB DE RAM ;  DISCO 500 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0133,match,noise,laptop,test
+REQ-LAP-005,LAP-0111,LAP-0111,match,code,laptop,test
+REQ-TOR-047,"perno marca Fixora, diámetro 8 mm, largo 25 mm, acero",TOR-0067,match,paraphrase,bolt,test
+REQ-TOR-015,TOR-0137,TOR-0137,match,code,bolt,test
+REQ-LAP-146,notebook marca Novalap,,review,ambiguous,laptop,calibration
+REQ-ROD-110,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6203 ;  SELLADO HIBRIDO ;  HOLGURA C5 gracias.,ROD-0080,match,noise,bearing,test
+REQ-ROD-070,"rulimán marca Rotavia, ref 6200, blindado metal, holgura C2",ROD-0011,match,paraphrase,bearing,test
+REQ-ROD-127,"ruliman marca Rotavia, ref 6205, sellado hibrido, holgura C5",ROD-0120,match,typo,bearing,test
+REQ-CAB-068,"conductor marca Cobrevia, 2,5 mm², verde, aluminio XLPE",CAB-0296,match,paraphrase,cable,test
+REQ-ROD-192,"rulimán marca ZetaNoCatalogo, ref 6208, sellado hibrido, holgura C5",,no_match,unavailable,bearing,test
+REQ-LAP-158,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-TOR-042,"perno marca Anclora, diámetro 20 mm, largo 100 mm, acero",TOR-0999,match,paraphrase,bolt,test
+REQ-TOR-168,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-INT-178,"térmico marca ZetaNoCatalogo de tres polos, 6 amperios, curva B",,no_match,unavailable,switch,test
+REQ-INT-189,"térmico marca ZetaNoCatalogo de cuatro polos, 13 amperios, curva C",,no_match,unavailable,switch,test
+REQ-CAB-053,"conductor marca Cobrevia, 16 mm², blanco, cobre PVC",CAB-0377,match,paraphrase,cable,test
+REQ-CAB-027,CAB-0686,CAB-0686,match,code,cable,test
+REQ-ROD-139,"ruliman marca Axilon, ref 6200, sellado hibrido, holgura C5",ROD-0420,match,typo,bearing,test
+REQ-TOR-105,Favor cotizar urgente: PERNO MARCA FIXORA ;  DIÁMETRO 10 MM ;  LARGO 80 MM ;  INOXIDABLE gracias.,TOR-0098,match,noise,bolt,test
+REQ-INT-083,"térmico marca Electrixa de tres polos, 25 amperios, curva B",INT-0326,match,paraphrase,switch,test
+REQ-TOR-038,"perno marca Fixora, diámetro 12 mm, largo 40 mm, acero",TOR-0111,match,paraphrase,bolt,test
+REQ-ROD-169,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-ROD-069,"rulimán marca Beralux, ref 6203, abierto, holgura C5",ROD-0865,match,paraphrase,bearing,test
+REQ-ROD-060,"rulimán marca Rotavia, ref 6204, sellado goma, holgura C4",ROD-0089,match,paraphrase,bearing,test
+REQ-LAP-130,"portatil marca Computeksa con 4 GB de RAM, disco 750 GB, display 13,3 pulgadas",LAP-0425,match,typo,laptop,test
+REQ-CAB-139,"condutor marca Wirevia, 4 mm², rojo, aluminio PVC",CAB-0903,match,typo,cable,test
+REQ-LAP-093,Favor cotizar urgente: PORTÁTIL MARCA BYTEVIA CON 4 GB DE RAM ;  DISCO 320 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0009,match,noise,laptop,test
+REQ-INT-010,INT-0475,INT-0475,match,code,switch,test
+REQ-TOR-137,"preno marca Anclora, diámetro 12 mm, largo 25 mm, inoxidable",TOR-0908,match,typo,bolt,test
+REQ-TOR-001,TOR-0870,TOR-0870,match,code,bolt,calibration
+REQ-TOR-180,"perno marca ZetaNoCatalogo, diámetro 20 mm, largo 50 mm, acero",,no_match,unavailable,bolt,test
+REQ-INT-076,"térmico marca Voltara de cuatro polos, 13 amperios, curva C",INT-0162,match,paraphrase,switch,calibration
+REQ-LAP-149,notebook marca Lumitek,,review,ambiguous,laptop,test
+REQ-INT-003,INT-0293,INT-0293,match,code,switch,test
+REQ-LAP-114,Favor cotizar urgente: PORTÁTIL MARCA LUMITEK CON 16 GB DE RAM ;  DISCO 640 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0742,match,noise,laptop,test
+REQ-TOR-104,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 10 MM ;  LARGO 25 MM ;  INOXIDABLE gracias.,TOR-0888,match,noise,bolt,test
+REQ-INT-106,Favor cotizar urgente: TÉRMICO MARCA ELECTRIXA DE UN POLO 50 AMPERIOS CURVA Z gracias.,INT-0245,match,noise,switch,calibration
+REQ-ROD-130,"ruliman marca Mekora, ref 6205, sellado goma, holgura C5",ROD-0310,match,typo,bearing,test
+REQ-CAB-052,"conductor marca Flexora, 10 mm², rojo, aluminio XLPE",CAB-0544,match,paraphrase,cable,test
+REQ-LAP-037,"portátil marca Nexora con 32 GB de RAM, disco 1 TB, display 15,6 pulgadas",LAP-0391,match,paraphrase,laptop,test
+REQ-ROD-143,rodamiento marca Beralux,,review,ambiguous,bearing,test
+REQ-TOR-009,TOR-0861,TOR-0861,match,code,bolt,test
+REQ-CAB-117,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  4 MM² ;  VERDE ;  COBRE PVC gracias.,CAB-0113,match,noise,cable,test
+REQ-TOR-088,"perno marca Fixora, diámetro 20 mm, largo 10 mm, acero",TOR-0181,match,paraphrase,bolt,test
+REQ-TOR-044,"perno marca Fixora, diámetro 10 mm, largo 50 mm, acero",TOR-0093,match,paraphrase,bolt,test
+REQ-LAP-003,LAP-0558,LAP-0558,match,code,laptop,test
+REQ-TOR-037,"perno marca Ferrolux, diámetro 4 mm, largo 15 mm, acero",TOR-0603,match,paraphrase,bolt,test
+REQ-LAP-015,LAP-0813,LAP-0813,match,code,laptop,test
+REQ-INT-037,"térmico marca Nordvolt de tres polos, 25 amperios, curva D",INT-0528,match,paraphrase,switch,test
+REQ-CAB-067,"conductor marca Cobrevia, 16 mm², blanco, cobre XLPE",CAB-0378,match,paraphrase,cable,test
+REQ-LAP-051,"portátil marca Nexora con 4 GB de RAM, disco 256 GB, display 15,6 pulgadas",LAP-0207,match,paraphrase,laptop,calibration
+REQ-INT-082,"térmico marca Voltara de dos polos, 16 amperios, curva D",INT-0068,match,paraphrase,switch,test
+REQ-CAB-012,CAB-0804,CAB-0804,match,code,cable,test
+REQ-TOR-010,TOR-0211,TOR-0211,match,code,bolt,test
+REQ-LAP-197,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 1024 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-018,CAB-0889,CAB-0889,match,code,cable,test
+REQ-CAB-085,"conductor marca Alumek, 6 mm², azul, cobre XLPE",CAB-0726,match,paraphrase,cable,test
+REQ-ROD-038,"rulimán marca Mekora, ref 6203, abierto, holgura C4",ROD-0264,match,paraphrase,bearing,test
+REQ-LAP-009,LAP-0775,LAP-0775,match,code,laptop,test
+REQ-ROD-049,"rulimán marca Rotavia, ref 6206, sellado goma, holgura C2",ROD-0126,match,paraphrase,bearing,test
+REQ-ROD-021,ROD-0535,ROD-0535,match,code,bearing,calibration
+REQ-INT-119,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE DOS POLOS ;  40 AMPERIOS ;  CURVA C gracias.,INT-0487,match,noise,switch,test
+REQ-CAB-093,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  1 ; 5 MM² ;  VERDE ;  COBRE PVC gracias.,CAB-0473,match,noise,cable,test
+REQ-LAP-035,LAP-0533,LAP-0533,match,code,laptop,test
+REQ-CAB-108,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  1 MM² ;  ROJO ;  ALUMINIO PVC gracias.,CAB-0043,match,noise,cable,test
+REQ-ROD-026,ROD-0128,ROD-0128,match,code,bearing,calibration
+REQ-CAB-151,cable marca Wirevia,,review,ambiguous,cable,calibration
+REQ-TOR-083,"perno marca Fixora, diámetro 12 mm, largo 25 mm, inoxidable",TOR-0108,match,paraphrase,bolt,test
+REQ-INT-001,INT-0291,INT-0291,match,code,switch,calibration
+REQ-CAB-111,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  1 MM² ;  ROJO ;  ALUMINIO XLPE gracias.,CAB-0444,match,noise,cable,calibration
+REQ-ROD-181,"rulimán marca ZetaNoCatalogo, ref 6205, sellado hibrido, holgura CN",,no_match,unavailable,bearing,calibration
+REQ-CAB-164,cable marca Cobrevia,,review,ambiguous,cable,test
+REQ-ROD-135,"ruliman marca Axilon, ref 6208, blindado metal, holgura C3",ROD-0573,match,typo,bearing,test
+REQ-INT-013,INT-0608,INT-0608,match,code,switch,test
+REQ-INT-198,"térmico marca ZetaNoCatalogo de tres polos, 13 amperios, curva Z",,no_match,unavailable,switch,test
+REQ-CAB-142,cable marca Cobrevia,,review,ambiguous,cable,test
+REQ-INT-149,interruptor marca Kivora,,review,ambiguous,switch,test
+REQ-CAB-131,"condutor marca Cobrevia, 0,75 mm², blanco, cobre XLPE",CAB-0238,match,typo,cable,calibration
+REQ-LAP-159,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-CAB-088,"conductor marca Cobrevia, 4 mm², azul, cobre XLPE",CAB-0306,match,paraphrase,cable,test
+REQ-ROD-033,ROD-0286,ROD-0286,match,code,bearing,test
+REQ-INT-050,térmico marca Nordvolt de un polo 25 amperios curva C,INT-0427,match,paraphrase,switch,test
+REQ-LAP-010,LAP-0597,LAP-0597,match,code,laptop,test
+REQ-CAB-167,cable marca Cobrevia,,review,ambiguous,cable,test
+REQ-INT-012,INT-0901,INT-0901,match,code,switch,test
+REQ-TOR-061,"perno marca Fixora, diámetro 14 mm, largo 30 mm, acero",TOR-0129,match,paraphrase,bolt,calibration
+REQ-CAB-144,cable marca Wirevia,,review,ambiguous,cable,test
+REQ-LAP-048,"portátil marca Computeksa con 32 GB de RAM, disco 320 GB, display 14 pulgadas",LAP-0570,match,paraphrase,laptop,test
+REQ-LAP-170,notebook marca Bytevia,,review,ambiguous,laptop,test
+REQ-ROD-077,"rulimán marca Axilon, ref 6203, blindado metal, holgura C3",ROD-0473,match,paraphrase,bearing,test
+REQ-LAP-199,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 750 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-176,"conductor marca ZetaNoCatalogo, 16 mm², blanco, aluminio PVC",,no_match,unavailable,cable,calibration
+REQ-TOR-031,TOR-0112,TOR-0112,match,code,bolt,calibration
+REQ-LAP-036,"portátil marca Computeksa con 8 GB de RAM, disco 1024 GB, display 14 pulgadas",LAP-0474,match,paraphrase,laptop,calibration
+REQ-LAP-173,"portátil marca ZetaNoCatalogo con 4 GB de RAM, disco 128 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-CAB-160,cable marca Cobrevia,,review,ambiguous,cable,test
+REQ-LAP-080,"portátil marca Nexora con 4 GB de RAM, disco 750 GB, display 13,3 pulgadas",LAP-0225,match,paraphrase,laptop,test
+REQ-CAB-166,cable marca Flexora,,review,ambiguous,cable,calibration
+REQ-INT-073,"térmico marca Electrixa de dos polos, 16 amperios, curva B",INT-0266,match,paraphrase,switch,test
+REQ-ROD-113,Favor cotizar urgente: RULIMÁN MARCA NORTEKSA ;  REF 6204 ;  SELLADO GOMA ;  HOLGURA C2 gracias.,ROD-0686,match,noise,bearing,test
+REQ-INT-176,"térmico marca ZetaNoCatalogo de tres polos, 63 amperios, curva C",,no_match,unavailable,switch,calibration
+REQ-ROD-165,rodamiento marca Axilon,,review,ambiguous,bearing,test
+REQ-LAP-065,"portátil marca Lumitek con 32 GB de RAM, disco 2 TB, display 17,3 pulgadas",LAP-0800,match,paraphrase,laptop,test
+REQ-TOR-110,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 5 MM ;  LARGO 20 MM ;  ACERO gracias.,TOR-0425,match,noise,bolt,test
+REQ-LAP-138,"portatil marca Computeksa con 4 GB de RAM, disco 128 GB, display 13,3 pulgadas",LAP-0401,match,typo,laptop,test
+REQ-INT-115,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE UN POLO 13 AMPERIOS CURVA Z gracias.,INT-0615,match,noise,switch,test
+REQ-ROD-085,"rulimán marca Norteksa, ref 6207, abierto, holgura C2",ROD-0741,match,paraphrase,bearing,test
+REQ-ROD-123,"ruliman marca Axilon, ref 6206, abierto, holgura C2",ROD-0521,match,typo,bearing,test
+REQ-TOR-035,TOR-0661,TOR-0661,match,code,bolt,test
+REQ-ROD-102,Favor cotizar urgente: RULIMÁN MARCA MEKORA ;  REF 6202 ;  SELLADO GOMA ;  HOLGURA C4 gracias.,ROD-0249,match,noise,bearing,test
+REQ-INT-016,INT-0022,INT-0022,match,code,switch,calibration
+REQ-CAB-165,cable marca Wirevia,,review,ambiguous,cable,test
+REQ-LAP-131,"portatil marca Nexora con 12 GB de RAM, disco 500 GB, display 14 pulgadas",LAP-0294,match,typo,laptop,calibration
+REQ-CAB-150,cable marca Flexora,,review,ambiguous,cable,test
+REQ-TOR-190,"perno marca ZetaNoCatalogo, diámetro 20 mm, largo 15 mm, acero",,no_match,unavailable,bolt,test
+REQ-LAP-184,"portátil marca ZetaNoCatalogo con 32 GB de RAM, disco 512 GB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-INT-160,interruptor marca Electrixa,,review,ambiguous,switch,test
+REQ-CAB-121,"condutor marca Flexora, 2,5 mm², verde, cobre PVC",CAB-0493,match,typo,cable,calibration
+REQ-LAP-181,"portátil marca ZetaNoCatalogo con 12 GB de RAM, disco 1024 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,calibration
+REQ-CAB-159,cable marca Cablera,,review,ambiguous,cable,test
+REQ-LAP-094,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 8 GB DE RAM ;  DISCO 320 GB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0451,match,noise,laptop,test
+REQ-LAP-026,LAP-0759,LAP-0759,match,code,laptop,calibration
+REQ-ROD-022,ROD-0515,ROD-0515,match,code,bearing,test
+REQ-ROD-183,"rulimán marca ZetaNoCatalogo, ref 6208, sellado goma, holgura C3",,no_match,unavailable,bearing,test
+REQ-LAP-019,LAP-0107,LAP-0107,match,code,laptop,test
+REQ-LAP-169,notebook marca Novalap,,review,ambiguous,laptop,test
+REQ-ROD-187,"rulimán marca ZetaNoCatalogo, ref 6208, blindado metal, holgura C3",,no_match,unavailable,bearing,test
+REQ-INT-151,interruptor marca Kivora,,review,ambiguous,switch,calibration
+REQ-ROD-116,Favor cotizar urgente: RULIMÁN MARCA NORTEKSA ;  REF 6205 ;  SELLADO HIBRIDO ;  HOLGURA C3 gracias.,ROD-0718,match,noise,bearing,calibration
+REQ-LAP-148,notebook marca Computeksa,,review,ambiguous,laptop,test
+REQ-TOR-175,"perno marca ZetaNoCatalogo, diámetro 16 mm, largo 60 mm, acero",,no_match,unavailable,bolt,test
+REQ-ROD-175,"rulimán marca ZetaNoCatalogo, ref 6201, abierto, holgura C3",,no_match,unavailable,bearing,test
+REQ-INT-063,"térmico marca Kivora de dos polos, 20 amperios, curva K",INT-0674,match,paraphrase,switch,test
+REQ-INT-116,Favor cotizar urgente: TÉRMICO MARCA AMPELON DE UN POLO 10 AMPERIOS CURVA D gracias.,INT-0808,match,noise,switch,calibration
+REQ-INT-023,INT-0118,INT-0118,match,code,switch,test
+REQ-INT-018,INT-0974,INT-0974,match,code,switch,test
+REQ-CAB-077,"conductor marca Cobrevia, 10 mm², verde, cobre PVC",CAB-0353,match,paraphrase,cable,test
+REQ-TOR-145,tornillo marca Ferrolux,,review,ambiguous,bolt,test
+REQ-TOR-086,"perno marca Metalix, diámetro 18 mm, largo 80 mm, inoxidable",TOR-0578,match,paraphrase,bolt,calibration
+REQ-CAB-104,Favor cotizar urgente: CONDUCTOR MARCA WIREVIA ;  2 ; 5 MM² ;  AZUL ;  COBRE XLPE gracias.,CAB-0886,match,noise,cable,test
+REQ-CAB-014,CAB-0210,CAB-0210,match,code,cable,test
+REQ-LAP-155,notebook marca Bytevia,,review,ambiguous,laptop,test
+REQ-INT-152,interruptor marca Nordvolt,,review,ambiguous,switch,test
+REQ-CAB-118,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  4 MM² ;  NEGRO ;  COBRE XLPE gracias.,CAB-0110,match,noise,cable,test
+REQ-ROD-117,Favor cotizar urgente: RULIMÁN MARCA BERALUX ;  REF 6206 ;  SELLADO GOMA ;  HOLGURA C2 gracias.,ROD-0926,match,noise,bearing,test
+REQ-LAP-192,"portátil marca ZetaNoCatalogo con 32 GB de RAM, disco 640 GB, display 13,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-LAP-029,LAP-0132,LAP-0132,match,code,laptop,test
+REQ-INT-166,interruptor marca Nordvolt,,review,ambiguous,switch,calibration
+REQ-INT-054,térmico marca Electrixa de un polo 32 amperios curva Z,INT-0235,match,paraphrase,switch,test
+REQ-TOR-079,"perno marca Anclora, diámetro 12 mm, largo 40 mm, acero",TOR-0911,match,paraphrase,bolt,test
+REQ-ROD-101,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6204 ;  ABIERTO ;  HOLGURA C2 gracias.,ROD-0081,match,noise,bearing,calibration
+REQ-INT-020,INT-0325,INT-0325,match,code,switch,test
+REQ-CAB-060,"conductor marca Cablera, 10 mm², blanco, cobre XLPE",CAB-0158,match,paraphrase,cable,test
+REQ-CAB-152,cable marca Cablera,,review,ambiguous,cable,test
+REQ-ROD-087,"rulimán marca Beralux, ref 6209, abierto, holgura CN",ROD-0982,match,paraphrase,bearing,test
+REQ-INT-163,interruptor marca Ampelon,,review,ambiguous,switch,test
+REQ-ROD-171,"rulimán marca ZetaNoCatalogo, ref 6201, sellado hibrido, holgura CN",,no_match,unavailable,bearing,calibration
+REQ-ROD-056,"rulimán marca Norteksa, ref 6202, sellado goma, holgura C4",ROD-0649,match,paraphrase,bearing,calibration
+REQ-CAB-179,"conductor marca ZetaNoCatalogo, 10 mm², rojo, cobre XLPE",,no_match,unavailable,cable,test
+REQ-CAB-019,CAB-0048,CAB-0048,match,code,cable,test
+REQ-INT-093,Favor cotizar urgente: TÉRMICO MARCA VOLTARA DE TRES POLOS ;  40 AMPERIOS ;  CURVA Z gracias.,INT-0140,match,noise,switch,test
+REQ-CAB-045,"conductor marca Alumek, 2,5 mm², rojo, aluminio XLPE",CAB-0684,match,paraphrase,cable,test
+REQ-INT-103,Favor cotizar urgente: TÉRMICO MARCA AMPELON DE DOS POLOS ;  16 AMPERIOS ;  CURVA D gracias.,INT-0868,match,noise,switch,test
+REQ-CAB-161,cable marca Cobrevia,,review,ambiguous,cable,calibration
+REQ-ROD-196,"rulimán marca ZetaNoCatalogo, ref 6204, sellado hibrido, holgura C5",,no_match,unavailable,bearing,calibration
+REQ-TOR-108,Favor cotizar urgente: PERNO MARCA FIXORA ;  DIÁMETRO 5 MM ;  LARGO 25 MM ;  INOXIDABLE gracias.,TOR-0028,match,noise,bolt,test
+REQ-ROD-063,"rulimán marca Beralux, ref 6206, blindado metal, holgura C5",ROD-0935,match,paraphrase,bearing,test
+REQ-LAP-129,"portatil marca Bytevia con 8 GB de RAM, disco 1 TB, display 17,3 pulgadas",LAP-0072,match,typo,laptop,test
+REQ-TOR-174,"perno marca ZetaNoCatalogo, diámetro 5 mm, largo 40 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-CAB-057,"conductor marca Alumek, 6 mm², azul, cobre PVC",CAB-0725,match,paraphrase,cable,test
+REQ-LAP-088,"portátil marca Bytevia con 4 GB de RAM, disco 640 GB, display 13,3 pulgadas",LAP-0021,match,paraphrase,laptop,test
+REQ-LAP-078,"portátil marca Bytevia con 32 GB de RAM, disco 2 TB, display 14 pulgadas",LAP-0198,match,paraphrase,laptop,test
+REQ-TOR-149,tornillo marca Fixora,,review,ambiguous,bolt,test
+REQ-INT-045,"térmico marca Nordvolt de cuatro polos, 16 amperios, curva C",INT-0567,match,paraphrase,switch,test
+REQ-LAP-028,LAP-0946,LAP-0946,match,code,laptop,test
+REQ-CAB-122,"condutor marca Cobrevia, 4 mm², verde, cobre PVC",CAB-0313,match,typo,cable,test
+REQ-INT-072,"térmico marca Kivora de cuatro polos, 32 amperios, curva D",INT-0783,match,paraphrase,switch,test
+REQ-CAB-002,CAB-0821,CAB-0821,match,code,cable,test
+REQ-INT-105,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE UN POLO 6 AMPERIOS CURVA D gracias.,INT-0603,match,noise,switch,test
+REQ-CAB-132,"condutor marca Cablera, 16 mm², azul, aluminio XLPE",CAB-0168,match,typo,cable,test
+REQ-INT-055,"térmico marca Voltara de tres polos, 20 amperios, curva K",INT-0124,match,paraphrase,switch,test
+REQ-TOR-051,"perno marca Metalix, diámetro 14 mm, largo 100 mm, inoxidable",TOR-0540,match,paraphrase,bolt,calibration
+REQ-ROD-134,"ruliman marca Beralux, ref 6209, sellado goma, holgura C2",ROD-0986,match,typo,bearing,test
+REQ-CAB-155,cable marca Wirevia,,review,ambiguous,cable,test
+REQ-CAB-180,"conductor marca ZetaNoCatalogo, 0,5 mm², azul, aluminio XLPE",,no_match,unavailable,cable,test
+REQ-TOR-179,"perno marca ZetaNoCatalogo, diámetro 4 mm, largo 80 mm, acero",,no_match,unavailable,bolt,test
+REQ-TOR-003,TOR-0550,TOR-0550,match,code,bolt,test
+REQ-INT-059,térmico marca Nordvolt de un polo 25 amperios curva K,INT-0429,match,paraphrase,switch,test
+REQ-INT-052,"térmico marca Electrixa de tres polos, 63 amperios, curva K",INT-0349,match,paraphrase,switch,test
+REQ-CAB-162,cable marca Alumek,,review,ambiguous,cable,test
+REQ-LAP-193,"portátil marca ZetaNoCatalogo con 16 GB de RAM, disco 1 TB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-TOR-169,tornillo marca Fixora,,review,ambiguous,bolt,test
+REQ-CAB-074,"conductor marca Wirevia, 10 mm², negro, cobre PVC",CAB-0949,match,paraphrase,cable,test
+REQ-LAP-060,"portátil marca Lumitek con 8 GB de RAM, disco 500 GB, display 13,3 pulgadas",LAP-0653,match,paraphrase,laptop,test
+REQ-INT-177,"térmico marca ZetaNoCatalogo de dos polos, 6 amperios, curva B",,no_match,unavailable,switch,test
+REQ-TOR-138,"preno marca Ferrolux, diámetro 6 mm, largo 10 mm, acero",TOR-0641,match,typo,bolt,test
+REQ-ROD-147,rodamiento marca Norteksa,,review,ambiguous,bearing,test
+REQ-INT-143,interruptor marca Electrixa,,review,ambiguous,switch,test
+REQ-TOR-057,"perno marca Ferrolux, diámetro 20 mm, largo 15 mm, acero",TOR-0783,match,paraphrase,bolt,test
+REQ-LAP-133,"portatil marca Nexora con 4 GB de RAM, disco 128 GB, display 17,3 pulgadas",LAP-0204,match,typo,laptop,test
+REQ-LAP-043,"portátil marca Computeksa con 16 GB de RAM, disco 1 TB, display 17,3 pulgadas",LAP-0552,match,paraphrase,laptop,test
+REQ-TOR-191,"perno marca ZetaNoCatalogo, diámetro 12 mm, largo 80 mm, acero",,no_match,unavailable,bolt,calibration
+REQ-ROD-086,"rulimán marca Beralux, ref 6206, blindado metal, holgura C3",ROD-0933,match,paraphrase,bearing,calibration
+REQ-CAB-024,CAB-0865,CAB-0865,match,code,cable,test
+REQ-LAP-166,notebook marca Computeksa,,review,ambiguous,laptop,calibration
+REQ-ROD-095,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6204 ;  ABIERTO ;  HOLGURA CN gracias.,ROD-0082,match,noise,bearing,test
+REQ-CAB-097,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  0 ; 75 MM² ;  NEGRO ;  COBRE PVC gracias.,CAB-0629,match,noise,cable,test
+REQ-INT-056,térmico marca Voltara de un polo 16 amperios curva B,INT-0016,match,paraphrase,switch,calibration
+REQ-CAB-148,cable marca Alumek,,review,ambiguous,cable,test
+REQ-LAP-182,"portátil marca ZetaNoCatalogo con 32 GB de RAM, disco 256 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-INT-048,térmico marca Ampelon de un polo 16 amperios curva D,INT-0818,match,paraphrase,switch,test
+REQ-LAP-006,LAP-0811,LAP-0811,match,code,laptop,calibration
+REQ-LAP-041,"portátil marca Lumitek con 12 GB de RAM, disco 512 GB, display 15,6 pulgadas",LAP-0699,match,paraphrase,laptop,calibration
+REQ-INT-184,térmico marca ZetaNoCatalogo de un polo 50 amperios curva D,,no_match,unavailable,switch,test
+REQ-INT-080,"térmico marca Ampelon de dos polos, 13 amperios, curva K",INT-0864,match,paraphrase,switch,test
+REQ-TOR-109,Favor cotizar urgente: PERNO MARCA FIXORA ;  DIÁMETRO 12 MM ;  LARGO 60 MM ;  ACERO gracias.,TOR-0115,match,noise,bolt,test
+REQ-LAP-008,LAP-0696,LAP-0696,match,code,laptop,test
+REQ-INT-061,"térmico marca Nordvolt de cuatro polos, 6 amperios, curva B",INT-0551,match,paraphrase,switch,calibration
+REQ-ROD-035,ROD-0716,ROD-0716,match,code,bearing,test
+REQ-INT-088,"térmico marca Voltara de dos polos, 32 amperios, curva D",INT-0083,match,paraphrase,switch,test
+REQ-INT-158,interruptor marca Ampelon,,review,ambiguous,switch,test
+REQ-LAP-095,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 8 GB DE RAM ;  DISCO 1024 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0873,match,noise,laptop,test
+REQ-TOR-134,"preno marca Fixora, diámetro 5 mm, largo 60 mm, inoxidable",TOR-0036,match,typo,bolt,test
+REQ-CAB-149,cable marca Flexora,,review,ambiguous,cable,test
+REQ-TOR-063,"perno marca Fixora, diámetro 8 mm, largo 30 mm, inoxidable",TOR-0070,match,paraphrase,bolt,test
+REQ-LAP-023,LAP-0676,LAP-0676,match,code,laptop,test
+REQ-TOR-049,"perno marca Fixora, diámetro 4 mm, largo 100 mm, acero",TOR-0019,match,paraphrase,bolt,test
+REQ-CAB-133,"condutor marca Cobrevia, 0,75 mm², verde, aluminio PVC",CAB-0235,match,typo,cable,test
+REQ-CAB-047,"conductor marca Flexora, 1 mm², blanco, cobre PVC",CAB-0457,match,paraphrase,cable,test
+REQ-TOR-129,"preno marca Ferrolux, diámetro 20 mm, largo 100 mm, acero",TOR-0799,match,typo,bolt,test
+REQ-INT-135,"termco marca Kivora de dos polos, 40 amperios, curva B",INT-0686,match,typo,switch,test
+REQ-INT-031,INT-0927,INT-0927,match,code,switch,calibration
+REQ-CAB-103,Favor cotizar urgente: CONDUCTOR MARCA CABLERA ;  1 MM² ;  ROJO ;  COBRE PVC gracias.,CAB-0041,match,noise,cable,test
+REQ-CAB-178,"conductor marca ZetaNoCatalogo, 4 mm², azul, aluminio PVC",,no_match,unavailable,cable,test
+REQ-ROD-006,ROD-0905,ROD-0905,match,code,bearing,calibration
+REQ-INT-123,"termco marca Ampelon de tres polos, 25 amperios, curva K",INT-0929,match,typo,switch,test
+REQ-ROD-040,"rulimán marca Beralux, ref 6207, sellado goma, holgura C4",ROD-0949,match,paraphrase,bearing,test
+REQ-INT-009,INT-0800,INT-0800,match,code,switch,test
+REQ-TOR-060,"perno marca Fixora, diámetro 8 mm, largo 25 mm, inoxidable",TOR-0068,match,paraphrase,bolt,test
+REQ-ROD-158,rodamiento marca Axilon,,review,ambiguous,bearing,test
+REQ-LAP-096,Favor cotizar urgente: PORTÁTIL MARCA NOVALAP CON 16 GB DE RAM ;  DISCO 2 TB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0959,match,noise,laptop,calibration
+REQ-ROD-010,ROD-0342,ROD-0342,match,code,bearing,test
+REQ-TOR-007,TOR-0243,TOR-0243,match,code,bolt,test
+REQ-INT-113,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE DOS POLOS ;  32 AMPERIOS ;  CURVA B gracias.,INT-0681,match,noise,switch,test
+REQ-CAB-043,"conductor marca Cobrevia, 6 mm², azul, aluminio XLPE",CAB-0328,match,paraphrase,cable,test
+REQ-TOR-089,"perno marca Ferrolux, diámetro 8 mm, largo 30 mm, inoxidable",TOR-0670,match,paraphrase,bolt,test
+REQ-TOR-097,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 6 MM ;  LARGO 25 MM ;  ACERO gracias.,TOR-0447,match,noise,bolt,test
+REQ-CAB-195,"conductor marca ZetaNoCatalogo, 4 mm², verde, aluminio PVC",,no_match,unavailable,cable,test
+REQ-LAP-089,"portátil marca Bytevia con 16 GB de RAM, disco 1 TB, display 15,6 pulgadas",LAP-0151,match,paraphrase,laptop,test
+REQ-LAP-140,"portatil marca Nexora con 12 GB de RAM, disco 320 GB, display 15,6 pulgadas",LAP-0291,match,typo,laptop,test
+REQ-CAB-066,"conductor marca Wirevia, 16 mm², rojo, aluminio PVC",CAB-0963,match,paraphrase,cable,calibration
+REQ-ROD-120,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6202 ;  ABIERTO ;  HOLGURA CN gracias.,ROD-0042,match,noise,bearing,test
+REQ-LAP-125,"portatil marca Computeksa con 16 GB de RAM, disco 500 GB, display 17,3 pulgadas",LAP-0536,match,typo,laptop,test
+REQ-ROD-014,ROD-0297,ROD-0297,match,code,bearing,test
+REQ-LAP-046,"portátil marca Nexora con 8 GB de RAM, disco 2 TB, display 14 pulgadas",LAP-0278,match,paraphrase,laptop,calibration
+REQ-ROD-091,Favor cotizar urgente: RULIMÁN MARCA MEKORA ;  REF 6202 ;  BLINDADO METAL ;  HOLGURA C2 gracias.,ROD-0251,match,noise,bearing,calibration
+REQ-LAP-191,"portátil marca ZetaNoCatalogo con 12 GB de RAM, disco 500 GB, display 15,6 pulgadas",,no_match,unavailable,laptop,calibration
+REQ-ROD-037,"rulimán marca Norteksa, ref 6203, sellado hibrido, holgura CN",ROD-0677,match,paraphrase,bearing,test
+REQ-TOR-155,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-CAB-072,"conductor marca Cablera, 0,75 mm², negro, cobre PVC",CAB-0029,match,paraphrase,cable,test
+REQ-TOR-127,"preno marca Ferrolux, diámetro 12 mm, largo 25 mm, inoxidable",TOR-0708,match,typo,bolt,test
+REQ-TOR-188,"perno marca ZetaNoCatalogo, diámetro 12 mm, largo 10 mm, acero",,no_match,unavailable,bolt,test
+REQ-TOR-002,TOR-0545,TOR-0545,match,code,bolt,test
+REQ-INT-144,interruptor marca Voltara,,review,ambiguous,switch,test
+REQ-LAP-001,LAP-0260,LAP-0260,match,code,laptop,calibration
+REQ-ROD-111,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6206 ;  SELLADO GOMA ;  HOLGURA C5 gracias.,ROD-0130,match,noise,bearing,calibration
+REQ-CAB-140,"condutor marca Cobrevia, 1 mm², blanco, cobre PVC",CAB-0257,match,typo,cable,test
+REQ-ROD-103,Favor cotizar urgente: RULIMÁN MARCA NORTEKSA ;  REF 6200 ;  SELLADO HIBRIDO ;  HOLGURA C4 gracias.,ROD-0619,match,noise,bearing,test
+REQ-LAP-091,Favor cotizar urgente: PORTÁTIL MARCA BYTEVIA CON 32 GB DE RAM ;  DISCO 2 TB ;  DISPLAY 15 ; 6 PULGADAS gracias.,LAP-0199,match,noise,laptop,calibration
+REQ-ROD-176,"rulimán marca ZetaNoCatalogo, ref 6207, blindado metal, holgura C2",,no_match,unavailable,bearing,calibration
+REQ-INT-121,"termco marca Electrixa de cuatro polos, 25 amperios, curva C",INT-0377,match,typo,switch,calibration
+REQ-TOR-113,Favor cotizar urgente: PERNO MARCA METALIX ;  DIÁMETRO 14 MM ;  LARGO 50 MM ;  INOXIDABLE gracias.,TOR-0534,match,noise,bolt,test
+REQ-LAP-087,"portátil marca Lumitek con 32 GB de RAM, disco 512 GB, display 13,3 pulgadas",LAP-0777,match,paraphrase,laptop,test
+REQ-INT-077,térmico marca Voltara de un polo 6 amperios curva Z,INT-0005,match,paraphrase,switch,test
+REQ-LAP-101,Favor cotizar urgente: PORTÁTIL MARCA COMPUTEKSA CON 16 GB DE RAM ;  DISCO 128 GB ;  DISPLAY 14 PULGADAS gracias.,LAP-0522,match,noise,laptop,calibration
+REQ-TOR-066,"perno marca Fixora, diámetro 16 mm, largo 50 mm, acero",TOR-0153,match,paraphrase,bolt,calibration
+REQ-ROD-174,"rulimán marca ZetaNoCatalogo, ref 6205, sellado hibrido, holgura C5",,no_match,unavailable,bearing,test
+REQ-ROD-099,Favor cotizar urgente: RULIMÁN MARCA MEKORA ;  REF 6204 ;  SELLADO GOMA ;  HOLGURA C4 gracias.,ROD-0289,match,noise,bearing,test
+REQ-CAB-081,"conductor marca Wirevia, 16 mm², blanco, aluminio XLPE",CAB-0980,match,paraphrase,cable,calibration
+REQ-ROD-068,"rulimán marca Axilon, ref 6205, blindado metal, holgura C4",ROD-0514,match,paraphrase,bearing,test
+REQ-LAP-154,notebook marca Novalap,,review,ambiguous,laptop,test
+REQ-LAP-189,"portátil marca ZetaNoCatalogo con 8 GB de RAM, disco 2 TB, display 15,6 pulgadas",,no_match,unavailable,laptop,test
+REQ-INT-147,interruptor marca Voltara,,review,ambiguous,switch,test
+REQ-ROD-061,"rulimán marca Mekora, ref 6206, blindado metal, holgura C4",ROD-0334,match,paraphrase,bearing,calibration
+REQ-INT-145,interruptor marca Kivora,,review,ambiguous,switch,test
+REQ-INT-004,INT-0900,INT-0900,match,code,switch,test
+REQ-TOR-005,TOR-0529,TOR-0529,match,code,bolt,test
+REQ-CAB-115,Favor cotizar urgente: CONDUCTOR MARCA FLEXORA ;  25 MM² ;  ROJO ;  ALUMINIO XLPE gracias.,CAB-0584,match,noise,cable,test
+REQ-INT-043,"térmico marca Voltara de tres polos, 32 amperios, curva Z",INT-0135,match,paraphrase,switch,test
+REQ-LAP-143,notebook marca Novalap,,review,ambiguous,laptop,test
+REQ-TOR-090,"perno marca Ferrolux, diámetro 6 mm, largo 60 mm, acero",TOR-0655,match,paraphrase,bolt,test
+REQ-INT-196,"térmico marca ZetaNoCatalogo de tres polos, 63 amperios, curva C",,no_match,unavailable,switch,calibration
+REQ-LAP-187,"portátil marca ZetaNoCatalogo con 4 GB de RAM, disco 256 GB, display 17,3 pulgadas",,no_match,unavailable,laptop,test
+REQ-TOR-022,TOR-0520,TOR-0520,match,code,bolt,test
+REQ-ROD-018,ROD-0019,ROD-0019,match,code,bearing,test
+REQ-INT-097,Favor cotizar urgente: TÉRMICO MARCA AMPELON DE UN POLO 40 AMPERIOS CURVA D gracias.,INT-0838,match,noise,switch,test
+REQ-TOR-143,tornillo marca Anclora,,review,ambiguous,bolt,test
+REQ-ROD-109,Favor cotizar urgente: RULIMÁN MARCA ROTAVIA ;  REF 6204 ;  SELLADO HIBRIDO ;  HOLGURA C2 gracias.,ROD-0096,match,noise,bearing,test
+REQ-INT-094,Favor cotizar urgente: TÉRMICO MARCA NORDVOLT DE CUATRO POLOS ;  6 AMPERIOS ;  CURVA C gracias.,INT-0552,match,noise,switch,test
+REQ-INT-193,"térmico marca ZetaNoCatalogo de cuatro polos, 20 amperios, curva K",,no_match,unavailable,switch,test
+REQ-TOR-081,"perno marca Tornavia, diámetro 10 mm, largo 25 mm, acero",TOR-0287,match,paraphrase,bolt,calibration
+REQ-CAB-163,cable marca Alumek,,review,ambiguous,cable,test
+REQ-ROD-145,rodamiento marca Rotavia,,review,ambiguous,bearing,test
+REQ-LAP-118,Favor cotizar urgente: PORTÁTIL MARCA NEXORA CON 4 GB DE RAM ;  DISCO 1024 GB ;  DISPLAY 13 ; 3 PULGADAS gracias.,LAP-0233,match,noise,laptop,test
+REQ-INT-190,"térmico marca ZetaNoCatalogo de cuatro polos, 16 amperios, curva K",,no_match,unavailable,switch,test
+REQ-CAB-168,cable marca Wirevia,,review,ambiguous,cable,test
+REQ-LAP-161,notebook marca Lumitek,,review,ambiguous,laptop,calibration
+REQ-INT-159,interruptor marca Kivora,,review,ambiguous,switch,test
+REQ-INT-180,térmico marca ZetaNoCatalogo de un polo 16 amperios curva B,,no_match,unavailable,switch,test
+REQ-CAB-046,"conductor marca Cobrevia, 10 mm², negro, cobre XLPE",CAB-0350,match,paraphrase,cable,calibration
+REQ-ROD-190,"rulimán marca ZetaNoCatalogo, ref 6200, sellado goma, holgura C3",,no_match,unavailable,bearing,test
+REQ-LAP-059,"portátil marca Computeksa con 32 GB de RAM, disco 128 GB, display 14 pulgadas",LAP-0562,match,paraphrase,laptop,test
+REQ-TOR-078,"perno marca Ferrolux, diámetro 16 mm, largo 50 mm, inoxidable",TOR-0754,match,paraphrase,bolt,test
+REQ-TOR-132,"preno marca Tornavia, diámetro 8 mm, largo 15 mm, acero",TOR-0263,match,typo,bolt,test
+REQ-TOR-142,tornillo marca Metalix,,review,ambiguous,bolt,test
+REQ-ROD-184,"rulimán marca ZetaNoCatalogo, ref 6207, sellado goma, holgura C4",,no_match,unavailable,bearing,test
+REQ-TOR-016,TOR-0299,TOR-0299,match,code,bolt,calibration
+REQ-ROD-016,ROD-0370,ROD-0370,match,code,bearing,calibration
+REQ-TOR-075,"perno marca Fixora, diámetro 5 mm, largo 50 mm, inoxidable",TOR-0034,match,paraphrase,bolt,test
+REQ-INT-120,Favor cotizar urgente: TÉRMICO MARCA KIVORA DE CUATRO POLOS ;  10 AMPERIOS ;  CURVA C gracias.,INT-0757,match,noise,switch,test
+REQ-LAP-160,notebook marca Bytevia,,review,ambiguous,laptop,test
+REQ-CAB-083,"conductor marca Alumek, 16 mm², blanco, aluminio PVC",CAB-0779,match,paraphrase,cable,test
+REQ-TOR-171,"perno marca ZetaNoCatalogo, diámetro 5 mm, largo 10 mm, acero",,no_match,unavailable,bolt,calibration
+REQ-CAB-051,"conductor marca Cobrevia, 1,5 mm², azul, cobre XLPE",CAB-0266,match,paraphrase,cable,calibration
+REQ-ROD-198,"rulimán marca ZetaNoCatalogo, ref 6205, blindado metal, holgura C4",,no_match,unavailable,bearing,test
+REQ-CAB-031,CAB-0696,CAB-0696,match,code,cable,calibration
+REQ-LAP-081,"portátil marca Computeksa con 12 GB de RAM, disco 1 TB, display 14 pulgadas",LAP-0510,match,paraphrase,laptop,calibration
+REQ-INT-008,INT-0607,INT-0607,match,code,switch,test
+REQ-LAP-069,"portátil marca Computeksa con 12 GB de RAM, disco 1 TB, display 13,3 pulgadas",LAP-0509,match,paraphrase,laptop,test
+REQ-ROD-007,ROD-0682,ROD-0682,match,code,bearing,test
+REQ-INT-011,INT-0894,INT-0894,match,code,switch,calibration
+REQ-CAB-078,"conductor marca Wirevia, 6 mm², azul, cobre PVC",CAB-0925,match,paraphrase,cable,test
+REQ-ROD-003,ROD-0759,ROD-0759,match,code,bearing,test
+REQ-CAB-136,"condutor marca Alumek, 10 mm², verde, cobre XLPE",CAB-0754,match,typo,cable,calibration
+REQ-TOR-173,"perno marca ZetaNoCatalogo, diámetro 4 mm, largo 50 mm, acero",,no_match,unavailable,bolt,test
+REQ-TOR-050,"perno marca Anclora, diámetro 14 mm, largo 80 mm, inoxidable",TOR-0938,match,paraphrase,bolt,test
+REQ-TOR-184,"perno marca ZetaNoCatalogo, diámetro 8 mm, largo 40 mm, inoxidable",,no_match,unavailable,bolt,test
+REQ-TOR-139,"preno marca Anclora, diámetro 5 mm, largo 40 mm, inoxidable",TOR-0832,match,typo,bolt,test
+REQ-LAP-152,notebook marca Nexora,,review,ambiguous,laptop,test
+REQ-CAB-044,"conductor marca Cablera, 1,5 mm², verde, cobre XLPE",CAB-0074,match,paraphrase,cable,test
+REQ-CAB-181,"conductor marca ZetaNoCatalogo, 16 mm², verde, cobre PVC",,no_match,unavailable,cable,calibration
+REQ-LAP-022,LAP-0100,LAP-0100,match,code,laptop,test
+REQ-CAB-112,Favor cotizar urgente: CONDUCTOR MARCA ALUMEK ;  25 MM² ;  VERDE ;  ALUMINIO XLPE gracias.,CAB-0796,match,noise,cable,test
+REQ-CAB-086,"conductor marca Alumek, 25 mm², negro, aluminio XLPE",CAB-0792,match,paraphrase,cable,calibration
+REQ-TOR-098,Favor cotizar urgente: PERNO MARCA ANCLORA ;  DIÁMETRO 16 MM ;  LARGO 60 MM ;  ACERO gracias.,TOR-0955,match,noise,bolt,test
+REQ-LAP-163,notebook marca Lumitek,,review,ambiguous,laptop,test

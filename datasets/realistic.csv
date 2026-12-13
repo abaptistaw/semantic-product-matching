@@ -1,0 +1,101 @@
+id,text,category,style,expected_status,expected_brand,expected_attrs,relevant_skus
+REAL-001,"Buenas, ¿tiene breaker Voltara 2P 16A C?",switch,abbreviation,match,Voltara,"{""amps"": ""16"", ""curve"": ""C"", ""poles"": ""2""}","[""INT-0067""]"
+REAL-002,"cotizame una pastilla de 3 polos, 32 amperes, tipo D de Electrixa",switch,informal,match,Electrixa,"{""amps"": ""32"", ""curve"": ""D"", ""poles"": ""3""}","[""INT-0333""]"
+REAL-003,hay braker Nordvot de un polo 10A curva B?,switch,typo,match,Nordvolt,"{""amps"": ""10"", ""curve"": ""B"", ""poles"": ""1""}","[""INT-0406""]"
+REAL-004,Kivora / D / 40 amperios / cuatro polos - termomagnético,switch,reordered,match,Kivora,"{""amps"": ""40"", ""curve"": ""D"", ""poles"": ""4""}","[""INT-0788""]"
+REAL-005,"Busco llave térmica Ampelon doble, 25 amperios, característica C",switch,informal,match,Ampelon,"{""amps"": ""25"", ""curve"": ""C"", ""poles"": ""2""}","[""INT-0877""]"
+REAL-006,"Voltara TM 4P 63 A, curva K; gracias",switch,abbreviation,match,Voltara,"{""amps"": ""63"", ""curve"": ""K"", ""poles"": ""4""}","[""INT-0199""]"
+REAL-007,interrptor Electrixa tripolar 20a curva Z,switch,typo,match,Electrixa,"{""amps"": ""20"", ""curve"": ""Z"", ""poles"": ""3""}","[""INT-0325""]"
+REAL-008,"B, Nordvolt, 13 A y dos polos, interruptor",switch,reordered,match,Nordvolt,"{""amps"": ""13"", ""curve"": ""B"", ""poles"": ""2""}","[""INT-0461""]"
+REAL-009,necesito disyuntor Kivora de un solo polo 6 amperios tipo C,switch,informal,match,Kivora,"{""amps"": ""6"", ""curve"": ""C"", ""poles"": ""1""}","[""INT-0602""]"
+REAL-010,"Ampelon 3P / 50A / curva K, breaker",switch,abbreviation,match,Ampelon,"{""amps"": ""50"", ""curve"": ""K"", ""poles"": ""3""}","[""INT-0944""]"
+REAL-011,Voltara tremico quatro polos 32 a curva Z,switch,typo,match,Voltara,"{""amps"": ""32"", ""curve"": ""Z"", ""poles"": ""4""}","[""INT-0185""]"
+REAL-012,"De Ampelon quiero curva B, 20A, bipolar. ¿Me cotiza el interruptor?",switch,reordered,match,Ampelon,"{""amps"": ""20"", ""curve"": ""B"", ""poles"": ""2""}","[""INT-0871""]"
+REAL-013,"pastilla Electrixa 2P de 16 A, no tengo la curva",switch,incomplete,review,Electrixa,"{""amps"": ""16"", ""poles"": ""2""}","[""INT-0266"", ""INT-0267"", ""INT-0268"", ""INT-0269"", ""INT-0270""]"
+REAL-014,"breaker Nordvolt curva C 25A, da igual cuantos polos",switch,incomplete,review,Nordvolt,"{""amps"": ""25"", ""curve"": ""C""}","[""INT-0427"", ""INT-0477"", ""INT-0527"", ""INT-0577""]"
+REAL-015,Voltara térmico 4 polos 40 amperios,switch,incomplete,review,Voltara,"{""amps"": ""40"", ""poles"": ""4""}","[""INT-0186"", ""INT-0187"", ""INT-0188"", ""INT-0189"", ""INT-0190""]"
+REAL-016,"de Kivora quiero el termomagnético de un polo curva D, me falta el amperaje",switch,incomplete,review,Kivora,"{""curve"": ""D"", ""poles"": ""1""}","[""INT-0603"", ""INT-0608"", ""INT-0613"", ""INT-0618"", ""INT-0623"", ""INT-0628"", ""INT-0633"", ""INT-0638"", ""INT-0643"", ""INT-0648""]"
+REAL-017,breaker marca Synthex 2P 16A curva C,switch,absent,no_match,Synthex,"{""amps"": ""16"", ""curve"": ""C"", ""poles"": ""2""}",[]
+REAL-018,"Ampelon térmico de 2 polos, 80A curva B",switch,absent,no_match,Ampelon,"{""amps"": ""80"", ""curve"": ""B"", ""poles"": ""2""}",[]
+REAL-019,"Voltara interruptor de 5 polos, 25A curva C",switch,absent,no_match,Voltara,"{""amps"": ""25"", ""curve"": ""C"", ""poles"": ""5""}",[]
+REAL-020,Kivora interruptor bipolar 13A curva X,switch,absent,no_match,Kivora,"{""amps"": ""13"", ""curve"": ""X"", ""poles"": ""2""}",[]
+REAL-021,"rulimán Rotavia 6205 goma C3, cotización porfa",bearing,abbreviation,match,Rotavia,"{""clearance"": ""C3"", ""seal"": ""rubber"", ""series"": ""6205""}","[""ROD-0108""]"
+REAL-022,"balerito Mekora 6201 con chapitas metálicas, juego normal CN",bearing,informal,match,Mekora,"{""clearance"": ""CN"", ""seal"": ""metal"", ""series"": ""6201""}","[""ROD-0232""]"
+REAL-023,"rodamineto Axilón 6208 sin tapas (abierto), holgura C4",bearing,typo,match,Axilon,"{""clearance"": ""C4"", ""seal"": ""open"", ""series"": ""6208""}","[""ROD-0564""]"
+REAL-024,C5 · 6203 · Norteksa · sellado híbrido · rodamiento,bearing,reordered,match,Norteksa,"{""clearance"": ""C5"", ""seal"": ""hybrid"", ""series"": ""6203""}","[""ROD-0680""]"
+REAL-025,¿Me vende un cojinete Beralux 6200 abierto con juego C2?,bearing,informal,match,Beralux,"{""clearance"": ""C2"", ""seal"": ""open"", ""series"": ""6200""}","[""ROD-0801""]"
+REAL-026,RODAM. Rotavia ref 6209 blind. metal juego C4,bearing,abbreviation,match,Rotavia,"{""clearance"": ""C4"", ""seal"": ""metal"", ""series"": ""6209""}","[""ROD-0194""]"
+REAL-027,ruliman Mekoraa 6204 sellado goma holgura C5,bearing,typo,match,Mekora,"{""clearance"": ""C5"", ""seal"": ""rubber"", ""series"": ""6204""}","[""ROD-0290""]"
+REAL-028,"Para Axilon, juego CN y serie 6207, sellado híbrido (cojinete)",bearing,reordered,match,Axilon,"{""clearance"": ""CN"", ""seal"": ""hybrid"", ""series"": ""6207""}","[""ROD-0557""]"
+REAL-029,necesito un balero Norteksa 6206 de cubierta metálica con holgura C2,bearing,informal,match,Norteksa,"{""clearance"": ""C2"", ""seal"": ""metal"", ""series"": ""6206""}","[""ROD-0731""]"
+REAL-030,"Beralux 6202, goma, C3 de holgura, rulimán",bearing,abbreviation,match,Beralux,"{""clearance"": ""C3"", ""seal"": ""rubber"", ""series"": ""6202""}","[""ROD-0848""]"
+REAL-031,rodamieto Rotavia 6201 sell. hibrido juego C5,bearing,typo,match,Rotavia,"{""clearance"": ""C5"", ""seal"": ""hybrid"", ""series"": ""6201""}","[""ROD-0040""]"
+REAL-032,abierto C2 6208 Mekora (rodamiento),bearing,reordered,match,Mekora,"{""clearance"": ""C2"", ""seal"": ""open"", ""series"": ""6208""}","[""ROD-0361""]"
+REAL-033,"cojinete Axilon 6205, tiene diferentes tipos de tapas? juego C3",bearing,incomplete,review,Axilon,"{""clearance"": ""C3"", ""series"": ""6205""}","[""ROD-0503"", ""ROD-0508"", ""ROD-0513"", ""ROD-0518""]"
+REAL-034,rodamiento Norteksa 6203 sellado goma; desconozco juego,bearing,incomplete,review,Norteksa,"{""seal"": ""rubber"", ""series"": ""6203""}","[""ROD-0666"", ""ROD-0667"", ""ROD-0668"", ""ROD-0669"", ""ROD-0670""]"
+REAL-035,"Beralux 6207 abierto, rulimán",bearing,incomplete,review,Beralux,"{""seal"": ""open"", ""series"": ""6207""}","[""ROD-0941"", ""ROD-0942"", ""ROD-0943"", ""ROD-0944"", ""ROD-0945""]"
+REAL-036,"rulimán Rotavia 6200 holgura CN, qué sellados hay",bearing,incomplete,review,Rotavia,"{""clearance"": ""CN"", ""series"": ""6200""}","[""ROD-0002"", ""ROD-0007"", ""ROD-0012"", ""ROD-0017""]"
+REAL-037,rodamiento marca Solevex 6205 sellado goma juego C3,bearing,absent,no_match,Solevex,"{""clearance"": ""C3"", ""seal"": ""rubber"", ""series"": ""6205""}",[]
+REAL-038,Mekora rodamiento 6215 abierto juego CN,bearing,absent,no_match,Mekora,"{""clearance"": ""CN"", ""seal"": ""open"", ""series"": ""6215""}",[]
+REAL-039,Axilon rodamiento 6203 blindado metal holgura C9,bearing,absent,no_match,Axilon,"{""clearance"": ""C9"", ""seal"": ""metal"", ""series"": ""6203""}",[]
+REAL-040,Norteksa 6300 sellado híbrido juego C4 rodamiento,bearing,absent,no_match,Norteksa,"{""clearance"": ""C4"", ""seal"": ""hybrid"", ""series"": ""6300""}",[]
+REAL-041,"Lap Bytevia 16GB mem / SSD 512GB / 15,6""",laptop,abbreviation,match,Bytevia,"{""ram"": ""16"", ""screen"": ""15.6"", ""storage"": ""512""}","[""LAP-0139""]"
+REAL-042,"una compu Nexora de 8 gigas de RAM, disco de 1 tera y monitor de 14 pulgadas",laptop,informal,match,Nexora,"{""ram"": ""8"", ""screen"": ""14"", ""storage"": ""1000""}","[""LAP-0270""]"
+REAL-043,notebok Computekza RAM12GB SSD 256GB pantalla 13.3 pulgadas,laptop,typo,match,Computeksa,"{""ram"": ""12"", ""screen"": ""13.3"", ""storage"": ""256""}","[""LAP-0485""]"
+REAL-044,"17.3 pulg, 2000 GB SSD, memoria RAM 32 GB: Lumitek laptop",laptop,reordered,match,Lumitek,"{""ram"": ""32"", ""screen"": ""17.3"", ""storage"": ""2000""}","[""LAP-0800""]"
+REAL-045,"quiero una portátil Novalap con cuatro gigas de memoria RAM, disco 128 GB y 14 pulgadas",laptop,informal,match,Novalap,"{""ram"": ""4"", ""screen"": ""14"", ""storage"": ""128""}","[""LAP-0802""]"
+REAL-046,Bytevia NB RAM 8G / SSD 640G / 15.6 pulgadas,laptop,abbreviation,match,Bytevia,"{""ram"": ""8"", ""screen"": ""15.6"", ""storage"": ""640""}","[""LAP-0063""]"
+REAL-047,laptp Nexorra RAM 16GB disco 750GB pantalla 17.3 pulgadas,laptop,typo,match,Nexora,"{""ram"": ""16"", ""screen"": ""17.3"", ""storage"": ""750""}","[""LAP-0348""]"
+REAL-048,"Computeksa 500 GB SSD | 13,3 pulgadas | RAM 32 GB | portátil",laptop,reordered,match,Computeksa,"{""ram"": ""32"", ""screen"": ""13.3"", ""storage"": ""500""}","[""LAP-0573""]"
+REAL-049,"Me interesa una compu Lumitek de 12 gigas de RAM, almacenamiento de 320 GB y pantalla de 15.6 pulgadas",laptop,informal,match,Lumitek,"{""ram"": ""12"", ""screen"": ""15.6"", ""storage"": ""320""}","[""LAP-0691""]"
+REAL-050,"Novalap notebook 4 GB RAM, 1024GB SSD, LCD 17,3""",laptop,abbreviation,match,Novalap,"{""ram"": ""4"", ""screen"": ""17.3"", ""storage"": ""1024""}","[""LAP-0836""]"
+REAL-051,portatl Byt evia 32 GB RAM SSD 256GB display 14 pulgadas,laptop,typo,match,Bytevia,"{""ram"": ""32"", ""screen"": ""14"", ""storage"": ""256""}","[""LAP-0166""]"
+REAL-052,14 pulgadas / disco 1TB / 16 GB RAM / laptop Lumitek,laptop,reordered,match,Lumitek,"{""ram"": ""16"", ""screen"": ""14"", ""storage"": ""1000""}","[""LAP-0750""]"
+REAL-053,"Nexora portátil 16GB RAM, 512GB SSD, qué tamaños tiene?",laptop,incomplete,review,Nexora,"{""ram"": ""16"", ""storage"": ""512""}","[""LAP-0337"", ""LAP-0338"", ""LAP-0339"", ""LAP-0340""]"
+REAL-054,"Novalap laptop pantalla 15.6, memoria RAM 8 GB; falta elegir disco",laptop,incomplete,review,Novalap,"{""ram"": ""8"", ""screen"": ""15.6""}","[""LAP-0843"", ""LAP-0847"", ""LAP-0851"", ""LAP-0855"", ""LAP-0859"", ""LAP-0863"", ""LAP-0867"", ""LAP-0871"", ""LAP-0875"", ""LAP-0879""]"
+REAL-055,"Computeksa compu 14 pulgadas, SSD de 1 tera, varias memorias?",laptop,incomplete,review,Computeksa,"{""screen"": ""14"", ""storage"": ""1000""}","[""LAP-0430"", ""LAP-0470"", ""LAP-0510"", ""LAP-0550"", ""LAP-0590""]"
+REAL-056,"Bytevia laptop RAM 32GB SSD 256GB, cualquier pantalla",laptop,incomplete,review,Bytevia,"{""ram"": ""32"", ""storage"": ""256""}","[""LAP-0165"", ""LAP-0166"", ""LAP-0167"", ""LAP-0168""]"
+REAL-057,marca Pixelora notebook RAM 8GB SSD 512GB pantalla 14 pulgadas,laptop,absent,no_match,Pixelora,"{""ram"": ""8"", ""screen"": ""14"", ""storage"": ""512""}",[]
+REAL-058,Nexora portátil RAM 64GB SSD 512GB pantalla 14 pulgadas,laptop,absent,no_match,Nexora,"{""ram"": ""64"", ""screen"": ""14"", ""storage"": ""512""}",[]
+REAL-059,Novalap laptop RAM 16GB SSD 4000GB pantalla 15.6 pulgadas,laptop,absent,no_match,Novalap,"{""ram"": ""16"", ""screen"": ""15.6"", ""storage"": ""4000""}",[]
+REAL-060,Lumitek notebook RAM 8GB SSD 256GB pantalla 18 pulgadas,laptop,absent,no_match,Lumitek,"{""ram"": ""8"", ""screen"": ""18"", ""storage"": ""256""}",[]
+REAL-061,"Cablera 2,5 mm² rojo Cu/PVC, precio por metro?",cable,abbreviation,match,Cablera,"{""color"": ""rojo"", ""material"": ""cobre PVC"", ""section"": ""2.5""}","[""CAB-0081""]"
+REAL-062,"quiero alambre eléctrico Cobrevia de un milímetro cuadrado, blanco, aluminio con XLPE",cable,informal,match,Cobrevia,"{""color"": ""blanco"", ""material"": ""aluminio XLPE"", ""section"": ""1""}","[""CAB-0260""]"
+REAL-063,cabl Flexorra 4 mm2 azul cobre XLPE,cable,typo,match,Flexora,"{""color"": ""azul"", ""material"": ""cobre XLPE"", ""section"": ""4""}","[""CAB-0506""]"
+REAL-064,"negro, 0,75 mm2, PVC aluminio, Alumek - conductor",cable,reordered,match,Alumek,"{""color"": ""negro"", ""material"": ""aluminio PVC"", ""section"": ""0.75""}","[""CAB-0631""]"
+REAL-065,"Del Wirevia busco el cablecito verde de medio milímetro cuadrado, cobre recubierto PVC",cable,informal,match,Wirevia,"{""color"": ""verde"", ""material"": ""cobre PVC"", ""section"": ""0.5""}","[""CAB-0813""]"
+REAL-066,Cablera cable 16mm2 Cu XLPE blanco,cable,abbreviation,match,Cablera,"{""color"": ""blanco"", ""material"": ""cobre XLPE"", ""section"": ""16""}","[""CAB-0178""]"
+REAL-067,coductor Cobrevia 1.5 mm2 negro aluminio XLPE,cable,typo,match,Cobrevia,"{""color"": ""negro"", ""material"": ""aluminio XLPE"", ""section"": ""1.5""}","[""CAB-0272""]"
+REAL-068,aluminio PVC rojo 10 mm2 Flexora (cable),cable,reordered,match,Flexora,"{""color"": ""rojo"", ""material"": ""aluminio PVC"", ""section"": ""10""}","[""CAB-0543""]"
+REAL-069,"¿cuánto vale el cable Alumek de 25 milímetros cuadrados, verde, cobre con aislamiento XLPE?",cable,informal,match,Alumek,"{""color"": ""verde"", ""material"": ""cobre XLPE"", ""section"": ""25""}","[""CAB-0794""]"
+REAL-070,Wirevia cond. 6 mm2 azul Al/PVC,cable,abbreviation,match,Wirevia,"{""color"": ""azul"", ""material"": ""aluminio PVC"", ""section"": ""6""}","[""CAB-0927""]"
+REAL-071,cabble Cablera 1 mm² blanco cobre pvc,cable,typo,match,Cablera,"{""color"": ""blanco"", ""material"": ""cobre PVC"", ""section"": ""1""}","[""CAB-0057""]"
+REAL-072,azul; 4 mm²; aluminio XLPE; cable de Cobrevia,cable,reordered,match,Cobrevia,"{""color"": ""azul"", ""material"": ""aluminio XLPE"", ""section"": ""4""}","[""CAB-0308""]"
+REAL-073,"cable Flexora 2.5 mm2 cobre PVC, qué colores maneja?",cable,incomplete,review,Flexora,"{""material"": ""cobre PVC"", ""section"": ""2.5""}","[""CAB-0481"", ""CAB-0485"", ""CAB-0489"", ""CAB-0493"", ""CAB-0497""]"
+REAL-074,"conductor Alumek 6 mm2 negro, material por confirmar",cable,incomplete,review,Alumek,"{""color"": ""negro"", ""section"": ""6""}","[""CAB-0729"", ""CAB-0730"", ""CAB-0731"", ""CAB-0732""]"
+REAL-075,"Wirevia cable rojo aluminio XLPE, falta sección",cable,incomplete,review,Wirevia,"{""color"": ""rojo"", ""material"": ""aluminio XLPE""}","[""CAB-0804"", ""CAB-0824"", ""CAB-0844"", ""CAB-0864"", ""CAB-0884"", ""CAB-0904"", ""CAB-0924"", ""CAB-0944"", ""CAB-0964"", ""CAB-0984""]"
+REAL-076,"Cablera 1.5 mm2 blanco, cable, no sé aislamiento ni material",cable,incomplete,review,Cablera,"{""color"": ""blanco"", ""section"": ""1.5""}","[""CAB-0077"", ""CAB-0078"", ""CAB-0079"", ""CAB-0080""]"
+REAL-077,cable marca Vultrax 4 mm2 rojo cobre PVC,cable,absent,no_match,Vultrax,"{""color"": ""rojo"", ""material"": ""cobre PVC"", ""section"": ""4""}",[]
+REAL-078,Cobrevia cable 35 mm2 blanco cobre PVC,cable,absent,no_match,Cobrevia,"{""color"": ""blanco"", ""material"": ""cobre PVC"", ""section"": ""35""}",[]
+REAL-079,Flexora cable 2.5 mm2 amarillo cobre XLPE,cable,absent,no_match,Flexora,"{""color"": ""amarillo"", ""material"": ""cobre XLPE"", ""section"": ""2.5""}",[]
+REAL-080,Alumek cable 10 mm2 negro aluminio PTFE,cable,absent,no_match,Alumek,"{""color"": ""negro"", ""material"": ""aluminio PTFE"", ""section"": ""10""}",[]
+REAL-081,"Fixora perno M8x40 acero, me cotiza?",bolt,abbreviation,match,Fixora,"{""diameter"": ""8"", ""length"": ""40"", ""material"": ""acero""}","[""TOR-0071""]"
+REAL-082,"quiero un tornillito Tornavia de cinco milímetros de diámetro, 20 de largo, inox",bolt,informal,match,Tornavia,"{""diameter"": ""5"", ""length"": ""20"", ""material"": ""inoxidable""}","[""TOR-0226""]"
+REAL-083,pernno Metalix M12 x 60 mm acero,bolt,typo,match,Metalix,"{""diameter"": ""12"", ""length"": ""60"", ""material"": ""acero""}","[""TOR-0515""]"
+REAL-084,"inoxidable, largo 15 mm, diámetro 4 mm, Ferrolux perno",bolt,reordered,match,Ferrolux,"{""diameter"": ""4"", ""length"": ""15"", ""material"": ""inoxidable""}","[""TOR-0604""]"
+REAL-085,"Un bulón Anclora de rosca métrica 16, largo 80 mm, de acero",bolt,informal,match,Anclora,"{""diameter"": ""16"", ""length"": ""80"", ""material"": ""acero""}","[""TOR-0957""]"
+REAL-086,Fixora M10x25 mm inox torn.,bolt,abbreviation,match,Fixora,"{""diameter"": ""10"", ""length"": ""25"", ""material"": ""inoxidable""}","[""TOR-0088""]"
+REAL-087,tornilo Tornavya diámetro 6 mm largo 30mm acero,bolt,typo,match,Tornavia,"{""diameter"": ""6"", ""length"": ""30"", ""material"": ""acero""}","[""TOR-0249""]"
+REAL-088,50mm largo - M14 - inoxidable - Metalix (perno),bolt,reordered,match,Metalix,"{""diameter"": ""14"", ""length"": ""50"", ""material"": ""inoxidable""}","[""TOR-0534""]"
+REAL-089,"busco el bulón Ferrolux de 20 mm de diámetro, 100 mm de longitud, acero",bolt,informal,match,Ferrolux,"{""diameter"": ""20"", ""length"": ""100"", ""material"": ""acero""}","[""TOR-0799""]"
+REAL-090,Anclora tornillo M18×60mm inox,bolt,abbreviation,match,Anclora,"{""diameter"": ""18"", ""length"": ""60"", ""material"": ""inoxidable""}","[""TOR-0976""]"
+REAL-091,pre no Fixora M6 x 10 mm inoxidable,bolt,typo,match,Fixora,"{""diameter"": ""6"", ""length"": ""10"", ""material"": ""inoxidable""}","[""TOR-0042""]"
+REAL-092,acero | M8 x 20 mm | Tornavia | perno,bolt,reordered,match,Tornavia,"{""diameter"": ""8"", ""length"": ""20"", ""material"": ""acero""}","[""TOR-0265""]"
+REAL-093,"Metalix perno M12 x 60 mm, qué materiales hay?",bolt,incomplete,review,Metalix,"{""diameter"": ""12"", ""length"": ""60""}","[""TOR-0515"", ""TOR-0516""]"
+REAL-094,"Ferrolux tornillo inoxidable diámetro 10 mm, varios largos",bolt,incomplete,review,Ferrolux,"{""diameter"": ""10"", ""material"": ""inoxidable""}","[""TOR-0682"", ""TOR-0684"", ""TOR-0686"", ""TOR-0688"", ""TOR-0690"", ""TOR-0692"", ""TOR-0694"", ""TOR-0696"", ""TOR-0698"", ""TOR-0700""]"
+REAL-095,"Anclora bulón acero 40mm de largo, no sé el diámetro",bolt,incomplete,review,Anclora,"{""length"": ""40"", ""material"": ""acero""}","[""TOR-0811"", ""TOR-0831"", ""TOR-0851"", ""TOR-0871"", ""TOR-0891"", ""TOR-0911"", ""TOR-0931"", ""TOR-0951"", ""TOR-0971"", ""TOR-0991""]"
+REAL-096,"Fixora perno M6 x 30 mm, material a definir",bolt,incomplete,review,Fixora,"{""diameter"": ""6"", ""length"": ""30""}","[""TOR-0049"", ""TOR-0050""]"
+REAL-097,perno marca Torsiva M8 x 40 mm acero,bolt,absent,no_match,Torsiva,"{""diameter"": ""8"", ""length"": ""40"", ""material"": ""acero""}",[]
+REAL-098,Tornavia tornillo M22 x 20 mm inoxidable,bolt,absent,no_match,Tornavia,"{""diameter"": ""22"", ""length"": ""20"", ""material"": ""inoxidable""}",[]
+REAL-099,Metalix perno M12 x 150 mm acero,bolt,absent,no_match,Metalix,"{""diameter"": ""12"", ""length"": ""150"", ""material"": ""acero""}",[]
+REAL-100,Ferrolux tornillo M4 x 15 mm titanio,bolt,absent,no_match,Ferrolux,"{""diameter"": ""4"", ""length"": ""15"", ""material"": ""titanio""}",[]

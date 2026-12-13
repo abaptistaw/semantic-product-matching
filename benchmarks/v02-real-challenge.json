@@ -1,0 +1,231 @@
+{
+  "created_utc": "2026-12-13T18:54:54.603143+00:00",
+  "python": "3.13.17",
+  "catalog_size": 5000,
+  "request_count": 45,
+  "methods": {
+    "exact": {
+      "correct": 18,
+      "accepted": 0,
+      "correct_match": 0,
+      "expected_match": 20,
+      "unsafe_accepts": 0,
+      "true_review": 17,
+      "true_no_match": 1,
+      "review": 44,
+      "no_match": 1,
+      "accuracy_all": 0.4,
+      "coverage": 0.0,
+      "precision_accepted": null,
+      "positive_recall": 0.0,
+      "candidate_recall_at_8": 0.0,
+      "median_decision_ms": 0.18650000038178405,
+      "p95_decision_ms": 0.4447999999683816,
+      "wall_seconds": 0.010700499999984459,
+      "scenarios": {
+        "manual": {
+          "count": 18,
+          "correct": 0
+        },
+        "conflict": {
+          "count": 1,
+          "correct": 1
+        },
+        "decimal_repair": {
+          "count": 2,
+          "correct": 0
+        },
+        "ambiguity_or_conflict": {
+          "count": 16,
+          "correct": 16
+        },
+        "absent": {
+          "count": 8,
+          "correct": 1
+        }
+      }
+    },
+    "lexical": {
+      "correct": 8,
+      "accepted": 44,
+      "correct_match": 8,
+      "expected_match": 20,
+      "unsafe_accepts": 33,
+      "true_review": 0,
+      "true_no_match": 0,
+      "review": 0,
+      "no_match": 1,
+      "recall_at_8_count": 11,
+      "accuracy_all": 0.17777777777777778,
+      "coverage": 0.9777777777777777,
+      "precision_accepted": 0.18181818181818182,
+      "positive_recall": 0.4,
+      "candidate_recall_at_8": 0.55,
+      "median_decision_ms": 2.9023000006418442,
+      "p95_decision_ms": 4.368800000520423,
+      "wall_seconds": 0.1405229000001782,
+      "scenarios": {
+        "manual": {
+          "count": 18,
+          "correct": 8
+        },
+        "conflict": {
+          "count": 1,
+          "correct": 0
+        },
+        "decimal_repair": {
+          "count": 2,
+          "correct": 0
+        },
+        "ambiguity_or_conflict": {
+          "count": 16,
+          "correct": 0
+        },
+        "absent": {
+          "count": 8,
+          "correct": 0
+        }
+      }
+    },
+    "lexical_rules": {
+      "correct": 45,
+      "accepted": 20,
+      "correct_match": 20,
+      "expected_match": 20,
+      "unsafe_accepts": 0,
+      "true_review": 17,
+      "true_no_match": 8,
+      "review": 17,
+      "no_match": 8,
+      "recall_at_8_count": 20,
+      "accuracy_all": 1.0,
+      "coverage": 0.4444444444444444,
+      "precision_accepted": 1.0,
+      "positive_recall": 1.0,
+      "candidate_recall_at_8": 1.0,
+      "median_decision_ms": 3.8985999999567866,
+      "p95_decision_ms": 6.042999999408494,
+      "wall_seconds": 0.19233619999977236,
+      "scenarios": {
+        "manual": {
+          "count": 18,
+          "correct": 18
+        },
+        "conflict": {
+          "count": 1,
+          "correct": 1
+        },
+        "decimal_repair": {
+          "count": 2,
+          "correct": 2
+        },
+        "ambiguity_or_conflict": {
+          "count": 16,
+          "correct": 16
+        },
+        "absent": {
+          "count": 8,
+          "correct": 8
+        }
+      }
+    },
+    "semantic": {
+      "correct": 13,
+      "accepted": 45,
+      "correct_match": 13,
+      "expected_match": 20,
+      "unsafe_accepts": 27,
+      "true_review": 0,
+      "true_no_match": 0,
+      "review": 0,
+      "no_match": 0,
+      "recall_at_8_count": 17,
+      "accuracy_all": 0.28888888888888886,
+      "coverage": 1.0,
+      "precision_accepted": 0.28888888888888886,
+      "positive_recall": 0.65,
+      "candidate_recall_at_8": 0.85,
+      "median_decision_ms": 5.641699999614502,
+      "p95_decision_ms": 9.247000000868866,
+      "wall_seconds": 0.2821432000000641,
+      "scenarios": {
+        "manual": {
+          "count": 18,
+          "correct": 12
+        },
+        "conflict": {
+          "count": 1,
+          "correct": 0
+        },
+        "decimal_repair": {
+          "count": 2,
+          "correct": 1
+        },
+        "ambiguity_or_conflict": {
+          "count": 16,
+          "correct": 0
+        },
+        "absent": {
+          "count": 8,
+          "correct": 0
+        }
+      }
+    },
+    "hybrid": {
+      "correct": 45,
+      "accepted": 20,
+      "correct_match": 20,
+      "expected_match": 20,
+      "unsafe_accepts": 0,
+      "true_review": 17,
+      "true_no_match": 8,
+      "review": 17,
+      "no_match": 8,
+      "recall_at_8_count": 20,
+      "accuracy_all": 1.0,
+      "coverage": 0.4444444444444444,
+      "precision_accepted": 1.0,
+      "positive_recall": 1.0,
+      "candidate_recall_at_8": 1.0,
+      "median_decision_ms": 9.282799999709823,
+      "p95_decision_ms": 14.874799999233801,
+      "wall_seconds": 0.4558477999999013,
+      "scenarios": {
+        "manual": {
+          "count": 18,
+          "correct": 18
+        },
+        "conflict": {
+          "count": 1,
+          "correct": 1
+        },
+        "decimal_repair": {
+          "count": 2,
+          "correct": 2
+        },
+        "ambiguity_or_conflict": {
+          "count": 16,
+          "correct": 16
+        },
+        "absent": {
+          "count": 8,
+          "correct": 8
+        }
+      }
+    }
+  },
+  "embedding_inference": "real local Ollama",
+  "seed": 20261213,
+  "lab_version": "0.2.0",
+  "model": "qwen3-embedding:0.6b",
+  "model_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "vector_dimensions": 1024,
+  "catalog_cache_hit": true,
+  "catalog_index_seconds": 0.048307500000191794,
+  "query_embedding_seconds": 0.9615468000001783,
+  "canonical_embedding_seconds": 0.750008699999853,
+  "hybrid_rank": "0.55 semantic (raw + canonical average) + 0.45 lexical (raw + canonical average)",
+  "split": "challenge",
+  "synthetic_data": true,
+  "latency_note": "Decision latency excludes query embeddings; embedding/index durations reported separately."
+}

@@ -1,0 +1,5 @@
+# Preserve exact frozen CSV bytes across Git autocrlf settings.
+datasets/realistic.csv -text
+datasets/catalog.csv -text
+benchmarks/*.csv -text
+benchmarks/*.json -text

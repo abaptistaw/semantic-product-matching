@@ -1,0 +1,46 @@
+id,text,expected_sku,expected_status,scenario,category,split
+CH-001,URGENTE: termomagnético Ampelon; 4P; 25 A; curva D,INT-0978,match,manual,switch,challenge
+CH-002,"Voltara interruptor de tres polos, curva K, 40 amperios",INT-0139,match,manual,switch,challenge
+CH-003,Nordvolt termico 1 polo 10A curva B,INT-0406,match,manual,switch,challenge
+CH-004,"Interruptor Kivora curva Z, 2p y 6 A",INT-0655,match,manual,switch,challenge
+CH-005,RODAVIA no; rodamiento Rotavia 6205 sellado goma holgura C3,,review,conflict,bearing,challenge
+CH-006,"Rodamiento Mekora, holgura C5, 6207 blindado metal",ROD-0355,match,manual,bearing,challenge
+CH-007,Norteksa ruliman abierto serie 6202 juego CN,ROD-0642,match,manual,bearing,challenge
+CH-008,rulimán Axilon 6209 sellado híbrido; holgura C2,ROD-0596,match,manual,bearing,challenge
+CH-009,Beralux rodamiento 6200 sellado goma juego C4,ROD-0809,match,manual,bearing,challenge
+CH-010,"Notebook Novalap pantalla 17 , 3 pulgadas SSD 1.0 TB RAM 12GB",LAP-0912,match,manual,laptop,challenge
+CH-011,"Bytevia portátil pantalla 13.30 pulgadas disco 0,5 TB RAM 8 GB",LAP-0053,match,manual,laptop,challenge
+CH-012,"Computeksa notebook pantalla 14"" RAM 32 GB SSD 512 GB",LAP-0578,match,manual,laptop,challenge
+CH-013,"Lumitek computadora pantalla 15 ; 6 pulgadas, RAM 12 GB disco 2 TB",LAP-0719,match,decimal_repair,laptop,challenge
+CH-014,"aluminio XLPE azul conductor Wirevia 0,75 mm²",CAB-0828,match,manual,cable,challenge
+CH-015,Cable Flexora cobre PVC blanco sección 2 . 50 mm2,CAB-0497,match,manual,cable,challenge
+CH-016,Cobrevia conductor 1 ; 5 mm² verde cobre XLPE,CAB-0274,match,decimal_repair,cable,challenge
+CH-017,Cablera cable 6 mm2 negro aluminio PVC,CAB-0131,match,manual,cable,challenge
+CH-018,acero y largo 25 mm: tornillo Fixora diámetro 8 mm,TOR-0067,match,manual,bolt,challenge
+CH-019,tornillo Tornavia M12 x 60 mm inoxidable,TOR-0316,match,manual,bolt,challenge
+CH-020,"PERNO METALIX, M6 x 50 mm acero",TOR-0453,match,manual,bolt,challenge
+CH-021,Perno Ferrolux largo 100 mm diámetro 20 mm inoxidable,TOR-0800,match,manual,bolt,challenge
+CH-022,Interruptor Voltara 16 A curva C,,review,ambiguity_or_conflict,switch,challenge
+CH-023,INT-0067 20A,,review,ambiguity_or_conflict,switch,challenge
+CH-024,interruptor Voltara bipolar 16 o 20 A curva C,,review,ambiguity_or_conflict,switch,challenge
+CH-025,interruptor Voltara 2 polos 16 A curva B o C,,review,ambiguity_or_conflict,switch,challenge
+CH-026,interruptor Voltara 2 polos -16 A curva C,,review,ambiguity_or_conflict,switch,challenge
+CH-027,ruliman Rotavia 6205 sellado goma,,review,ambiguity_or_conflict,bearing,challenge
+CH-028,rodamiento Mekora 6203 6204 juego CN abierto,,review,ambiguity_or_conflict,bearing,challenge
+CH-029,portátil Nexora RAM 16 GB disco 512 GB,,review,ambiguity_or_conflict,laptop,challenge
+CH-030,laptop Lumitek display 13 ; 3 ; 5 pulgadas RAM 16 GB disco 512 GB,,review,ambiguity_or_conflict,laptop,challenge
+CH-031,"Cable Flexora 2,5 mm2 cobre PVC",,review,ambiguity_or_conflict,cable,challenge
+CH-032,Cable Cablera 6 mm² negro cobre,,review,ambiguity_or_conflict,cable,challenge
+CH-033,cable Cablera 2 ; 5 ; 6 mm2 rojo cobre PVC,,review,ambiguity_or_conflict,cable,challenge
+CH-034,Tornillo Fixora M8 x 30 mm,,review,ambiguity_or_conflict,bolt,challenge
+CH-035,tornillo Metalix diámetro 6 mm largo 30 mm acero o inoxidable,,review,ambiguity_or_conflict,bolt,challenge
+CH-036,necesito un artículo similar al anterior,,review,ambiguity_or_conflict,unknown,challenge
+CH-037,INT-0067 INT-0068,,review,ambiguity_or_conflict,switch,challenge
+CH-038,interruptor marca NoExiste bipolar 16A curva C,,no_match,absent,switch,challenge
+CH-039,Interruptor Voltara bipolar 16.5 A curva C,,no_match,absent,switch,challenge
+CH-040,rodamiento Rotavia 6299 abierto juego CN,,no_match,absent,bearing,challenge
+CH-041,portátil Bytevia RAM 64 GB SSD 1 TB pantalla 14 pulgadas,,no_match,absent,laptop,challenge
+CH-042,portátil Lumitek RAM 16 GB SSD 350 GB pantalla 15.6 pulgadas,,no_match,absent,laptop,challenge
+CH-043,cable Flexora 3.5 mm² rojo cobre PVC,,no_match,absent,cable,challenge
+CH-044,perno Anclora M8 x 150 mm acero,,no_match,absent,bolt,challenge
+CH-045,INT-9999,,no_match,absent,switch,challenge

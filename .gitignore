@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.cache/
+.cache-*/
+.streamlit/secrets.toml
+benchmarks/local-*.json
+benchmarks/local-*.csv
+benchmarks/local-*.log
+requirements-local.txt
+
+# Local settings and generated checks
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.coverage
+benchmarks/ci-*.json
+benchmarks/ci-*.csv

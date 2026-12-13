@@ -1,0 +1,793 @@
+{
+  "ranking": {
+    "word": {
+      "answerable": 80,
+      "mrr_at_10": 0.5606746031746032,
+      "hit_at_1": 0.5,
+      "set_recall_at_1": 0.369375,
+      "hit_at_5": 0.6625,
+      "set_recall_at_5": 0.63875,
+      "hit_at_10": 0.7125,
+      "set_recall_at_10": 0.6912499999999999,
+      "unique": {
+        "answerable": 60,
+        "mrr_at_10": 0.5088161375661376,
+        "hit_at_1": 0.43333333333333335,
+        "set_recall_at_1": 0.43333333333333335,
+        "hit_at_5": 0.6333333333333333,
+        "set_recall_at_5": 0.6333333333333333,
+        "hit_at_10": 0.6833333333333333,
+        "set_recall_at_10": 0.6833333333333333
+      },
+      "ambiguous": {
+        "answerable": 20,
+        "mrr_at_10": 0.7162499999999999,
+        "hit_at_1": 0.7,
+        "set_recall_at_1": 0.1775,
+        "hit_at_5": 0.75,
+        "set_recall_at_5": 0.655,
+        "hit_at_10": 0.8,
+        "set_recall_at_10": 0.7150000000000001
+      },
+      "by_style": {
+        "abbreviation": {
+          "answerable": 15,
+          "mrr_at_10": 0.4888888888888889,
+          "hit_at_1": 0.4,
+          "set_recall_at_1": 0.4,
+          "hit_at_5": 0.6,
+          "set_recall_at_5": 0.6,
+          "hit_at_10": 0.6,
+          "set_recall_at_10": 0.6
+        },
+        "incomplete": {
+          "answerable": 20,
+          "mrr_at_10": 0.7162499999999999,
+          "hit_at_1": 0.7,
+          "set_recall_at_1": 0.1775,
+          "hit_at_5": 0.75,
+          "set_recall_at_5": 0.655,
+          "hit_at_10": 0.8,
+          "set_recall_at_10": 0.7150000000000001
+        },
+        "informal": {
+          "answerable": 15,
+          "mrr_at_10": 0.3605555555555556,
+          "hit_at_1": 0.26666666666666666,
+          "set_recall_at_1": 0.26666666666666666,
+          "hit_at_5": 0.6,
+          "set_recall_at_5": 0.6,
+          "hit_at_10": 0.6666666666666666,
+          "set_recall_at_10": 0.6666666666666666
+        },
+        "reordered": {
+          "answerable": 15,
+          "mrr_at_10": 0.6095238095238095,
+          "hit_at_1": 0.6,
+          "set_recall_at_1": 0.6,
+          "hit_at_5": 0.6,
+          "set_recall_at_5": 0.6,
+          "hit_at_10": 0.6666666666666666,
+          "set_recall_at_10": 0.6666666666666666
+        },
+        "typo": {
+          "answerable": 15,
+          "mrr_at_10": 0.5762962962962963,
+          "hit_at_1": 0.4666666666666667,
+          "set_recall_at_1": 0.4666666666666667,
+          "hit_at_5": 0.7333333333333333,
+          "set_recall_at_5": 0.7333333333333333,
+          "hit_at_10": 0.8,
+          "set_recall_at_10": 0.8
+        }
+      },
+      "by_category": {
+        "bearing": {
+          "answerable": 16,
+          "mrr_at_10": 0.875,
+          "hit_at_1": 0.8125,
+          "set_recall_at_1": 0.61875,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 1.0,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "bolt": {
+          "answerable": 16,
+          "mrr_at_10": 0.4198660714285714,
+          "hit_at_1": 0.375,
+          "set_recall_at_1": 0.3125,
+          "hit_at_5": 0.5,
+          "set_recall_at_5": 0.44375,
+          "hit_at_10": 0.625,
+          "set_recall_at_10": 0.56875
+        },
+        "cable": {
+          "answerable": 16,
+          "mrr_at_10": 0.7729166666666667,
+          "hit_at_1": 0.6875,
+          "set_recall_at_1": 0.4875,
+          "hit_at_5": 0.9375,
+          "set_recall_at_5": 0.90625,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.9375
+        },
+        "laptop": {
+          "answerable": 16,
+          "mrr_at_10": 0.3640625,
+          "hit_at_1": 0.3125,
+          "set_recall_at_1": 0.21875,
+          "hit_at_5": 0.4375,
+          "set_recall_at_5": 0.4375,
+          "hit_at_10": 0.5,
+          "set_recall_at_10": 0.45
+        },
+        "switch": {
+          "answerable": 16,
+          "mrr_at_10": 0.3715277777777778,
+          "hit_at_1": 0.3125,
+          "set_recall_at_1": 0.209375,
+          "hit_at_5": 0.4375,
+          "set_recall_at_5": 0.40625,
+          "hit_at_10": 0.5,
+          "set_recall_at_10": 0.5
+        }
+      }
+    },
+    "char3": {
+      "answerable": 80,
+      "mrr_at_10": 0.8074107142857143,
+      "hit_at_1": 0.7375,
+      "set_recall_at_1": 0.573125,
+      "hit_at_5": 0.875,
+      "set_recall_at_5": 0.82,
+      "hit_at_10": 0.95,
+      "set_recall_at_10": 0.9262499999999999,
+      "unique": {
+        "answerable": 60,
+        "mrr_at_10": 0.7821031746031746,
+        "hit_at_1": 0.7,
+        "set_recall_at_1": 0.7,
+        "hit_at_5": 0.85,
+        "set_recall_at_5": 0.85,
+        "hit_at_10": 0.95,
+        "set_recall_at_10": 0.95
+      },
+      "ambiguous": {
+        "answerable": 20,
+        "mrr_at_10": 0.8833333333333334,
+        "hit_at_1": 0.85,
+        "set_recall_at_1": 0.1925,
+        "hit_at_5": 0.95,
+        "set_recall_at_5": 0.73,
+        "hit_at_10": 0.95,
+        "set_recall_at_10": 0.8550000000000001
+      },
+      "by_style": {
+        "abbreviation": {
+          "answerable": 15,
+          "mrr_at_10": 0.7895238095238095,
+          "hit_at_1": 0.6666666666666666,
+          "set_recall_at_1": 0.6666666666666666,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "incomplete": {
+          "answerable": 20,
+          "mrr_at_10": 0.8833333333333334,
+          "hit_at_1": 0.85,
+          "set_recall_at_1": 0.1925,
+          "hit_at_5": 0.95,
+          "set_recall_at_5": 0.73,
+          "hit_at_10": 0.95,
+          "set_recall_at_10": 0.8550000000000001
+        },
+        "informal": {
+          "answerable": 15,
+          "mrr_at_10": 0.5305555555555556,
+          "hit_at_1": 0.4,
+          "set_recall_at_1": 0.4,
+          "hit_at_5": 0.6,
+          "set_recall_at_5": 0.6,
+          "hit_at_10": 0.8666666666666667,
+          "set_recall_at_10": 0.8666666666666667
+        },
+        "reordered": {
+          "answerable": 15,
+          "mrr_at_10": 0.9416666666666667,
+          "hit_at_1": 0.9333333333333333,
+          "set_recall_at_1": 0.9333333333333333,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "typo": {
+          "answerable": 15,
+          "mrr_at_10": 0.8666666666666667,
+          "hit_at_1": 0.8,
+          "set_recall_at_1": 0.8,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 0.9333333333333333,
+          "set_recall_at_10": 0.9333333333333333
+        }
+      },
+      "by_category": {
+        "bearing": {
+          "answerable": 16,
+          "mrr_at_10": 0.9375,
+          "hit_at_1": 0.875,
+          "set_recall_at_1": 0.68125,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.96875,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 0.96875
+        },
+        "bolt": {
+          "answerable": 16,
+          "mrr_at_10": 0.8005952380952381,
+          "hit_at_1": 0.75,
+          "set_recall_at_1": 0.575,
+          "hit_at_5": 0.8125,
+          "set_recall_at_5": 0.725,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.88125
+        },
+        "cable": {
+          "answerable": 16,
+          "mrr_at_10": 0.8619791666666666,
+          "hit_at_1": 0.8125,
+          "set_recall_at_1": 0.6125,
+          "hit_at_5": 0.875,
+          "set_recall_at_5": 0.84375,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "laptop": {
+          "answerable": 16,
+          "mrr_at_10": 0.8333333333333334,
+          "hit_at_1": 0.75,
+          "set_recall_at_1": 0.6,
+          "hit_at_5": 0.9375,
+          "set_recall_at_5": 0.86875,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.9125
+        },
+        "switch": {
+          "answerable": 16,
+          "mrr_at_10": 0.6036458333333333,
+          "hit_at_1": 0.5,
+          "set_recall_at_1": 0.396875,
+          "hit_at_5": 0.75,
+          "set_recall_at_5": 0.69375,
+          "hit_at_10": 0.875,
+          "set_recall_at_10": 0.86875
+        }
+      }
+    },
+    "text_fusion": {
+      "answerable": 80,
+      "mrr_at_10": 0.7840922619047619,
+      "hit_at_1": 0.7125,
+      "set_recall_at_1": 0.559375,
+      "hit_at_5": 0.875,
+      "set_recall_at_5": 0.8262499999999999,
+      "hit_at_10": 0.9375,
+      "set_recall_at_10": 0.9099999999999999,
+      "unique": {
+        "answerable": 60,
+        "mrr_at_10": 0.7652976190476191,
+        "hit_at_1": 0.6833333333333333,
+        "set_recall_at_1": 0.6833333333333333,
+        "hit_at_5": 0.8666666666666667,
+        "set_recall_at_5": 0.8666666666666667,
+        "hit_at_10": 0.9333333333333333,
+        "set_recall_at_10": 0.9333333333333333
+      },
+      "ambiguous": {
+        "answerable": 20,
+        "mrr_at_10": 0.8404761904761905,
+        "hit_at_1": 0.8,
+        "set_recall_at_1": 0.1875,
+        "hit_at_5": 0.9,
+        "set_recall_at_5": 0.705,
+        "hit_at_10": 0.95,
+        "set_recall_at_10": 0.8400000000000001
+      },
+      "by_style": {
+        "abbreviation": {
+          "answerable": 15,
+          "mrr_at_10": 0.7284126984126984,
+          "hit_at_1": 0.6,
+          "set_recall_at_1": 0.6,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "incomplete": {
+          "answerable": 20,
+          "mrr_at_10": 0.8404761904761905,
+          "hit_at_1": 0.8,
+          "set_recall_at_1": 0.1875,
+          "hit_at_5": 0.9,
+          "set_recall_at_5": 0.705,
+          "hit_at_10": 0.95,
+          "set_recall_at_10": 0.8400000000000001
+        },
+        "informal": {
+          "answerable": 15,
+          "mrr_at_10": 0.5327777777777778,
+          "hit_at_1": 0.4,
+          "set_recall_at_1": 0.4,
+          "hit_at_5": 0.6666666666666666,
+          "set_recall_at_5": 0.6666666666666666,
+          "hit_at_10": 0.8666666666666667,
+          "set_recall_at_10": 0.8666666666666667
+        },
+        "reordered": {
+          "answerable": 15,
+          "mrr_at_10": 0.9666666666666667,
+          "hit_at_1": 0.9333333333333333,
+          "set_recall_at_1": 0.9333333333333333,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 1.0,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "typo": {
+          "answerable": 15,
+          "mrr_at_10": 0.8333333333333334,
+          "hit_at_1": 0.8,
+          "set_recall_at_1": 0.8,
+          "hit_at_5": 0.8666666666666667,
+          "set_recall_at_5": 0.8666666666666667,
+          "hit_at_10": 0.8666666666666667,
+          "set_recall_at_10": 0.8666666666666667
+        }
+      },
+      "by_category": {
+        "bearing": {
+          "answerable": 16,
+          "mrr_at_10": 0.96875,
+          "hit_at_1": 0.9375,
+          "set_recall_at_1": 0.74375,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.96875,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "bolt": {
+          "answerable": 16,
+          "mrr_at_10": 0.6345238095238095,
+          "hit_at_1": 0.5625,
+          "set_recall_at_1": 0.44375,
+          "hit_at_5": 0.6875,
+          "set_recall_at_5": 0.63125,
+          "hit_at_10": 0.875,
+          "set_recall_at_10": 0.76875
+        },
+        "cable": {
+          "answerable": 16,
+          "mrr_at_10": 0.8203125,
+          "hit_at_1": 0.75,
+          "set_recall_at_1": 0.55,
+          "hit_at_5": 0.875,
+          "set_recall_at_5": 0.84375,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "laptop": {
+          "answerable": 16,
+          "mrr_at_10": 0.8333333333333334,
+          "hit_at_1": 0.75,
+          "set_recall_at_1": 0.6,
+          "hit_at_5": 0.9375,
+          "set_recall_at_5": 0.86875,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.9125
+        },
+        "switch": {
+          "answerable": 16,
+          "mrr_at_10": 0.6635416666666667,
+          "hit_at_1": 0.5625,
+          "set_recall_at_1": 0.459375,
+          "hit_at_5": 0.875,
+          "set_recall_at_5": 0.81875,
+          "hit_at_10": 0.875,
+          "set_recall_at_10": 0.86875
+        }
+      }
+    },
+    "semantic": {
+      "answerable": 80,
+      "mrr_at_10": 0.8013541666666667,
+      "hit_at_1": 0.725,
+      "set_recall_at_1": 0.5806250000000001,
+      "hit_at_5": 0.9375,
+      "set_recall_at_5": 0.8481249999999999,
+      "hit_at_10": 0.9625,
+      "set_recall_at_10": 0.89,
+      "unique": {
+        "answerable": 60,
+        "mrr_at_10": 0.8005555555555556,
+        "hit_at_1": 0.7166666666666667,
+        "set_recall_at_1": 0.7166666666666667,
+        "hit_at_5": 0.95,
+        "set_recall_at_5": 0.95,
+        "hit_at_10": 0.95,
+        "set_recall_at_10": 0.95
+      },
+      "ambiguous": {
+        "answerable": 20,
+        "mrr_at_10": 0.80375,
+        "hit_at_1": 0.75,
+        "set_recall_at_1": 0.17250000000000001,
+        "hit_at_5": 0.9,
+        "set_recall_at_5": 0.5425,
+        "hit_at_10": 1.0,
+        "set_recall_at_10": 0.71
+      },
+      "by_style": {
+        "abbreviation": {
+          "answerable": 15,
+          "mrr_at_10": 0.8833333333333333,
+          "hit_at_1": 0.8666666666666667,
+          "set_recall_at_1": 0.8666666666666667,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 0.9333333333333333,
+          "set_recall_at_10": 0.9333333333333333
+        },
+        "incomplete": {
+          "answerable": 20,
+          "mrr_at_10": 0.80375,
+          "hit_at_1": 0.75,
+          "set_recall_at_1": 0.17250000000000001,
+          "hit_at_5": 0.9,
+          "set_recall_at_5": 0.5425,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 0.71
+        },
+        "informal": {
+          "answerable": 15,
+          "mrr_at_10": 0.7388888888888889,
+          "hit_at_1": 0.6,
+          "set_recall_at_1": 0.6,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 0.9333333333333333,
+          "set_recall_at_10": 0.9333333333333333
+        },
+        "reordered": {
+          "answerable": 15,
+          "mrr_at_10": 0.7688888888888888,
+          "hit_at_1": 0.6666666666666666,
+          "set_recall_at_1": 0.6666666666666666,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 1.0,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "typo": {
+          "answerable": 15,
+          "mrr_at_10": 0.8111111111111111,
+          "hit_at_1": 0.7333333333333333,
+          "set_recall_at_1": 0.7333333333333333,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 0.9333333333333333,
+          "set_recall_at_10": 0.9333333333333333
+        }
+      },
+      "by_category": {
+        "bearing": {
+          "answerable": 16,
+          "mrr_at_10": 0.8411458333333334,
+          "hit_at_1": 0.8125,
+          "set_recall_at_1": 0.7125,
+          "hit_at_5": 0.875,
+          "set_recall_at_5": 0.80625,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.85
+        },
+        "bolt": {
+          "answerable": 16,
+          "mrr_at_10": 0.84375,
+          "hit_at_1": 0.75,
+          "set_recall_at_1": 0.575,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.91875,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 0.9375
+        },
+        "cable": {
+          "answerable": 16,
+          "mrr_at_10": 0.9375,
+          "hit_at_1": 0.875,
+          "set_recall_at_1": 0.675,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.9375,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 0.984375
+        },
+        "laptop": {
+          "answerable": 16,
+          "mrr_at_10": 0.7083333333333334,
+          "hit_at_1": 0.625,
+          "set_recall_at_1": 0.475,
+          "hit_at_5": 0.9375,
+          "set_recall_at_5": 0.79375,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.8625
+        },
+        "switch": {
+          "answerable": 16,
+          "mrr_at_10": 0.6760416666666667,
+          "hit_at_1": 0.5625,
+          "set_recall_at_1": 0.465625,
+          "hit_at_5": 0.875,
+          "set_recall_at_5": 0.784375,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.815625
+        }
+      }
+    },
+    "retrieval_hybrid": {
+      "answerable": 80,
+      "mrr_at_10": 0.8905208333333332,
+      "hit_at_1": 0.825,
+      "set_recall_at_1": 0.650625,
+      "hit_at_5": 0.975,
+      "set_recall_at_5": 0.92125,
+      "hit_at_10": 0.9875,
+      "set_recall_at_10": 0.9625,
+      "unique": {
+        "answerable": 60,
+        "mrr_at_10": 0.8790277777777777,
+        "hit_at_1": 0.8,
+        "set_recall_at_1": 0.8,
+        "hit_at_5": 0.9833333333333333,
+        "set_recall_at_5": 0.9833333333333333,
+        "hit_at_10": 1.0,
+        "set_recall_at_10": 1.0
+      },
+      "ambiguous": {
+        "answerable": 20,
+        "mrr_at_10": 0.925,
+        "hit_at_1": 0.9,
+        "set_recall_at_1": 0.20249999999999999,
+        "hit_at_5": 0.95,
+        "set_recall_at_5": 0.735,
+        "hit_at_10": 0.95,
+        "set_recall_at_10": 0.85
+      },
+      "by_style": {
+        "abbreviation": {
+          "answerable": 15,
+          "mrr_at_10": 0.9,
+          "hit_at_1": 0.8,
+          "set_recall_at_1": 0.8,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 1.0,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "incomplete": {
+          "answerable": 20,
+          "mrr_at_10": 0.925,
+          "hit_at_1": 0.9,
+          "set_recall_at_1": 0.20249999999999999,
+          "hit_at_5": 0.95,
+          "set_recall_at_5": 0.735,
+          "hit_at_10": 0.95,
+          "set_recall_at_10": 0.85
+        },
+        "informal": {
+          "answerable": 15,
+          "mrr_at_10": 0.7855555555555556,
+          "hit_at_1": 0.6666666666666666,
+          "set_recall_at_1": 0.6666666666666666,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 1.0,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "reordered": {
+          "answerable": 15,
+          "mrr_at_10": 0.9666666666666667,
+          "hit_at_1": 0.9333333333333333,
+          "set_recall_at_1": 0.9333333333333333,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 1.0,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "typo": {
+          "answerable": 15,
+          "mrr_at_10": 0.8638888888888889,
+          "hit_at_1": 0.8,
+          "set_recall_at_1": 0.8,
+          "hit_at_5": 0.9333333333333333,
+          "set_recall_at_5": 0.9333333333333333,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        }
+      },
+      "by_category": {
+        "bearing": {
+          "answerable": 16,
+          "mrr_at_10": 0.96875,
+          "hit_at_1": 0.9375,
+          "set_recall_at_1": 0.74375,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.96875,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "bolt": {
+          "answerable": 16,
+          "mrr_at_10": 0.8958333333333334,
+          "hit_at_1": 0.8125,
+          "set_recall_at_1": 0.6375,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.90625,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 0.9375
+        },
+        "cable": {
+          "answerable": 16,
+          "mrr_at_10": 0.9114583333333334,
+          "hit_at_1": 0.875,
+          "set_recall_at_1": 0.675,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.96875,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 1.0
+        },
+        "laptop": {
+          "answerable": 16,
+          "mrr_at_10": 0.90625,
+          "hit_at_1": 0.8125,
+          "set_recall_at_1": 0.6625,
+          "hit_at_5": 1.0,
+          "set_recall_at_5": 0.93125,
+          "hit_at_10": 1.0,
+          "set_recall_at_10": 0.975
+        },
+        "switch": {
+          "answerable": 16,
+          "mrr_at_10": 0.7703125,
+          "hit_at_1": 0.6875,
+          "set_recall_at_1": 0.534375,
+          "hit_at_5": 0.875,
+          "set_recall_at_5": 0.83125,
+          "hit_at_10": 0.9375,
+          "set_recall_at_10": 0.9
+        }
+      }
+    }
+  },
+  "decisions": {
+    "lexical_rules": {
+      "count": 100,
+      "correct": 42,
+      "accuracy": 0.42,
+      "accepted": 6,
+      "correct_accepts": 6,
+      "incorrect_accepts": 0,
+      "accepted_precision": 1.0,
+      "expected_matches": 60,
+      "correct_reviews": 20,
+      "correct_no_matches": 16,
+      "status_counts": {
+        "review": 78,
+        "match": 6,
+        "no_match": 16
+      },
+      "detected_conflict_accepts": 0,
+      "by_style": {
+        "abbreviation": {
+          "count": 15,
+          "correct": 0
+        },
+        "absent": {
+          "count": 20,
+          "correct": 16
+        },
+        "incomplete": {
+          "count": 20,
+          "correct": 20
+        },
+        "informal": {
+          "count": 15,
+          "correct": 0
+        },
+        "reordered": {
+          "count": 15,
+          "correct": 6
+        },
+        "typo": {
+          "count": 15,
+          "correct": 0
+        }
+      }
+    },
+    "hybrid": {
+      "count": 100,
+      "correct": 42,
+      "accuracy": 0.42,
+      "accepted": 6,
+      "correct_accepts": 6,
+      "incorrect_accepts": 0,
+      "accepted_precision": 1.0,
+      "expected_matches": 60,
+      "correct_reviews": 20,
+      "correct_no_matches": 16,
+      "status_counts": {
+        "review": 78,
+        "match": 6,
+        "no_match": 16
+      },
+      "detected_conflict_accepts": 0,
+      "by_style": {
+        "abbreviation": {
+          "count": 15,
+          "correct": 0
+        },
+        "absent": {
+          "count": 20,
+          "correct": 16
+        },
+        "incomplete": {
+          "count": 20,
+          "correct": 20
+        },
+        "informal": {
+          "count": 15,
+          "correct": 0
+        },
+        "reordered": {
+          "count": 15,
+          "correct": 6
+        },
+        "typo": {
+          "count": 15,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "ranking_wall_seconds": 0.41366930000549473,
+  "decision_wall_seconds": 1.2214028999933362,
+  "lab_version": "0.3.0",
+  "python": "3.13.17",
+  "created_utc": "2026-12-13T19:06:35.924346+00:00",
+  "catalog_size": 5000,
+  "request_count": 100,
+  "expected_status_counts": {
+    "match": 60,
+    "review": 20,
+    "no_match": 20
+  },
+  "synthetic_data": true,
+  "gold_sha256": "bda9bba2efefa838275d9eb125abbfa345468019a8ea6b77860aaf7ba4a60343",
+  "catalog_sha256": "34156e9d29a58e4d31f14caba1132f0dab6b5e3962c3012a328cdea1d19361b1",
+  "embedding_inference": "real local Ollama",
+  "rrf_k": 60,
+  "ranking_cutoffs": [
+    1,
+    5,
+    10
+  ],
+  "model": "qwen3-embedding:0.6b",
+  "model_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "vector_dimensions": 1024,
+  "catalog_cache_hit": true,
+  "catalog_index_seconds": 0.05267460000141,
+  "raw_embedding_seconds": 3.928421900000103,
+  "canonical_embedding_seconds": 1.4542513999986113
+}

@@ -1,0 +1,249 @@
+{
+  "created_utc": "2026-12-13T18:42:54.292107+00:00",
+  "python": "3.13.17",
+  "catalog_size": 5000,
+  "request_count": 800,
+  "methods": {
+    "exact": {
+      "correct": 260,
+      "accepted": 140,
+      "correct_match": 140,
+      "expected_match": 560,
+      "unsafe_accepts": 0,
+      "true_review": 120,
+      "true_no_match": 0,
+      "review": 660,
+      "no_match": 0,
+      "recall_at_8_count": 140,
+      "accuracy_all": 0.325,
+      "coverage": 0.175,
+      "precision_accepted": 1.0,
+      "positive_recall": 0.25,
+      "candidate_recall_at_8": 0.25,
+      "median_decision_ms": 0.22325000009004725,
+      "p95_decision_ms": 0.5137000007380266,
+      "wall_seconds": 0.22252790000038658,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 0
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 0
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 120
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 0
+        },
+        "typo": {
+          "count": 80,
+          "correct": 0
+        }
+      }
+    },
+    "lexical": {
+      "correct": 309,
+      "accepted": 800,
+      "correct_match": 309,
+      "expected_match": 560,
+      "unsafe_accepts": 371,
+      "true_review": 0,
+      "true_no_match": 0,
+      "review": 0,
+      "no_match": 0,
+      "recall_at_8_count": 409,
+      "accuracy_all": 0.38625,
+      "coverage": 1.0,
+      "precision_accepted": 0.38625,
+      "positive_recall": 0.5517857142857143,
+      "candidate_recall_at_8": 0.7303571428571428,
+      "median_decision_ms": 2.5189000002683315,
+      "p95_decision_ms": 3.789699999288132,
+      "wall_seconds": 2.1585814000000028,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 38
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 96
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 0
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 0
+        },
+        "typo": {
+          "count": 80,
+          "correct": 35
+        }
+      }
+    },
+    "lexical_rules": {
+      "correct": 771,
+      "accepted": 531,
+      "correct_match": 531,
+      "expected_match": 560,
+      "unsafe_accepts": 0,
+      "true_review": 120,
+      "true_no_match": 120,
+      "review": 120,
+      "no_match": 149,
+      "recall_at_8_count": 541,
+      "accuracy_all": 0.96375,
+      "coverage": 0.66375,
+      "precision_accepted": 1.0,
+      "positive_recall": 0.9482142857142857,
+      "candidate_recall_at_8": 0.9660714285714286,
+      "median_decision_ms": 3.549349999957485,
+      "p95_decision_ms": 7.09030000052735,
+      "wall_seconds": 3.327679800000624,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 91
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 220
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 120
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 120
+        },
+        "typo": {
+          "count": 80,
+          "correct": 80
+        }
+      }
+    },
+    "semantic": {
+      "correct": 198,
+      "accepted": 800,
+      "correct_match": 198,
+      "expected_match": 560,
+      "unsafe_accepts": 489,
+      "true_review": 0,
+      "true_no_match": 0,
+      "review": 0,
+      "no_match": 0,
+      "recall_at_8_count": 324,
+      "accuracy_all": 0.2475,
+      "coverage": 1.0,
+      "precision_accepted": 0.2475,
+      "positive_recall": 0.3535714285714286,
+      "candidate_recall_at_8": 0.5785714285714286,
+      "median_decision_ms": 5.183750000014697,
+      "p95_decision_ms": 6.7165999998906045,
+      "wall_seconds": 4.335071299999981,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 40
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 115
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 0
+        },
+        "code": {
+          "count": 140,
+          "correct": 0
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 0
+        },
+        "typo": {
+          "count": 80,
+          "correct": 43
+        }
+      }
+    },
+    "hybrid": {
+      "correct": 771,
+      "accepted": 531,
+      "correct_match": 531,
+      "expected_match": 560,
+      "unsafe_accepts": 0,
+      "true_review": 120,
+      "true_no_match": 120,
+      "review": 120,
+      "no_match": 149,
+      "recall_at_8_count": 551,
+      "accuracy_all": 0.96375,
+      "coverage": 0.66375,
+      "precision_accepted": 1.0,
+      "positive_recall": 0.9482142857142857,
+      "candidate_recall_at_8": 0.9839285714285714,
+      "median_decision_ms": 6.124149999777728,
+      "p95_decision_ms": 8.031600000322214,
+      "wall_seconds": 5.074973799999498,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 91
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 220
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 120
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 120
+        },
+        "typo": {
+          "count": 80,
+          "correct": 80
+        }
+      }
+    }
+  },
+  "embedding_inference": "real local Ollama",
+  "seed": 20261213,
+  "model": "qwen3-embedding:0.6b",
+  "model_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "vector_dimensions": 1024,
+  "catalog_cache_hit": true,
+  "catalog_index_seconds": 0.04599679999955697,
+  "query_embedding_seconds": 13.108216000000539,
+  "split": "test",
+  "synthetic_data": true,
+  "latency_note": "Decision latency excludes query embeddings; embedding/index durations reported separately."
+}

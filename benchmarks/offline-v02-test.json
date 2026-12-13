@@ -1,0 +1,152 @@
+{
+  "created_utc": "2026-12-13T18:51:02.073767+00:00",
+  "python": "3.13.5",
+  "catalog_size": 5000,
+  "request_count": 800,
+  "methods": {
+    "exact": {
+      "correct": 260,
+      "accepted": 140,
+      "correct_match": 140,
+      "expected_match": 560,
+      "unsafe_accepts": 0,
+      "true_review": 120,
+      "true_no_match": 0,
+      "review": 660,
+      "no_match": 0,
+      "recall_at_8_count": 140,
+      "accuracy_all": 0.325,
+      "coverage": 0.175,
+      "precision_accepted": 1.0,
+      "positive_recall": 0.25,
+      "candidate_recall_at_8": 0.25,
+      "median_decision_ms": 0.10697200002596219,
+      "p95_decision_ms": 0.15754799983369594,
+      "wall_seconds": 0.09317877099988436,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 0
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 0
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 120
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 0
+        },
+        "typo": {
+          "count": 80,
+          "correct": 0
+        }
+      }
+    },
+    "lexical": {
+      "correct": 309,
+      "accepted": 800,
+      "correct_match": 309,
+      "expected_match": 560,
+      "unsafe_accepts": 371,
+      "true_review": 0,
+      "true_no_match": 0,
+      "review": 0,
+      "no_match": 0,
+      "recall_at_8_count": 409,
+      "accuracy_all": 0.38625,
+      "coverage": 1.0,
+      "precision_accepted": 0.38625,
+      "positive_recall": 0.5517857142857143,
+      "candidate_recall_at_8": 0.7303571428571428,
+      "median_decision_ms": 1.3950684999599616,
+      "p95_decision_ms": 1.6413609998835454,
+      "wall_seconds": 1.1394387330001337,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 38
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 96
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 0
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 0
+        },
+        "typo": {
+          "count": 80,
+          "correct": 35
+        }
+      }
+    },
+    "lexical_rules": {
+      "correct": 800,
+      "accepted": 560,
+      "correct_match": 560,
+      "expected_match": 560,
+      "unsafe_accepts": 0,
+      "true_review": 120,
+      "true_no_match": 120,
+      "review": 120,
+      "no_match": 120,
+      "recall_at_8_count": 560,
+      "accuracy_all": 1.0,
+      "coverage": 0.7,
+      "precision_accepted": 1.0,
+      "positive_recall": 1.0,
+      "candidate_recall_at_8": 1.0,
+      "median_decision_ms": 1.8638654998994753,
+      "p95_decision_ms": 2.179059999889432,
+      "wall_seconds": 1.4571598029999677,
+      "scenarios": {
+        "noise": {
+          "count": 120,
+          "correct": 120
+        },
+        "paraphrase": {
+          "count": 220,
+          "correct": 220
+        },
+        "ambiguous": {
+          "count": 120,
+          "correct": 120
+        },
+        "code": {
+          "count": 140,
+          "correct": 140
+        },
+        "unavailable": {
+          "count": 120,
+          "correct": 120
+        },
+        "typo": {
+          "count": 80,
+          "correct": 80
+        }
+      }
+    }
+  },
+  "embedding_inference": "not run",
+  "seed": 20261213,
+  "lab_version": "0.2.0",
+  "split": "test",
+  "synthetic_data": true,
+  "latency_note": "Decision latency excludes query embeddings; embedding/index durations reported separately."
+}
