@@ -1,144 +1,71 @@
 # Semantic Product Matching
 
-**Local AI + information retrieval + deterministic validation**
+Laboratorio reproducible de recuperación de productos mediante algoritmos textuales, embeddings locales y reglas deterministas. Demuestra una arquitectura de IA híbrida sin APIs de inferencia de pago.
 
-A reproducible Python laboratory for matching informal Spanish product requests to catalog references. It compares conventional retrieval with local embeddings, then separates finding relevant candidates from confirming a unique specification-compatible match.
+[English](README.en.md) · [Resultados completos](benchmarks/RESULTS.md) · [Metodología](docs/REALISTIC.md)
 
-[Español](README.es.md) · [Benchmark evidence](benchmarks/RESULTS.md) · [Methodology](docs/REALISTIC.md) · [Run locally](#quick-start)
+![Comparación de recuperación de candidatos con el benchmark real local](docs/assets/retrieval-benchmark.png)
 
-![Comparison of five ranking methods at Hit@1, Hit@5 and Hit@10 on the frozen synthetic challenge](docs/assets/retrieval-benchmark.png)
+## Resultados reales de la versión 0.3.0
 
-## Results at a glance
+Qwen3 Embedding 0.6B ejecutado mediante Ollama en Windows 10, con GTX 1080 de 8 GB, Intel i7-4790 y 32 GB de RAM. Catálogo de 5.000 referencias y 100 consultas sintéticas redactadas manualmente y etiquetadas antes de la evaluación.
 
-Real inference with **Qwen3 Embedding 0.6B through Ollama** on a Windows 10 workstation (Intel Core i7-4790, GTX 1080 8 GB VRAM, 32 GB RAM). No paid inference APIs.
+| Recuperación | Top 1 | Top 5 | Top 10 |
+|---|---:|---:|---:|
+| Palabras | 50,00 % | 66,25 % | 71,25 % |
+| Trigramas | 73,75 % | 87,50 % | 95,00 % |
+| Fusión textual | 71,25 % | 87,50 % | 93,75 % |
+| Semántica (Qwen) | 72,50 % | 93,75 % | 96,25 % |
+| **Fusión textual + IA** | **82,50 %** | **97,50 %** | **98,75 %** |
 
-| Ranked retrieval method | Hit@1 | Hit@5 | Hit@10 | MRR@10 |
-|---|---:|---:|---:|---:|
-| Word overlap | 50.00% | 66.25% | 71.25% | 0.5607 |
-| Character trigrams | 73.75% | 87.50% | 95.00% | 0.8074 |
-| Text fusion | 71.25% | 87.50% | 93.75% | 0.7841 |
-| Semantic (Qwen) | 72.50% | 93.75% | 96.25% | 0.8013 |
-| **Text + AI fusion** | **82.50%** | **97.50%** | **98.75%** | **0.8905** |
+El motor híbrido recuperó al menos un candidato relevante en 79 de las 80 consultas con productos disponibles, frente a 76 de 80 usando trigramas. Las 60 solicitudes con una referencia única fueron recuperadas dentro de las diez primeras. No significa que haya identificado automáticamente las 60: el motor de decisión mantuvo las reglas anteriores, con solo 6 propuestas únicas correctas y 42 decisiones correctas de las 100, sin propuestas incorrectas en este conjunto. Los 20 casos sin referencia no se incluyen en métricas de recuperación.
 
-**79/80** answerable queries retrieved at least one relevant product in the top 10, compared with 76/80 for the strongest individual non-AI baseline at that cutoff. The fusion recovered all 60 uniquely labelled requests within the top 10. Adding semantic ranking to the same textual fusion improved Hit@5 by 10 percentage points.
+Las marcas y especificaciones son ficticias. No se han utilizado datos reales de clientes. No se afirma que este rendimiento se generalice a catálogos reales.
 
-These are results on a **frozen synthetic dataset**, not customer traffic or production performance. Hit@K measures candidate retrieval, not automatic identification. The unchanged decision engine correctly resolved 42/100 statuses on this realistic challenge, including only 6/60 unique matches, with zero incorrect proposals in this sample.
+[Informe real JSON](benchmarks/v03-real-realistic.json) · [Detalle CSV](benchmarks/v03-real-realistic.csv)
 
-[Actual JSON report](benchmarks/v03-real-realistic.json) · [Per-query CSV](benchmarks/v03-real-realistic.csv) · [Offline baseline](benchmarks/offline-v03-realistic.json)
+## Funcionalidades
 
-## Why this matters
+- Búsqueda por SKU, palabras, trigramas y similitud semántica.
+- Fusión de rankings mediante Reciprocal Rank Fusion (RRF).
+- Extracción de características y validación independiente de compatibilidad.
+- Caché de embeddings con identidad del modelo y catálogo.
+- Interfaz local bilingüe Streamlit y análisis de resultados históricos.
+- Exportación JSON/CSV y pruebas automatizadas.
 
-A product request such as:
+## Iniciar en Windows
 
-> una compu Nexora de 8 gigas de RAM, disco de 1 tera y monitor de 14 pulgadas
-
-may use vocabulary and units that differ from a catalog's wording. On this fictional benchmark case, character trigrams missed the intended SKU in the top 10. The fused method ranked it first. This illustrates why multiple retrieval signals matter, while accurate technical confirmation remains a separate problem.
-
-## System design
-
-```mermaid
-flowchart TD
-    A[Spanish customer query] --> B[Word overlap]
-    A --> C[Character trigrams]
-    A --> D[Local Ollama embeddings]
-    B --> E[Reciprocal rank fusion]
-    C --> E
-    D --> E
-    E --> F[Ranked shortlist]
-    A --> G[Attribute extraction and strict rules]
-    G --> H[Proposal / review / no match]
-    F --> I[Retrieval metrics]
-    H --> J[Decision metrics]
-```
-
-The v0.3 retrieval fusion is deliberately evaluated independently of the v0.2 guarded decision. It does **not** automatically turn the top-ranked product into a proposal. Ranking weights and rules were fixed before evaluating the new challenge.
-
-### Engineering highlights
-
-- Python 3.12/3.13 and NumPy; bilingual Streamlit UI.
-- Semantic search using a local in-process client for Ollama's HTTP API, cosine similarity and normalized 1,024-dimensional embeddings for the tested model.
-- IDF-weighted token overlap, character trigrams, and reciprocal rank fusion (RRF).
-- Deterministic unit/attribute extraction, conflict checks, explicit abstention.
-- Persistent catalog vector cache keyed by model digest and catalog contents.
-- Offline test mode without Ollama; no artificial embedding fallback.
-- Labelled datasets, JSON aggregates and per-case CSV evidence; automated tests and a Windows/Linux CI workflow.
-
-## Quick start
-
-Prerequisites: Python 3.12 or 3.13; optionally [Ollama](https://ollama.com/) and the embedding model. Installing dependencies and model weights may require internet access; inference then runs locally.
-
-### Windows (PowerShell)
-
-From the project directory, first review the scripts, then run:
+Desde la carpeta del proyecto, disponer de Python 3.13, revisar los scripts y ejecutar:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\INSTALL.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\RUN.ps1
 ```
 
-The installer uses Python 3.13 and a project-local `.venv`. The demo runs on loopback (normally http://127.0.0.1:8501); stop it with Ctrl+C. Browse the recorded **Realistic challenge** results without running inference.
+La instalación crea o reutiliza un entorno virtual local. No modifica Python global, controladores ni instala modelos. El servidor Streamlit se limita a loopback. La pestaña **Desafío realista** permite consultar los resultados reales incluidos sin Ollama. Para detener Streamlit, Ctrl+C.
 
-### macOS / Linux / other Python environments
+## Repetir la evaluación
 
-```bash
-python -m venv .venv
-# Activate the virtual environment for your shell:
-# POSIX: source .venv/bin/activate
-# PowerShell: .\.venv\Scripts\Activate.ps1
-python -m pip install -e ".[demo]"
-python -m unittest discover -s tests -v
-python -m streamlit run app.py
-```
+Iniciar Ollama y confirmar que existe el modelo:
 
-### Run a real local AI benchmark
-
-Start Ollama, then check the downloaded model:
-
-```bash
+```powershell
 ollama list
-ollama pull qwen3-embedding:0.6b  # only needed if missing
+# Solo si falta:
+ollama pull qwen3-embedding:0.6b
 ```
-
-```bash
-python -m product_matching.realistic --semantic
-```
-
-Or on Windows:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\BENCHMARK.ps1 -Semantic -Split realistic
 ```
 
-A first run builds and caches the catalog embeddings; subsequent runs reuse a matching index. New `benchmarks/local-v03-realistic.json` and `.csv` files are ignored by Git, preserving committed reference reports. Omit `--semantic` (or `-Semantic`) to run only the offline methods. If the model/server is unavailable, the semantic command fails rather than inventing results.
+El resultado se guarda en `benchmarks/local-v03-realistic.json` y `.csv`. Esos archivos locales no se suben a Git por defecto. Se conservan los informes históricos incluidos. Omitir `-Semantic` para ejecutar el benchmark sin IA. Si Ollama no responde, el modo semántico se detiene con error; no simula resultados.
 
-## Data and evaluation
+El primer uso del modelo puede demorar por la indexación del catálogo. El índice puede reutilizarse en las siguientes ejecuciones. Para ejecutar desde Python en otras plataformas, consultar [README en inglés](README.en.md#quick-start).
 
-| Dataset | Size | Purpose |
-|---|---:|---|
-| Synthetic catalog | 5,000 | Five product families; fictional labels |
-| Generated requests | 1,000 | 200 calibration, 800 test |
-| Earlier authored challenge | 45 | v0.2 regression and ambiguity |
-| Frozen realistic challenge | 100 | 60 unique, 20 ambiguous, 20 absent |
+## Estructura de datos y límites
 
-The realistic challenge measures Hit@K, set recall@K and MRR@10 on 80 answerable cases, and exact decision correctness on all 100. All test descriptions are invented; no customer data is included. See [methodology](docs/METHODOLOGY.md) and [realistic challenge design](docs/REALISTIC.md).
+Se incluyen 5.000 productos ficticios, 1.000 solicitudes generadas (200 de calibración y 800 de prueba), 45 casos anteriores y un conjunto adicional congelado de 100 consultas realistas sintéticas. Hit@K mide la presencia de al menos un candidato relevante, no certeza de identificación ni compatibilidad.
 
-## Project layout
+Este proyecto es una demostración educativa, sin conexión a ERP ni a clientes. No debe usarse para cotizar o seleccionar componentes técnicos sin verificar sus características. Las pruebas de código se ejecutaron en Linux con Python 3.12 y 3.13; la inferencia de IA se ejecutó en el equipo del propietario. La versión de portafolio incorpora evidencia real sin modificar los algoritmos de la versión 0.3.0. La interfaz empaquetada aún requiere comprobación visual de ejecución; el flujo inicial de CI de GitHub se ejecutó correctamente en Windows y Linux.
 
-```text
-src/product_matching/  Retrieval, attributes, validation, benchmark CLI
-datasets/              Frozen catalog, queries and label builder
-benchmarks/            Historical, offline and real local evidence
-docs/                  Methodology, chart and limitations
-scripts/               Optional chart generator
-tests/                 Automated engine and evidence tests
-app.py                 Bilingual Streamlit demonstration
-.github/workflows/      Offline Windows/Linux CI configuration
-```
-
-## Limitations and license
-
-This is a portfolio demonstration, not an ERP, industrial equivalence tool or quotation engine. It cannot guarantee product compatibility or safely authorize purchases. The synthetic catalog does not represent real commercial specifications. Real datasets, human verification and external evaluation are required before production use.
-
-MIT source and synthetic data license; see [LICENSE](LICENSE) and [third-party notes](docs/THIRD_PARTY.md). Model weights are not distributed. Dependencies use bounded ranges, not a fully audited lockfile. CI is configured but its execution status must be verified on GitHub. Model inference was exercised on the project owner's PC; the packaging environment did not run Ollama or the Streamlit UI.
-
-**Version 0.3.0 — portfolio release.** Algorithms are unchanged from the measured v0.3.0 benchmark; the release adds the real evidence and public documentation.
+Licencia MIT para el proyecto y los datos sintéticos. Véase [licencia](LICENSE) y [dependencias externas](docs/THIRD_PARTY.md).
